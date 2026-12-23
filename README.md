@@ -1,0 +1,32 @@
+# RTFM AI — follow along
+
+Commands, code, and instructions for the [RTFM AI YouTube channel](https://www.youtube.com/@RTFMAI).
+
+Each episode is self-contained so you can use the version shown in that video as the series develops.
+
+| Episode | Guide | What you build |
+| --- | --- | --- |
+| 01 — Prompt engineering with the OpenAI API | [Start here](episodes/01-prompt-engineering/README.md) | Send a curl request, extract answer text with TypeScript, and compare prompts and repeated runs. |
+| 02 — Conversation history and context | Planned | Extend the helper to carry context between requests. |
+
+Episode 1's video and the series playlist are awaiting publication. Their direct links will be added here when available; for now, visit the channel above.
+
+## Quick start
+
+You need Node.js 24 or newer, npm, Git, curl, and an OpenAI API key with access to the model used in the demo. API requests can incur usage charges.
+
+```sh
+git clone https://github.com/tenthirtyone/rtfm-ai-examples.git
+cd rtfm-ai-examples/episodes/01-prompt-engineering
+cp .env.example .env
+```
+
+Add your key to `.env` in your editor, then run:
+
+```sh
+npm run --silent prompt -- "Explain prompt engineering in two sentences."
+```
+
+The helper has no package dependencies; Node 24 runs its TypeScript directly. The episode guide covers the initial curl request, the returned JSON, troubleshooting, and what to try next.
+
+Keep `.env` local. Only the empty `.env.example` belongs in Git. This repo contains the viewer examples, not channel recordings or production assets.

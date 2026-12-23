@@ -1,0 +1,13 @@
+{
+  "name": "rtfm-ai-episode-01",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Episode 1: prompt engineering with the OpenAI Responses API",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "prompt": "node --env-file-if-exists=.env scripts/prompt.ts"
+  }
+}
