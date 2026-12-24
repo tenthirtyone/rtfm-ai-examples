@@ -1,0 +1,12 @@
+{
+  "name": "rtfm-ai-episode-05",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "chat:files": "node --env-file-if-exists=.env chat.ts"
+  }
+}

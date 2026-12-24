@@ -10,6 +10,9 @@ Each episode is self-contained so you can use the version shown in that video as
 | 02 — Conversation history and context | [Start here](episodes/02-conversation-history-context/README.md) | Save earlier turns, send them with follow-up questions, and reset the conversation. |
 | 03 — Reusable instructions | [Start here](episodes/03-reusable-instructions/README.md) | Set a one-sentence default, allow explicit exceptions, and keep instructions separate from user input. |
 | 04 — Structured outputs | [Start here](episodes/04-structured-outputs/README.md) | Request a JSON schema, validate the answer, and display named fields. |
+| 05 — Grounding in files | [Start here](episodes/05-grounding-in-files/README.md) | Supply project files and inspect source-grounded answers. |
+| 06 — Retrieval | [Start here](episodes/06-retrieval/README.md) | Select relevant context and handle no-match cases. |
+| 07 — Tool use | [Start here](episodes/07-tool-use/README.md) | Connect a model tool request to a validated local lookup. |
 
 Episode 1's video and the series playlist are awaiting publication. Their direct links will be added here when available; for now, visit the channel above.
 

@@ -1,0 +1,4 @@
+{
+  "dev_port": "5178",
+  "staging_deploy_command": "npm run deploy:staging"
+}
