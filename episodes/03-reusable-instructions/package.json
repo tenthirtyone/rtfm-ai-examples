@@ -1,0 +1,13 @@
+{
+  "name": "rtfm-ai-episode-03",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Episode 3: reusable instructions and explicit exceptions",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "chat:instructions": "node --env-file-if-exists=.env chat.ts"
+  }
+}
