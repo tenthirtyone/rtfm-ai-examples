@@ -9,6 +9,7 @@ Each episode is self-contained so you can use the version shown in that video as
 | 01 — Prompt engineering with the OpenAI API | [Start here](episodes/01-prompt-engineering/README.md) | Send a curl request, extract answer text with TypeScript, and compare prompts and repeated runs. |
 | 02 — Conversation history and context | [Start here](episodes/02-conversation-history-context/README.md) | Save earlier turns, send them with follow-up questions, and reset the conversation. |
 | 03 — Reusable instructions | [Start here](episodes/03-reusable-instructions/README.md) | Set a one-sentence default, allow explicit exceptions, and keep instructions separate from user input. |
+| 04 — Structured outputs | [Start here](episodes/04-structured-outputs/README.md) | Request a JSON schema, validate the answer, and display named fields. |
 
 Episode 1's video and the series playlist are awaiting publication. Their direct links will be added here when available; for now, visit the channel above.
 

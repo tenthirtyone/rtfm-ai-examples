@@ -1,0 +1,14 @@
+{
+  "name": "rtfm-ai-episode-04",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Episode 4: structured outputs and validation",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "chat:structured": "node --env-file-if-exists=.env chat.ts",
+    "answer:show": "node display.ts"
+  }
+}
