@@ -7,7 +7,7 @@ Each episode is self-contained so you can use the version shown in that video as
 | Episode | Guide | What you build |
 | --- | --- | --- |
 | 01 — Prompt engineering with the OpenAI API | [Start here](episodes/01-prompt-engineering/README.md) | Send a curl request, extract answer text with TypeScript, and compare prompts and repeated runs. |
-| 02 — Conversation history and context | Planned | Extend the helper to carry context between requests. |
+| 02 — Conversation history and context | [Start here](episodes/02-conversation-history-context/README.md) | Save earlier turns, send them with follow-up questions, and reset the conversation. |
 
 Episode 1's video and the series playlist are awaiting publication. Their direct links will be added here when available; for now, visit the channel above.
 

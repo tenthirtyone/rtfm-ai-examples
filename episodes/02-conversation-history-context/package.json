@@ -1,0 +1,13 @@
+{
+  "name": "rtfm-ai-episode-02",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Episode 2: conversation history and context",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "chat": "node --env-file-if-exists=.env chat.ts"
+  }
+}
