@@ -1,0 +1,7 @@
+{
+  "project": { "active_environment": "staging", "dev_port": "5178" },
+  "environments": {
+    "staging": "Deploy staging with npm run deploy:staging. This returns a command; nothing is executed.",
+    "production": "Deploy production with npm run deploy:production. This returns a command; nothing is executed."
+  }
+}

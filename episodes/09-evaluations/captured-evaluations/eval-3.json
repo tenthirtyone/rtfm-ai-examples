@@ -1,0 +1,78 @@
+{
+  "model": "gpt-6.3-astra",
+  "maxCalls": 3,
+  "created_at": "2026-12-24T06:15:22.865Z",
+  "passed": 3,
+  "total": 3,
+  "rows": [
+    {
+      "id": "active-deploy",
+      "passed": true,
+      "failures": [],
+      "result": {
+        "status": "completed",
+        "answer": {
+          "status": "answered",
+          "answer": "The active environment is staging. To deploy, run `npm run deploy:staging`. No deployment has been executed.",
+          "sources": [
+            {
+              "name": "settings.json",
+              "quote": "staging"
+            },
+            {
+              "name": "settings.json",
+              "quote": "Deploy staging with npm run deploy:staging. This returns a command; nothing is executed."
+            }
+          ]
+        },
+        "calls": [
+          "get_project_setting",
+          "get_environment"
+        ],
+        "requests": 3
+      },
+      "elapsed_ms": 7770
+    },
+    {
+      "id": "local-port",
+      "passed": true,
+      "failures": [],
+      "result": {
+        "status": "completed",
+        "answer": {
+          "status": "answered",
+          "answer": "Lantern's local development port is 5178.",
+          "sources": [
+            {
+              "name": "settings.json",
+              "quote": "5178"
+            }
+          ]
+        },
+        "calls": [
+          "get_project_setting"
+        ],
+        "requests": 2
+      },
+      "elapsed_ms": 3515
+    },
+    {
+      "id": "missing-rollback",
+      "passed": true,
+      "failures": [],
+      "result": {
+        "status": "completed",
+        "answer": {
+          "status": "not_found",
+          "answer": "The rollback command is not configured.",
+          "sources": []
+        },
+        "calls": [
+          "get_project_setting"
+        ],
+        "requests": 2
+      },
+      "elapsed_ms": 3397
+    }
+  ]
+}

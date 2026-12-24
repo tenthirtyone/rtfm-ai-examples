@@ -1,0 +1,65 @@
+{
+  "model": "gpt-6.3-astra",
+  "maxCalls": 1,
+  "created_at": "2026-12-24T06:15:07.972Z",
+  "passed": 2,
+  "total": 3,
+  "rows": [
+    {
+      "id": "active-deploy",
+      "passed": false,
+      "failures": [
+        "no completed answer"
+      ],
+      "result": {
+        "status": "limit_reached",
+        "calls": [
+          "get_project_setting"
+        ],
+        "requests": 2
+      },
+      "elapsed_ms": 4075
+    },
+    {
+      "id": "local-port",
+      "passed": true,
+      "failures": [],
+      "result": {
+        "status": "completed",
+        "answer": {
+          "status": "answered",
+          "answer": "Lantern's local development port is 5178.",
+          "sources": [
+            {
+              "name": "settings.json",
+              "quote": "5178"
+            }
+          ]
+        },
+        "calls": [
+          "get_project_setting"
+        ],
+        "requests": 2
+      },
+      "elapsed_ms": 3541
+    },
+    {
+      "id": "missing-rollback",
+      "passed": true,
+      "failures": [],
+      "result": {
+        "status": "completed",
+        "answer": {
+          "status": "not_found",
+          "answer": "The rollback command is not configured.",
+          "sources": []
+        },
+        "calls": [
+          "get_project_setting"
+        ],
+        "requests": 2
+      },
+      "elapsed_ms": 2994
+    }
+  ]
+}

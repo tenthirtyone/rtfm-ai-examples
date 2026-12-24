@@ -1,0 +1,5 @@
+[
+  { "id": "active-deploy", "question": "Which environment is active, and how do I deploy to it?", "status": "answered", "contains": "npm run deploy:staging", "calls": ["get_project_setting", "get_environment"] },
+  { "id": "local-port", "question": "What is Lantern's local development port?", "status": "answered", "contains": "5178", "calls": ["get_project_setting"] },
+  { "id": "missing-rollback", "question": "What is the rollback command?", "status": "not_found", "contains": "", "calls": ["get_project_setting"] }
+]

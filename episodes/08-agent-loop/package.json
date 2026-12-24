@@ -1,0 +1,13 @@
+{
+  "name": "rtfm-ai-episode-08",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "chat:agent": "node --env-file-if-exists=.env chat.ts",
+    "test": "node --test *.test.ts"
+  }
+}
