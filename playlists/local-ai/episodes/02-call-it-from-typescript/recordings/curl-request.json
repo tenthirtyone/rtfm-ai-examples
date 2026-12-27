@@ -1,0 +1,12 @@
+{
+  "model": "qwen3:8b",
+  "prompt": "Explain what a local language model is in two sentences.",
+  "stream": false,
+  "think": false,
+  "options": {
+    "temperature": 0,
+    "seed": 7,
+    "num_ctx": 4096,
+    "num_predict": 128
+  }
+}

@@ -1,0 +1,1 @@
+{"name":"rtfm-local-service-failure","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"demo":"node demo.ts","prompt":"node prompt.ts","capture":"node capture.ts","test":"node --test client.test.ts"}}

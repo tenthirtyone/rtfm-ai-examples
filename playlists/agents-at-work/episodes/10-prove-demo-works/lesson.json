@@ -1,0 +1,54 @@
+{
+  "title": "Make It Prove the Demo Works",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/81",
+  "status": "companion implemented: real local HTTP demonstrations, evidence-gated briefs and failure/timeout checks; model decisions authored, live model and video unverified",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "covered"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "unsupported"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "extension"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "broken"
+      ],
+      "expected_exit": 2
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"operationId":"replace-with-operation-id","expectedToken":"copy-exact-worker-token-from-inspect","previousWorkerStopped":false,"reviewedBy":"replace-with-reviewer","basis":"Describe verified worker termination and reviewed operation evidence before setting previousWorkerStopped to true."}

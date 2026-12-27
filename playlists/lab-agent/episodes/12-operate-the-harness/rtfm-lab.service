@@ -1,0 +1,28 @@
+[Unit]
+Description=RTFM Lab teaching harness
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=rtfm-lab
+Group=rtfm-lab
+WorkingDirectory=/var/lib/rtfm-lab
+StateDirectory=rtfm-lab
+StateDirectoryMode=0700
+EnvironmentFile=/etc/rtfm-lab/runner.env
+Environment=NODE_BIN=/usr/bin/node
+ExecStart=/bin/sh /opt/rtfm-ai-examples/playlists/lab-agent/episodes/12-operate-the-harness/runner.sh /etc/rtfm-lab/config.json
+Restart=on-failure
+RestartSec=5
+KillMode=control-group
+TimeoutStopSec=300
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/rtfm-lab
+
+[Install]
+WantedBy=multi-user.target

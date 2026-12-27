@@ -1,0 +1,15 @@
+{
+ "provenance":"Authored conversation fixtures, not actual mentions",
+ "account":{"id":"fixture-account-1","username":"rtfm_ai","aiReplyApproval":null,"endpointReplyCapability":"unverified"},
+ "messages":[
+  {"id":"101","author_id":"viewer-1","text":"@rtfm_ai Why did the reusable instructions example give a longer answer?","entities":{"mentions":[{"username":"rtfm_ai"}]},"exists":true,"requestedResponse":true,"optedOut":false,"replied":false},
+  {"id":"102","author_id":"viewer-2","text":"@rtfm_ai Does that work with mine?","entities":{"mentions":[{"username":"rtfm_ai"}]},"exists":true,"requestedResponse":true,"optedOut":false,"replied":false},
+  {"id":"103","author_id":"viewer-3","text":"I saw the reusable instructions video.","entities":{"mentions":[]},"exists":true,"requestedResponse":false,"optedOut":false,"replied":false},
+  {"id":"104","author_id":"viewer-4","text":"@rtfm_ai How can I reset history?","entities":{"mentions":[{"username":"rtfm_ai"}]},"exists":true,"requestedResponse":true,"optedOut":true,"replied":false},
+  {"id":"105","author_id":"viewer-5","text":"@rtfm_ai How can I reset history?","entities":{"mentions":[{"username":"rtfm_ai"}]},"exists":false,"requestedResponse":true,"optedOut":false,"replied":false}
+ ],
+ "knowledge":[
+  {"id":"exceptions","tags":["longer","one-sentence","exception"],"answer":"The instruction explicitly allows a longer response when the user requests a different length or format. That is an allowed exception, not proof that user prompts override every higher-priority instruction.","source":"episodes/03-reusable-instructions/README.md","excerpt":"The three-paragraph request follows the exception explicitly allowed by the instruction.","url":"https://github.com/tenthirtyone/rtfm-ai-examples/tree/main/episodes/03-reusable-instructions"},
+  {"id":"reset","tags":["reset","history"],"answer":"From episode 3, run npm run --silent chat:instructions -- --reset to clear saved history without an API call. This does not remove the reusable instruction.","source":"episodes/03-reusable-instructions/README.md","excerpt":"To clear it without an API call: npm run --silent chat:instructions -- --reset","url":"https://github.com/tenthirtyone/rtfm-ai-examples/tree/main/episodes/03-reusable-instructions"}
+ ]
+}

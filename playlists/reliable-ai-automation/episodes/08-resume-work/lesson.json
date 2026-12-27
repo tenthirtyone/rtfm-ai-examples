@@ -1,0 +1,29 @@
+{
+  "title": "Resume After a Crash",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/reliable-ai-automation",
+  "commands": [
+    {
+      "id": "crash",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "08",
+        "crash"
+      ],
+      "expect": 70,
+      "expected_exit": 70
+    },
+    {
+      "id": "resume",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "08",
+        "resume"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

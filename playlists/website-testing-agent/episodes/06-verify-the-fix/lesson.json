@@ -1,0 +1,40 @@
+{
+  "title": "Verify the Fix by Replaying the Original Journey",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/130",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "verify",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "ci"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "browser"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "verify"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

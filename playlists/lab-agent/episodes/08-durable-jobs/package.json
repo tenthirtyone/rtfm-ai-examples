@@ -1,0 +1,14 @@
+{
+  "name": "rtfm-durable-lab-jobs",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node demo.ts",
+    "test": "node --test *.test.ts",
+    "capture": "node capture.ts",
+    "test:redis": "node --test redis.integration.ts"
+  }
+}

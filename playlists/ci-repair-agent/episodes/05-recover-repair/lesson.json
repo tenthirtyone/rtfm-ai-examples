@@ -1,0 +1,25 @@
+{
+  "title": "Recover When the First Repair Does Not Work",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/95",
+  "status": "local companion implemented; live model, remote PR/CI and video production not verified",
+  "defaultScenario": "recover",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "recover"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

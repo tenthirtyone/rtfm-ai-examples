@@ -1,0 +1,25 @@
+{
+  "title": "Find Compatibility Gaps Beyond a Green Build",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/100",
+  "status": "local companion implemented; live model, real PR and video production not verified",
+  "defaultScenario": "compatibility",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "compatibility"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "capturedAt": "2026-12-24T18:11:02.629Z",
+  "kind": "actual owned Ollama lifecycle and CLI execution",
+  "version": {
+    "version": "0.40.17"
+  },
+  "model": "qwen3:8b",
+  "device": "CPU requested; separate process, existing model blobs read through individual temporary symlinks",
+  "prompt": "Reply with the single word ready.",
+  "available": {
+    "code": 0,
+    "stdout": "ready\n",
+    "stderr": ""
+  },
+  "unavailable": {
+    "code": 1,
+    "stdout": "",
+    "stderr": "Local model unavailable at http://127.0.0.1:46857; start the service and retry\n"
+  },
+  "sharedService": "No stop or restart command issued to the shared service"
+}

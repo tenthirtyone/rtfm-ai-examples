@@ -1,0 +1,1 @@
+{"name":"proxmox-inventory","version":"1.0.0","tools":[{"type":"function","name":"proxmox_inventory","description":"Read nodes and guests visible to the configured Proxmox token.","strict":true,"parameters":{"type":"object","properties":{},"required":[],"additionalProperties":false}}]}

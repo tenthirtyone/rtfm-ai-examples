@@ -1,0 +1,25 @@
+{
+  "title": "Check Setup Instructions in a Clean Environment",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/111",
+  "status": "local companion implemented; live model, real PR and video production not verified",
+  "defaultScenario": "setup",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "setup"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

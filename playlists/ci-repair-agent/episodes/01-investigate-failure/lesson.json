@@ -1,0 +1,25 @@
+{
+  "title": "Give an Agent a Failed Build to Investigate",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/78",
+  "status": "local companion implemented; live model, remote PR/CI and video production not verified",
+  "defaultScenario": "inspect",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "inspect"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "protectedVmIds": [9100, 9300],
+  "managed": [
+    {"node":"pve","vmid":9200,"owner":"rtfm-plan:REPLACE_WITH_APPROVED_PLAN_ID","disposable":true}
+  ],
+  "maxDiskGiB":64
+}

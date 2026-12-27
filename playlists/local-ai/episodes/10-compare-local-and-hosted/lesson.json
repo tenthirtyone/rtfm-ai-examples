@@ -1,0 +1,1 @@
+{"title":"Local or Hosted? Use the Evidence","issue":"https://github.com/tenthirtyone/rtfm_ai/issues/70","status":"companion and adapter contract tests verified; actual local baseline included; paid hosted comparison and video production pending","commands":[{"argv":["npm","run","demo"],"expected_exit":0},{"argv":["npm","test"],"expected_exit":0}]}

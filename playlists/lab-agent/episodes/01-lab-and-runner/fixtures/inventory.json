@@ -1,0 +1,1 @@
+{"kind":"fictional teaching inventory, not the user's lab","capturedAt":"2026-12-24T12:00:00.000Z","node":"demo-pve","physicalCores":12,"logicalCpus":20,"availableMemoryMiB":32768,"storage":{"name":"local-lvm","availableGiB":120,"active":true},"bridges":["vmbr0"],"guestIds":[100,101]}

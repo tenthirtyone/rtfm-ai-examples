@@ -1,0 +1,37 @@
+{
+  "title": "Resolve Ambiguous Dates and Units Explicitly",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/122",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "ambiguity",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "ambiguity"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "ambiguity",
+        "--decisions",
+        "fixtures/decisions.json"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

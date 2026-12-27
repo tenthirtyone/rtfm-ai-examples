@@ -1,0 +1,34 @@
+{
+  "title": "Run Your First Local Model",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/61",
+  "status": "companion and actual local inference verified; video production pending",
+  "defaultScenario": "terminal",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "prompt",
+        "--",
+        "--replay",
+        "Explain what a local language model is in two sentences."
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

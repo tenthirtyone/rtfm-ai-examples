@@ -1,0 +1,11 @@
+{
+ "provenance":"Authored metric snapshots, not actual @rtfm_ai analytics",
+ "posts":[
+  {"id":"201","purpose":"teaching","hook":"statement","createdAt":"2026-12-01T14:00:00Z","observedAt":"2026-12-02T14:00:00Z","metrics":{"impression_count":1000,"like_count":20,"reply_count":5,"retweet_count":3,"quote_count":2},"unavailable":{"url_link_clicks":"Not included in this snapshot"}},
+  {"id":"202","purpose":"teaching","hook":"question","createdAt":"2026-12-03T14:00:00Z","observedAt":"2026-12-04T14:00:00Z","metrics":{"impression_count":500,"like_count":15,"reply_count":3,"retweet_count":2,"quote_count":1},"unavailable":{"url_link_clicks":"Not included in this snapshot"}},
+  {"id":"203","purpose":"announcement","hook":"release","createdAt":"2026-12-05T14:00:00Z","observedAt":"2026-12-06T14:00:00Z","metrics":{"impression_count":10000,"like_count":100,"reply_count":5,"retweet_count":10,"quote_count":5}},
+  {"id":"204","purpose":"teaching","hook":"question","createdAt":"2026-12-07T14:00:00Z","observedAt":"2026-12-07T20:00:00Z","metrics":{"impression_count":800,"like_count":30,"reply_count":4,"retweet_count":2,"quote_count":1}},
+  {"id":"205","purpose":"teaching","hook":"statement","createdAt":"2026-12-08T14:00:00Z","observedAt":"2026-12-09T14:00:00Z","metrics":{"like_count":10,"reply_count":2,"retweet_count":1,"quote_count":0},"unavailable":{"impression_count":"Omitted by fixture API response"}},
+  {"id":"206","purpose":"teaching","hook":"question","createdAt":"2026-12-10T14:00:00Z","observedAt":"2026-12-11T14:00:00Z","metrics":{"impression_count":0,"like_count":0,"reply_count":0,"retweet_count":0,"quote_count":0}}
+ ]
+}

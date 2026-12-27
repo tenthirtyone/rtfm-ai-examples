@@ -1,0 +1,12 @@
+{
+  "name": "rtfm-documentation-05-reproduce-clean-setup",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node --env-file-if-exists=.env demo.ts",
+    "test": "node --test agent.test.ts"
+  }
+}

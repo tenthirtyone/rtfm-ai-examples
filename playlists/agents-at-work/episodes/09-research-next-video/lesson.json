@@ -1,0 +1,44 @@
+{
+  "title": "Build an Agent That Researches Your Next Video",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/80",
+  "status": "companion implemented: three offline research dispositions, citation and coverage checks verified; live model and video unverified",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "covered"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "unsupported"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "extension"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

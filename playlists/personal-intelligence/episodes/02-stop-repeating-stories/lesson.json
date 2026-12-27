@@ -1,0 +1,25 @@
+{
+  "title": "Stop Reporting the Same Story Twice",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/73",
+  "status": "example implemented; video production pending",
+  "defaultScenario": "duplicates",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "duplicates"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

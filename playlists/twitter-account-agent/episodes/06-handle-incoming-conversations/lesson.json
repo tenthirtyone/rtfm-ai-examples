@@ -1,0 +1,22 @@
+{
+  "title": "Handle Incoming Mentions with Useful Replies",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/136",
+  "status": "local companion implemented; live account/model and video production not verified",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

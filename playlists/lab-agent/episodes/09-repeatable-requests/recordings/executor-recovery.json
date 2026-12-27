@@ -1,0 +1,144 @@
+{
+  "capturedAt": "2026-12-24T19:01:06.931Z",
+  "source": "Actual worker SIGKILL, separate-process reviewed release and recovery; external VM is a persistent fixture",
+  "interrupted": {
+    "code": null,
+    "signal": "SIGKILL"
+  },
+  "before": {
+    "request": {
+      "spec": {
+        "id": "crashed-request",
+        "kind": "redis-vm",
+        "target": "demo-pve",
+        "name": "demo-redis"
+      },
+      "allocation": {
+        "vmid": 9200
+      },
+      "state": "intent",
+      "receipt": {
+        "target": "demo-pve",
+        "allocation": {
+          "vmid": 9200
+        },
+        "reason": "Persisted before external submission"
+      },
+      "approved": true
+    },
+    "executor": {
+      "requestId": "crashed-request",
+      "token": "b320a4ff-497c-4d6c-a28b-bcb7a7399195"
+    }
+  },
+  "blocked": {
+    "status": "busy",
+    "request": {
+      "spec": {
+        "id": "crashed-request",
+        "kind": "redis-vm",
+        "target": "demo-pve",
+        "name": "demo-redis"
+      },
+      "allocation": {
+        "vmid": 9200
+      },
+      "state": "intent",
+      "receipt": {
+        "target": "demo-pve",
+        "allocation": {
+          "vmid": 9200
+        },
+        "reason": "Persisted before external submission"
+      },
+      "approved": true
+    }
+  },
+  "afterRelease": {
+    "request": {
+      "spec": {
+        "id": "crashed-request",
+        "kind": "redis-vm",
+        "target": "demo-pve",
+        "name": "demo-redis"
+      },
+      "allocation": {
+        "vmid": 9200
+      },
+      "state": "intent",
+      "receipt": {
+        "target": "demo-pve",
+        "allocation": {
+          "vmid": 9200
+        },
+        "reason": "Persisted before external submission"
+      },
+      "approved": true
+    },
+    "executor": null
+  },
+  "resumed": {
+    "status": "complete",
+    "request": {
+      "spec": {
+        "id": "crashed-request",
+        "kind": "redis-vm",
+        "target": "demo-pve",
+        "name": "demo-redis"
+      },
+      "allocation": {
+        "vmid": 9200
+      },
+      "state": "complete",
+      "receipt": {
+        "state": "owned-ready",
+        "details": {
+          "source": "persistent deterministic fixture, not a live lab",
+          "resources": [
+            {
+              "key": "vm:demo-pve:9200",
+              "owner": "crashed-request",
+              "ready": 1
+            }
+          ]
+        }
+      },
+      "approved": true
+    }
+  },
+  "replayed": {
+    "status": "reused",
+    "request": {
+      "spec": {
+        "id": "crashed-request",
+        "kind": "redis-vm",
+        "target": "demo-pve",
+        "name": "demo-redis"
+      },
+      "allocation": {
+        "vmid": 9200
+      },
+      "state": "complete",
+      "receipt": {
+        "state": "owned-ready",
+        "details": {
+          "source": "persistent deterministic fixture, not a live lab",
+          "resources": [
+            {
+              "key": "vm:demo-pve:9200",
+              "owner": "crashed-request",
+              "ready": 1
+            }
+          ]
+        }
+      },
+      "approved": true
+    }
+  },
+  "submissions": [
+    {
+      "job": "crashed-request",
+      "count": 1
+    }
+  ]
+}

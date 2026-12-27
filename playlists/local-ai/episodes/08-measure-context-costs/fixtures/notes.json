@@ -1,0 +1,9 @@
+[
+ {"id":"n1","text":"Fix the broken login button before Friday.","expected":"action","basis":"Explicit deadline"},
+ {"id":"n2","text":"SQLite uses a single file for a database.","expected":"reference","basis":"Factual information"},
+ {"id":"n3","text":"Maybe a video comparing terminal workflows would be useful someday.","expected":"idea","basis":"Tentative possibility"},
+ {"id":"n4","text":"Read the API docs.","expected":"reference","basis":"Local guide routes documentation reading without an owner or date to reference"},
+ {"id":"n5","text":"Look into retries.","expected":"idea","basis":"Uncommitted investigation without owner or deadline"},
+ {"id":"n6","text":"Tomorrow: look into retries.","expected":"action","basis":"Explicit deadline overrides tentative investigation"},
+ {"id":"n7","text":"Blue notebook.","expected":"unsure","basis":"Insufficient intent or factual meaning"}
+]

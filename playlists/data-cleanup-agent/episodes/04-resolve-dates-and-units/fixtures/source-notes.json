@@ -1,0 +1,8 @@
+{
+  "provenance":"Authored source-owner notes for fictional customer snapshot exports, not inferred from column names",
+  "canonicalFields":["entityId","name","email","joinedDate","balanceCents"],
+  "sources": {
+    "a.csv": {"evidenceId":"NOTE-A","snapshotOrder":1,"identityNamespace":"global-customer","mapping":{"entityId":"customer_id","name":"name","email":"email","joinedDate":"joined","balanceCents":"amount"},"amountUnit":"cents","dateOrder":"ISO","meaning":"One customer balance snapshot per row. customer_id is a global customer ID. amount is USD cents. joined is ISO date. region remains source metadata."},
+    "b.csv": {"evidenceId":"NOTE-B","snapshotOrder":2,"identityNamespace":"global-customer","mapping":{"entityId":"client_ref","name":"full_name","email":"email_address","joinedDate":"start_date","balanceCents":"amount"},"amountUnitColumn":"amount_unit","dateOrderColumn":"locale","dateOrders":{"GB":"DMY","ISO":"ISO"},"recordIdColumn":"row_id","meaning":"client_ref uses the same global customer namespace as A. row_id is only an export-local row ID. amount_unit=USD means major units. Unknown units require a decision. GB dates are day-first; unknown locale is not evidence of date order. This later snapshot supplies the current display name only when identity and other facts agree."}
+  }
+}

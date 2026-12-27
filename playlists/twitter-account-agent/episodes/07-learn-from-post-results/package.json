@@ -1,0 +1,13 @@
+{
+  "name": "rtfm-twitter-metrics",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node --env-file-if-exists=.env demo.ts",
+    "collect": "node --env-file-if-exists=.env collect.ts",
+    "test": "node --test agent.test.ts"
+  }
+}

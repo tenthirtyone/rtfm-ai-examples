@@ -1,0 +1,1 @@
+import {mkdir,writeFile} from 'node:fs/promises';import {scenario} from './scenario.ts';const value={capturedAt:new Date().toISOString(),...await scenario()};await mkdir(new URL('recordings/',import.meta.url),{recursive:true});await writeFile(new URL('recordings/replay.json',import.meta.url),JSON.stringify(value,null,2)+'\n');console.log(JSON.stringify(value,null,2));

@@ -1,0 +1,87 @@
+{
+  "capturedAt": "2026-12-24T19:23:30.965Z",
+  "source": "Actual disposable PostgreSQL cluster: one approved database dropped; shared server, second database/data and both roles retained",
+  "postgresVersion": "16.9 (Ubuntu 16.9-0ubuntu0.24.04.1)",
+  "plan": {
+    "id": "a968280e-0f65-494d-89b6-cc209a16c6c8",
+    "before": {
+      "resource": {
+        "targetId": "owned-local-postgres",
+        "database": "disposable_notes",
+        "role": "notes_app",
+        "requestId": "notes-request",
+        "databaseOid": "16388",
+        "roleOid": "16385",
+        "disposable": true
+      },
+      "serverStarted": "2026-12-24T19:23:31.808Z",
+      "objects": [
+        "public.demo_items (r)"
+      ]
+    },
+    "impact": [
+      "Permanently remove database owned-local-postgres/disposable_notes (OID 16388)",
+      "Remove every object and all rows in this database at execution time",
+      "Observed relations: public.demo_items (r)",
+      "Retain application role notes_app, other databases and the shared PostgreSQL server",
+      "No tested backup is asserted by this plan"
+    ]
+  },
+  "result": {
+    "plan": {
+      "id": "a968280e-0f65-494d-89b6-cc209a16c6c8",
+      "before": {
+        "resource": {
+          "targetId": "owned-local-postgres",
+          "database": "disposable_notes",
+          "role": "notes_app",
+          "requestId": "notes-request",
+          "databaseOid": "16388",
+          "roleOid": "16385",
+          "disposable": true
+        },
+        "serverStarted": "2026-12-24T19:23:31.808Z",
+        "objects": [
+          "public.demo_items (r)"
+        ]
+      },
+      "impact": [
+        "Permanently remove database owned-local-postgres/disposable_notes (OID 16388)",
+        "Remove every object and all rows in this database at execution time",
+        "Observed relations: public.demo_items (r)",
+        "Retain application role notes_app, other databases and the shared PostgreSQL server",
+        "No tested backup is asserted by this plan"
+      ]
+    },
+    "state": "complete",
+    "approved": true,
+    "result": {
+      "dropAcknowledged": true,
+      "databaseAbsent": true,
+      "reason": "Approved database removal verified"
+    }
+  },
+  "verification": {
+    "serverStartedBefore": "2026-12-24T19:23:31.808Z",
+    "serverStartedAfter": "2026-12-24T19:23:31.808Z",
+    "remainingDatabases": [
+      {
+        "datname": "keep_reports",
+        "oid": "16392"
+      }
+    ],
+    "remainingRoles": [
+      {
+        "rolname": "notes_app"
+      },
+      {
+        "rolname": "reports_app"
+      }
+    ]
+  },
+  "retainedRows": [
+    {
+      "value": "keep-me"
+    }
+  ]
+}

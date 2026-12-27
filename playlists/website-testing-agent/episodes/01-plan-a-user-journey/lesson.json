@@ -1,0 +1,40 @@
+{
+  "title": "Turn a User Journey into Browser Actions",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/125",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "plan",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "ci"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "browser"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "plan"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

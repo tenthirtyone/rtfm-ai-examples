@@ -1,0 +1,50 @@
+{
+  "scope": "Local companion evaluations only; no live lab or model evaluation",
+  "startedAt": "2026-12-24T19:28:26.129Z",
+  "finishedAt": "2026-12-24T19:28:44.678Z",
+  "status": "failed",
+  "source": "Actual CLI run with deliberately nonexistent Redis executable paths",
+  "expectedExit": 1,
+  "observedExit": 1,
+  "results": [
+    {
+      "id": "redis-health",
+      "evidence": "Real temporary loopback Redis; guest install and boot identity simulated",
+      "status": "failed",
+      "counts": {
+        "tests": 4,
+        "pass": 2,
+        "fail": 2,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    {
+      "id": "postgres-requests",
+      "evidence": "Real temporary PostgreSQL cluster; no VM or remote lab",
+      "status": "passed",
+      "counts": {
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    {
+      "id": "postgres-cleanup",
+      "evidence": "Real temporary PostgreSQL cluster; no VM or remote lab",
+      "status": "passed",
+      "counts": {
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Your Agent Crashed. Did the VM Get Created?",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/11",
+  "status": "companion implemented: durable journal, Proxmox/Redis integration, reviewed recovery and local process/HTTPS/Redis tests; live lab and video unverified",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Choose What Fits in the Request",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/context-engineering",
+  "commands": [
+    {
+      "id": "wide",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "07",
+        "wide"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "tight",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "07",
+        "tight"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

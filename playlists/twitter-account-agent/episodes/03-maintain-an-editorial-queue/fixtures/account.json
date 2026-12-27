@@ -1,0 +1,10 @@
+{
+  "provenance":"Authored teaching configuration; not a verified live account configuration",
+  "expectedUsername":"rtfm_ai",
+  "expectedId":"fixture-account-1",
+  "declaredScopes":["users.read","tweet.read","tweet.write"],
+  "permittedActions":["read","draft","queue"],
+  "voice":{"style":"direct, practical, concrete","hooks":{"question":"Why repeat the same instruction?","lesson":"Put the default where every request can use it.","announcement":"Reusable instructions, from the CLI."},"avoid":["unsupported guarantees","invented benchmarks"]},
+  "schedule":{"timeZone":"UTC","slots":["14:00","20:00"],"maxPerDay":2},
+  "note":"These are local queue times, not a running scheduler or posts scheduled on X."
+}

@@ -1,0 +1,6 @@
+[
+ {"id":"T100","subject":"Deployment blocked","body":"Every staging deployment fails with E_LOCK_409 even when no other deployment is running. Please investigate."},
+ {"id":"T101","subject":"Invoice question","body":"Please explain why my invoice has two workspace charges this month."},
+ {"id":"T102","subject":"Help","body":"It doesn't work. Can you fix it?"},
+ {"id":"T103","subject":"Export activity","body":"Where can a workspace owner export activity records?"}
+]

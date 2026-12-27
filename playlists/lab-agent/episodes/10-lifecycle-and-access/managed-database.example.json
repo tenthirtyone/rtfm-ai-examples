@@ -1,0 +1,9 @@
+{
+  "targetId":"chosen-managed-postgres",
+  "database":"demo_notes",
+  "role":"demo_notes_app",
+  "requestId":"COPY_ORIGINAL_REQUEST_ID",
+  "databaseOid":"COPY_DATABASE_OID_FROM_TRUSTED_RECEIPT",
+  "roleOid":"COPY_ROLE_OID_FROM_TRUSTED_RECEIPT",
+  "disposable":true
+}

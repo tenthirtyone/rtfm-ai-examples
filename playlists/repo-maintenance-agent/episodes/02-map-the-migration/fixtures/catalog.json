@@ -1,0 +1,24 @@
+{
+  "provenance": "Authored local package releases; not npm registry news",
+  "objective": "Adopt the supported formatter API while preserving downstream report output on Node 24",
+  "candidates": [
+    {
+      "name": "@rtfm-fixture/formatter",
+      "version": "2.0.0",
+      "relationship": "direct",
+      "guide": "formatter-2.md"
+    },
+    {
+      "name": "@rtfm-fixture/formatter",
+      "version": "3.0.0",
+      "relationship": "direct",
+      "guide": "formatter-3.md"
+    },
+    {
+      "name": "@rtfm-fixture/labels",
+      "version": "1.1.0",
+      "relationship": "transitive",
+      "note": "Unrelated header styling proposal; no direct application import or required upgrade for formatter 2."
+    }
+  ]
+}

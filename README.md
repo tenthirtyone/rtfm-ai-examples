@@ -38,3 +38,40 @@ npm run --silent prompt -- "Explain prompt engineering in two sentences."
 The helper has no package dependencies; Node 24 runs its TypeScript directly. The episode guide covers the initial curl request, the returned JSON, troubleshooting, and what to try next.
 
 Keep `.env` local. Only the empty `.env.example` belongs in Git. This repo contains the viewer examples, not channel recordings or production assets.
+
+## More video companions
+
+The original ten lessons above retain their existing paths. These four series add 40 self-contained companions with source, fixtures, recorded API responses where used, and follow-along commands:
+
+- [Context Engineering](playlists/context-engineering/README.md) — 10 lessons
+- [MCP by Building](playlists/mcp-by-building/README.md) — 10 lessons
+- [Reliable AI Automation](playlists/reliable-ai-automation/README.md) — 10 lessons
+- [Coding with Codex](playlists/coding-with-codex/README.md) — 10 lessons
+
+These guides match the produced review videos; publication links are not yet available. Exact recorded requests in these four series run without an API key. See each lesson for setup and limitations.
+
+## Planned lessons in progress
+
+- [Build Your Personal Intelligence Agent](playlists/personal-intelligence/README.md) — six companion lessons implemented with fictional sources, offline demonstrations, and an optional live-model mode; video production is pending.
+
+- [Build an Agent That Fixes Failed Builds](playlists/ci-repair-agent/README.md) — six local companion lessons; live model, real PR/CI, and video production remain unverified.
+
+- [Build a Support Agent That Resolves Requests](playlists/support-resolution-agent/README.md) — six local companion lessons with fictional accounts and real HTTP checks; live model and video production remain unverified.
+
+- [Build an Agent That Keeps Documentation Accurate](playlists/documentation-agent/README.md) — six local companion lessons with executable documentation checks; live model, real PR, and video production remain unverified.
+
+- [Build an Agent That Maintains Your Repo](playlists/repo-maintenance-agent/README.md) — six companions with real fixture-package migrations and compatibility checks; live model, real PR, and video production remain unverified.
+
+- [Build an Agent That Investigates Incidents](playlists/incident-agent/README.md) — six local companions with controlled service failures and observed recovery; live model and video production remain unverified.
+
+- [Build an Agent That Cleans Up Data](playlists/data-cleanup-agent/README.md) — six local companions with traceable CSV transformations and reconciliation; live model and video production remain unverified.
+
+- [Build an Agent That Tests Your Website](playlists/website-testing-agent/README.md) — six companions with real Chromium journeys, saved evidence and replay verification; live model and video production remain unverified.
+
+- [Create an Agent to Run Your Twitter/X Account](playlists/twitter-account-agent/README.md) — eight companions cover account setup, drafts, publishing, threads, conversations, results and source corrections. Live account/model runs and video production remain unverified.
+
+- [Local AI: Run It, Measure It, Decide](playlists/local-ai/README.md) — ten companions cover local inference, classification, comparisons, context costs, service failures and a local/hosted evaluator. Real local captures are included; the paired hosted run and video production remain unverified.
+
+- [Build an Agent That Runs Your Lab](playlists/lab-agent/README.md) — twelve companions cover bootstrap, Redis/PostgreSQL delivery, recovery, lifecycle operations, evaluations and service operation, with local integration evidence; systemd deployment and live lab verification remain.
+
+- [Agents at Work](playlists/agents-at-work/README.md) — links the eight shared workflow lessons and adds source-backed video research and verified local demonstrations. Optional live model runs and video production remain unverified.

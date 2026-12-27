@@ -1,0 +1,25 @@
+{
+  "title": "Produce an Incident Timeline and a Useful Follow-Up",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/118",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "timeline",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "timeline"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

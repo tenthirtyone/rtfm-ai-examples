@@ -1,0 +1,36 @@
+{
+  "title": "Turn a Bug into a Failing Test",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/coding-with-codex",
+  "commands": [
+    {
+      "id": "red",
+      "argv": [
+        "node",
+        "demo.ts",
+        "06",
+        "red"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "diff",
+      "argv": [
+        "node",
+        "demo.ts",
+        "06",
+        "diff"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "green",
+      "argv": [
+        "node",
+        "demo.ts",
+        "06",
+        "green"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

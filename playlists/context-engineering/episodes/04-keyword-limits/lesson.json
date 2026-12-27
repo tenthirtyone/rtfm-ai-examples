@@ -1,0 +1,28 @@
+{
+  "title": "When Keyword Search Misses the Point",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/context-engineering",
+  "commands": [
+    {
+      "id": "exact",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "04",
+        "exact"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "paraphrase",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "04",
+        "paraphrase"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

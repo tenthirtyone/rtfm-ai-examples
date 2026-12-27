@@ -1,0 +1,25 @@
+{
+  "title": "Make the Agent Choose a Repair from the Evidence",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/93",
+  "status": "local companion implemented; live model, remote PR/CI and video production not verified",
+  "defaultScenario": "repair",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "repair"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

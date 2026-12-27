@@ -1,0 +1,12 @@
+{
+  "name": "rtfm-coding-with-codex",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test cli/tracker.test.ts",
+    "demo": "node --env-file-if-exists=.env demo.ts"
+  }
+}

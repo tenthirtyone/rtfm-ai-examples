@@ -1,0 +1,6 @@
+[
+ {"id":"rollback-paraphrase","question":"How can I revert an unsuccessful launch?","source":"deployment.md#rollback","status":"answered","contains":"npm run release:restore"},
+ {"id":"exact-error-code","question":"What does E_LOCK_409 mean?","source":"errors.md#E_LOCK_409","status":"answered","contains":"lock"},
+ {"id":"audit-retention","question":"How long are audit events retained?","source":"retention.md#audit-events","status":"answered","contains":"30"},
+ {"id":"unknown-refund","question":"How many days do I have to request a refund?","source":null,"status":"insufficient_evidence","contains":""}
+]

@@ -1,0 +1,16 @@
+{
+  "name": "rtfm-website-05-cover-session-and-edge-cases",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node --env-file-if-exists=.env demo.ts",
+    "test": "node --test agent.test.ts",
+    "browser": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "1.66.1"
+  }
+}

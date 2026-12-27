@@ -1,0 +1,28 @@
+{
+  "title": "Process a Batch Without Losing Control",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/reliable-ai-automation",
+  "commands": [
+    {
+      "id": "serial",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "09",
+        "serial"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "parallel",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "09",
+        "parallel"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

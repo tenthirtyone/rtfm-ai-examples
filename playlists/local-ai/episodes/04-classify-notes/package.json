@@ -1,0 +1,14 @@
+{
+  "name": "rtfm-local-ai-04-classify-notes",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node --env-file-if-exists=.env demo.ts",
+    "capture": "node --env-file-if-exists=.env capture.ts",
+    "inspect": "node --env-file-if-exists=.env inspect.ts",
+    "test": "node --test classify.test.ts"
+  }
+}

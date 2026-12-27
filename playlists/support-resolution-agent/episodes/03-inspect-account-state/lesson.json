@@ -1,0 +1,25 @@
+{
+  "title": "Inspect Account State Before Promising a Fix",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/103",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "inspect",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "inspect"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

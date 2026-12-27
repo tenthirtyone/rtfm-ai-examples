@@ -1,0 +1,25 @@
+{
+  "title": "Build an Editorial Queue the Agent Can Maintain",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/133",
+  "status": "local companion implemented; live account, live model and video production not verified",
+  "defaultScenario": "queue",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "queue"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

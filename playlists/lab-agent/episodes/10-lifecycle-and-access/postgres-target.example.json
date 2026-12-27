@@ -1,0 +1,1 @@
+{"id":"chosen-managed-postgres","host":"127.0.0.1","port":15432,"provisioner":"rtfm_provisioner","credentialFile":"/absolute/path/to/provisioning-credential"}

@@ -1,0 +1,26 @@
+{
+  "kind": "actual disposable Redis process on loopback; not a guest VM or guest reboot",
+  "capturedAt": "2026-12-24T18:33:25.967Z",
+  "version": "Redis server v=7.0.15 sha=00000000:0 malloc=jemalloc-5.3.0 bits=64 build=9d5b9ad0902a17d6",
+  "initial": {
+    "endpoint": "redis://127.0.0.1:44475",
+    "username": "rtfm",
+    "ping": "PONG",
+    "writeReadDelete": "verified",
+    "keyPrefix": "rtfm:health:",
+    "credential": "not included"
+  },
+  "unauthenticatedRejected": true,
+  "wrongCredentialRejected": true,
+  "adminCommandRejected": true,
+  "stoppedRejected": true,
+  "afterRestart": {
+    "endpoint": "redis://127.0.0.1:44475",
+    "username": "rtfm",
+    "ping": "PONG",
+    "writeReadDelete": "verified",
+    "keyPrefix": "rtfm:health:",
+    "credential": "not included"
+  },
+  "secretHandling": "Ephemeral credential and temporary config deleted; no password in this capture"
+}

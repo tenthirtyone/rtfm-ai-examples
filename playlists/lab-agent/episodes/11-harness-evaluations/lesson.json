@@ -1,0 +1,30 @@
+{
+  "title": "Test Your Lab Agent Before You Trust It",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/17",
+  "status": "companion implemented: seven local evaluation suites and failure reporting verified; live lab and video unverified",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "evaluate"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

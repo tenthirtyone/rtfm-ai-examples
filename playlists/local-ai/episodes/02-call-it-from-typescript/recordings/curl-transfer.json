@@ -1,0 +1,9 @@
+{
+  "mode": "actual curl request to local Ollama",
+  "startedAt": "2026-12-24T17:56:30.942998+00:00",
+  "httpCode": 200,
+  "timeToFirstByteSeconds": 0.399584,
+  "totalSeconds": 0.399668,
+  "request": "curl-request.json",
+  "response": "curl-response.json"
+}

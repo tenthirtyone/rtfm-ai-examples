@@ -1,0 +1,40 @@
+{
+  "title": "Test the Journey Across Sessions and Edge Cases",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/129",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "matrix",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "ci"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "browser"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "matrix"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

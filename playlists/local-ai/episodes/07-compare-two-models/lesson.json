@@ -1,0 +1,22 @@
+{
+  "title": "Compare Two Models Fairly",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/67",
+  "status": "companion and actual two-model comparison verified; video production pending",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

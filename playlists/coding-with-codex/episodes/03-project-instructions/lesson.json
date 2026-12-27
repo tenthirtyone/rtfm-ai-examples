@@ -1,0 +1,26 @@
+{
+  "title": "Add Project Instructions",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/coding-with-codex",
+  "commands": [
+    {
+      "id": "instructions",
+      "argv": [
+        "node",
+        "demo.ts",
+        "03",
+        "instructions"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "check",
+      "argv": [
+        "node",
+        "demo.ts",
+        "03",
+        "check"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

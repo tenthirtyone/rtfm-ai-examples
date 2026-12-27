@@ -1,0 +1,39 @@
+{
+  "title": "Return Results the Client Can Use",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/mcp-by-building",
+  "commands": [
+    {
+      "id": "found",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "04",
+        "found"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "missing",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "04",
+        "missing"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "error",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "04",
+        "error"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

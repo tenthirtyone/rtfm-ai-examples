@@ -1,0 +1,45 @@
+{
+  "kind": "actual disposable PostgreSQL cluster; no Proxmox guest",
+  "capturedAt": "2026-12-24T18:39:19.893Z",
+  "version": "16.9 (Ubuntu 16.9-0ubuntu0.24.04.1)",
+  "first": {
+    "id": "47b2cb01-c126-4a67-800b-0a5473c8ad28",
+    "targetId": "owned-local-postgres",
+    "host": "127.0.0.1",
+    "port": 44075,
+    "database": "demo_notes",
+    "role": "notes_app",
+    "credentialReference": "ephemeral credential removed with owned cluster",
+    "status": "ready",
+    "serverStarted": "2026-12-24T18:39:19.490Z",
+    "verification": {
+      "value": 1,
+      "role": "notes_app",
+      "database": "demo_notes",
+      "owner": "notes_app"
+    }
+  },
+  "second": {
+    "id": "5c198ef3-eeae-4929-bded-6479da0700b9",
+    "targetId": "owned-local-postgres",
+    "host": "127.0.0.1",
+    "port": 44075,
+    "database": "demo_reports",
+    "role": "reports_app",
+    "credentialReference": "ephemeral credential removed with owned cluster",
+    "status": "ready",
+    "serverStarted": "2026-12-24T18:39:19.490Z",
+    "verification": {
+      "value": 1,
+      "role": "reports_app",
+      "database": "demo_reports",
+      "owner": "reports_app"
+    }
+  },
+  "sameServerReused": true,
+  "duplicateRejected": true,
+  "crossDatabaseRejected": true,
+  "wrongPasswordRejected": true,
+  "createDatabaseRejected": true,
+  "vmCreations": 0
+}

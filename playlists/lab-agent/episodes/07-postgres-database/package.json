@@ -1,0 +1,16 @@
+{
+  "name": "rtfm-lab-postgres",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node demo.ts",
+    "capture": "node capture.ts",
+    "test": "node --test database.test.ts servers.test.ts"
+  },
+  "dependencies": {
+    "postgres": "3.4.9"
+  }
+}

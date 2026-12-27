@@ -1,0 +1,25 @@
+{
+  "title": "Make the Brief Fresh, Even When Sources Fail",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/75",
+  "status": "example implemented; video production pending",
+  "defaultScenario": "freshness",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "freshness"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

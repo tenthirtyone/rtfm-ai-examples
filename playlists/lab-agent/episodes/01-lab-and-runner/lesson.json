@@ -1,0 +1,1 @@
+{"title":"Build an AI Lab Manager: Start with the Lab","issue":"https://github.com/tenthirtyone/rtfm_ai/issues/4","status":"offline companion verified; real template, runner and video production pending","commands":[{"argv":["npm","run","demo"],"expected_exit":0},{"argv":["npm","test"],"expected_exit":0},{"argv":["npm","run","runner"],"expected_exit":0}]}

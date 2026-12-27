@@ -1,0 +1,6 @@
+row_id,client_ref,full_name,email_address,start_date,locale,amount,amount_unit,note
+b101,c001,Ada Rivera,ada@example.test,02/01/2026,GB,12.50,USD,Confirmed name update
+b102,c006,Nina West,nina@example.test,13/04/2026,GB,4.00,USD,New customer
+b103,,Lee Park,lee@example.test,03/04/2026,unknown,5.00,USD,Legacy record without a global ID
+b104,c007,Jordan Doe,jordan@example.test,2026-05-01,ISO,7,unknown,Legacy amount unit not recorded
+b105,c008,Rae Li,rae@example.test,2026-06-01,ISO,bad,USD,Amount requires source correction

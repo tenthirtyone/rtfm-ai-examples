@@ -1,0 +1,339 @@
+{
+  "capturedAt": "2026-12-24T19:09:40.423Z",
+  "source": "Actual local HTTPS transport and SQLite persistence; Proxmox state, SSH readiness and Redis installation are synthetic fixtures",
+  "running": {
+    "status": "running",
+    "request": {
+      "spec": {
+        "id": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+        "kind": "redis-vm",
+        "target": "pve",
+        "name": "redis-one"
+      },
+      "allocation": {
+        "vmid": 9200
+      },
+      "state": "running",
+      "receipt": {
+        "state": "owned-running",
+        "details": {
+          "source": "Proxmox inventory plus saved durable job",
+          "planId": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+          "node": "pve",
+          "vmid": 9200,
+          "name": "redis-one",
+          "guestVisible": true,
+          "durableStatus": "running",
+          "steps": [
+            {
+              "stage": "clone",
+              "state": "running",
+              "task": "UPID:pve:3e9:00005678:12345678:qmclone:9000:demo@pve:",
+              "evidence": "{\"ownedGuest\":9200,\"taskStatus\":\"running\"}",
+              "action": null
+            },
+            {
+              "stage": "configure",
+              "state": "queued",
+              "task": null,
+              "evidence": null,
+              "action": null
+            },
+            {
+              "stage": "resize",
+              "state": "queued",
+              "task": null,
+              "evidence": null,
+              "action": null
+            },
+            {
+              "stage": "start",
+              "state": "queued",
+              "task": null,
+              "evidence": null,
+              "action": null
+            },
+            {
+              "stage": "guest-install",
+              "state": "queued",
+              "task": null,
+              "evidence": null,
+              "action": null
+            }
+          ]
+        }
+      },
+      "approved": true
+    }
+  },
+  "stillRunning": {
+    "status": "running",
+    "request": {
+      "spec": {
+        "id": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+        "kind": "redis-vm",
+        "target": "pve",
+        "name": "redis-one"
+      },
+      "allocation": {
+        "vmid": 9200
+      },
+      "state": "running",
+      "receipt": {
+        "state": "owned-running",
+        "details": {
+          "source": "Proxmox inventory plus saved durable job",
+          "planId": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+          "node": "pve",
+          "vmid": 9200,
+          "name": "redis-one",
+          "guestVisible": true,
+          "durableStatus": "running",
+          "steps": [
+            {
+              "stage": "clone",
+              "state": "running",
+              "task": "UPID:pve:3e9:00005678:12345678:qmclone:9000:demo@pve:",
+              "evidence": "{\"ownedGuest\":9200,\"taskStatus\":\"running\"}",
+              "action": null
+            },
+            {
+              "stage": "configure",
+              "state": "queued",
+              "task": null,
+              "evidence": null,
+              "action": null
+            },
+            {
+              "stage": "resize",
+              "state": "queued",
+              "task": null,
+              "evidence": null,
+              "action": null
+            },
+            {
+              "stage": "start",
+              "state": "queued",
+              "task": null,
+              "evidence": null,
+              "action": null
+            },
+            {
+              "stage": "guest-install",
+              "state": "queued",
+              "task": null,
+              "evidence": null,
+              "action": null
+            }
+          ]
+        }
+      },
+      "approved": true
+    }
+  },
+  "cloneCountWhileRunning": 1,
+  "completed": {
+    "status": "complete",
+    "request": {
+      "spec": {
+        "id": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+        "kind": "redis-vm",
+        "target": "pve",
+        "name": "redis-one"
+      },
+      "allocation": {
+        "vmid": 9200
+      },
+      "state": "complete",
+      "receipt": {
+        "state": "owned-ready",
+        "details": {
+          "source": "Proxmox inventory plus saved durable job",
+          "planId": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+          "node": "pve",
+          "vmid": 9200,
+          "name": "redis-one",
+          "ownership": "rtfm-plan:aaaaaaaa-bbbb-cccc-dddd-000000000001",
+          "durableStatus": "complete",
+          "service": {
+            "source": "synthetic guest installation/health proof",
+            "installed": true
+          }
+        }
+      },
+      "approved": true
+    }
+  },
+  "replayed": {
+    "status": "reused",
+    "request": {
+      "spec": {
+        "id": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+        "kind": "redis-vm",
+        "target": "pve",
+        "name": "redis-one"
+      },
+      "allocation": {
+        "vmid": 9200
+      },
+      "state": "complete",
+      "receipt": {
+        "state": "owned-ready",
+        "details": {
+          "source": "Proxmox inventory plus saved durable job",
+          "planId": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+          "node": "pve",
+          "vmid": 9200,
+          "name": "redis-one",
+          "ownership": "rtfm-plan:aaaaaaaa-bbbb-cccc-dddd-000000000001",
+          "durableStatus": "complete",
+          "service": {
+            "source": "synthetic guest installation/health proof",
+            "installed": true
+          }
+        }
+      },
+      "approved": true
+    }
+  },
+  "distinct": {
+    "status": "complete",
+    "request": {
+      "spec": {
+        "id": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+        "kind": "redis-vm",
+        "target": "pve",
+        "name": "redis-two"
+      },
+      "allocation": {
+        "vmid": 9201
+      },
+      "state": "complete",
+      "receipt": {
+        "state": "owned-ready",
+        "details": {
+          "source": "Proxmox inventory plus saved durable job",
+          "planId": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+          "node": "pve",
+          "vmid": 9201,
+          "name": "redis-two",
+          "ownership": "rtfm-plan:aaaaaaaa-bbbb-cccc-dddd-000000000002",
+          "durableStatus": "complete",
+          "service": {
+            "source": "synthetic guest installation/health proof",
+            "installed": true
+          }
+        }
+      },
+      "approved": true
+    }
+  },
+  "conflict": {
+    "status": "needs_attention",
+    "request": {
+      "spec": {
+        "id": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+        "kind": "redis-vm",
+        "target": "pve",
+        "name": "unmanaged"
+      },
+      "allocation": {
+        "vmid": 9202
+      },
+      "state": "needs_attention",
+      "receipt": {
+        "reason": "Resource exists before this request submitted intent; do not adopt or destroy",
+        "observed": {
+          "state": "conflict",
+          "details": {
+            "source": "Proxmox inventory plus saved durable job",
+            "planId": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "node": "pve",
+            "vmid": 9202,
+            "name": "unmanaged",
+            "reason": "Owned guest configuration not established"
+          }
+        }
+      },
+      "approved": true
+    }
+  },
+  "writes": [
+    {
+      "method": "POST",
+      "path": "/nodes/pve/qemu/9000/clone",
+      "body": {
+        "newid": "9200",
+        "name": "redis-one",
+        "full": "1",
+        "storage": "local-lvm",
+        "description": "rtfm-plan:aaaaaaaa-bbbb-cccc-dddd-000000000001"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/nodes/pve/qemu/9200/config",
+      "body": {
+        "cores": "2",
+        "memory": "2048",
+        "net0": "virtio,bridge=vmbr0",
+        "ipconfig0": "ip=dhcp",
+        "ciuser": "lab",
+        "sshkeys": "ssh-ed25519%20AAAAtest%20fixture",
+        "agent": "enabled=1"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/nodes/pve/qemu/9200/resize",
+      "body": {
+        "disk": "scsi0",
+        "size": "16G"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/nodes/pve/qemu/9200/status/start",
+      "body": {}
+    },
+    {
+      "method": "POST",
+      "path": "/nodes/pve/qemu/9000/clone",
+      "body": {
+        "newid": "9201",
+        "name": "redis-two",
+        "full": "1",
+        "storage": "local-lvm",
+        "description": "rtfm-plan:aaaaaaaa-bbbb-cccc-dddd-000000000002"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/nodes/pve/qemu/9201/config",
+      "body": {
+        "cores": "2",
+        "memory": "2048",
+        "net0": "virtio,bridge=vmbr0",
+        "ipconfig0": "ip=dhcp",
+        "ciuser": "lab",
+        "sshkeys": "ssh-ed25519%20AAAAtest%20fixture",
+        "agent": "enabled=1"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/nodes/pve/qemu/9201/resize",
+      "body": {
+        "disk": "scsi0",
+        "size": "16G"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/nodes/pve/qemu/9201/status/start",
+      "body": {}
+    }
+  ],
+  "guestCount": 3,
+  "installedServices": 2
+}

@@ -1,0 +1,14 @@
+import {readFile,mkdir,writeFile,rm} from 'node:fs/promises';
+import {run,authoredCalls,stages,type Stage} from './agent.ts';
+import {liveModel,scriptedModel} from './model.ts';
+import {noDecisions,type Decisions} from './pipeline.ts';
+const args=process.argv.slice(2),manifest=JSON.parse(await readFile(new URL('./lesson.json',import.meta.url),'utf8'));
+const stage=(args.find(a=>stages.includes(a as Stage))??manifest.defaultScenario) as Stage;
+const index=args.indexOf('--decisions');if(index>=0&&!args[index+1])throw Error('--decisions requires a JSON path');
+const decisions:Decisions=index>=0?JSON.parse(await readFile(args[index+1],'utf8')):noDecisions;
+const report=await run(args.includes('--live')?liveModel:scriptedModel(await authoredCalls(stage)),stage,decisions);
+const dir=new URL(`./data/${stage}/${index>=0?'explicit-decisions':'unresolved'}/`,import.meta.url);await mkdir(dir,{recursive:true});
+await writeFile(new URL('report.json',dir),JSON.stringify({mode:args.includes('--live')?'live model':'authored offline decisions',...report},null,2)+'\n');
+if(report.csv)await writeFile(new URL('cleaned.csv',dir),report.csv);else await rm(new URL('cleaned.csv',dir),{force:true});
+console.log(JSON.stringify({finished:report.finished,stop:report.stop,stage,questions:report.questions?.length,reconciliation:report.reconciliation,output:dir.pathname},null,2));
+if(!report.finished)process.exitCode=1;

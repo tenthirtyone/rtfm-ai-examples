@@ -1,0 +1,25 @@
+{
+  "title": "Build an Agent That Investigates Support Requests",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/76",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "documented",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "documented"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

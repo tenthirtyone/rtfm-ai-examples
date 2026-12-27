@@ -1,0 +1,1 @@
+{"title":"Give Your Agent a Proxmox Skill","issue":"https://github.com/tenthirtyone/rtfm_ai/issues/6","status":"skill loader, dispatcher and HTTPS fixture verified; paid model, live lab and video production pending","commands":[{"argv":["npm","run","demo"],"expected_exit":0},{"argv":["npm","test"],"expected_exit":0}]}

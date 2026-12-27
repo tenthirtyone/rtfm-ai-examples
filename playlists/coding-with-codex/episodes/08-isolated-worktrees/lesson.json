@@ -1,0 +1,16 @@
+{
+  "title": "Work on Two Changes in Isolation",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/coding-with-codex",
+  "commands": [
+    {
+      "id": "compare",
+      "argv": [
+        "node",
+        "demo.ts",
+        "08",
+        "compare"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

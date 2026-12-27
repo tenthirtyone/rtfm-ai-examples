@@ -1,0 +1,25 @@
+{
+  "title": "Execute the Recovery That Matches the Diagnosis",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/116",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "recovery",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "recovery"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

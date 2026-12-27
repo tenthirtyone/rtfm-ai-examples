@@ -1,0 +1,25 @@
+{
+  "title": "Turn an Alert into an Incident Investigation",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/113",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "alert",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "alert"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

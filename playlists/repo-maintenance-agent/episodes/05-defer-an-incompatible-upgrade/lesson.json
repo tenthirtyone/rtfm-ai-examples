@@ -1,0 +1,25 @@
+{
+  "title": "Defer an Upgrade That the Project Cannot Use Yet",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/101",
+  "status": "local companion implemented; live model, real PR and video production not verified",
+  "defaultScenario": "defer",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "defer"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

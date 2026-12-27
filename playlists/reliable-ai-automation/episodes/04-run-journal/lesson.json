@@ -1,0 +1,28 @@
+{
+  "title": "Record What Happened",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/reliable-ai-automation",
+  "commands": [
+    {
+      "id": "state",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "04",
+        "state"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "journal",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "04",
+        "journal"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Give It a Useful Job",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/64",
+  "status": "companion and actual local inference verified; video production pending",
+  "defaultScenario": "plain",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

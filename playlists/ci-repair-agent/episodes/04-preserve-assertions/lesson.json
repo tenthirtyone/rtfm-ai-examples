@@ -1,0 +1,25 @@
+{
+  "title": "Verify the Fix Without Weakening the Test",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/94",
+  "status": "local companion implemented; live model, remote PR/CI and video production not verified",
+  "defaultScenario": "verify",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "verify"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

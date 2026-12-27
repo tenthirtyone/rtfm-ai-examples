@@ -1,0 +1,25 @@
+{
+  "title": "Turn Your Channel Material into Posts in Your Voice",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/132",
+  "status": "local companion implemented; live account, live model and video production not verified",
+  "defaultScenario": "draft",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "draft"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

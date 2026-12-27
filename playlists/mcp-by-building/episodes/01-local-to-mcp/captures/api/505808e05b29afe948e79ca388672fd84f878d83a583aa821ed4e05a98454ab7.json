@@ -1,0 +1,244 @@
+{
+  "captured_at": "2026-12-24T07:40:01.910Z",
+  "request": {
+    "model": "gpt-6.3-astra",
+    "instructions": "Use the provided tools to answer the project question. For the active environment, first read active_environment, then look up that returned environment. Never execute deployment commands. Keep the final answer below 40 words.",
+    "input": [
+      {
+        "role": "user",
+        "content": "Which environment is active, and what is its deployment command?"
+      },
+      {
+        "arguments": "{\"key\":\"active_environment\"}",
+        "call_id": "call_3cea2ecb9eaf4051b06d213a6b664350",
+        "id": "fc_09acb4870558d6fb016b2ccc4de65087d1bb1f780741f62c67",
+        "name": "get_setting",
+        "status": "completed",
+        "type": "function_call"
+      },
+      {
+        "type": "function_call_output",
+        "call_id": "call_3cea2ecb9eaf4051b06d213a6b664350",
+        "output": "{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"found\\\":true,\\\"value\\\":\\\"staging\\\"}\"}],\"structuredContent\":{\"found\":true,\"value\":\"staging\"}}"
+      },
+      {
+        "arguments": "{\"name\":\"staging\"}",
+        "call_id": "call_c5e28a85badc438699fe1fbb765da8a4",
+        "id": "fc_09acb4870558d6fb016b2ccc4f9a6087d19d3ef0d30ac5abe2",
+        "name": "get_environment",
+        "status": "completed",
+        "type": "function_call"
+      },
+      {
+        "type": "function_call_output",
+        "call_id": "call_c5e28a85badc438699fe1fbb765da8a4",
+        "output": "{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"found\\\":true,\\\"value\\\":\\\"npm run deploy:staging\\\"}\"}],\"structuredContent\":{\"found\":true,\"value\":\"npm run deploy:staging\"}}"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "name": "get_setting",
+        "description": "Read a named Lantern project setting. Missing settings return found=false.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string",
+              "enum": [
+                "dev_port",
+                "active_environment",
+                "rollback_command"
+              ]
+            }
+          },
+          "required": [
+            "key"
+          ],
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "strict": false
+      },
+      {
+        "type": "function",
+        "name": "get_environment",
+        "description": "Return the command for a named environment; does not execute it.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "staging",
+                "production"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "strict": false
+      }
+    ],
+    "parallel_tool_calls": false,
+    "store": false,
+    "include": [
+      "reasoning.encrypted_content"
+    ]
+  },
+  "response": {
+    "access_programs": {
+      "cyber": "standard"
+    },
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1798098001,
+    "created_at": 1798098000,
+    "error": null,
+    "frequency_penalty": 0,
+    "id": "resp_09acb4870558d6fb016b2ccc501c4487d1bcb2397dce24105b",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": "Use the provided tools to answer the project question. For the active environment, first read active_environment, then look up that returned environment. Never execute deployment commands. Keep the final answer below 40 words.",
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-6.3-astra",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "- **Active environment:** `staging`\n- **Deployment command:** `npm run deploy:staging`\n\nNo deployment was executed.",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_09acb4870558d6fb016b2ccc514fa487d19ed853a5b3c82557",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": false,
+    "presence_penalty": 0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [
+      {
+        "description": "Read a named Lantern project setting. Missing settings return found=false.",
+        "name": "get_setting",
+        "output_schema": null,
+        "parameters": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "key": {
+              "enum": [
+                "dev_port",
+                "active_environment",
+                "rollback_command"
+              ],
+              "type": "string"
+            }
+          },
+          "required": [
+            "key"
+          ],
+          "type": "object"
+        },
+        "strict": false,
+        "type": "function"
+      },
+      {
+        "description": "Return the command for a named environment; does not execute it.",
+        "name": "get_environment",
+        "output_schema": null,
+        "parameters": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "name": {
+              "enum": [
+                "staging",
+                "production"
+              ],
+              "type": "string"
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "type": "object"
+        },
+        "strict": false,
+        "type": "function"
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 1,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 369,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 31,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 400
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

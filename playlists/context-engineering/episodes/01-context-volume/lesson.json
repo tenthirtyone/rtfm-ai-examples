@@ -1,0 +1,28 @@
+{
+  "title": "Why More Context Isn\u2019t Always Better",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/context-engineering",
+  "commands": [
+    {
+      "id": "focused",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "01",
+        "focused"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "broad",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "01",
+        "broad"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

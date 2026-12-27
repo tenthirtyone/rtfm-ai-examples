@@ -1,0 +1,24 @@
+{
+  "tickets": [
+    {"id":"question","subject":"CSV export","body":"How do I export the project list?","accountId":null,"workspaceId":null,"symptom":"question"},
+    {"id":"duplicate","subject":"Sync fails","body":"Project sync ends with E_SYNC_42. I tried again and got the same error.","accountId":null,"workspaceId":null,"symptom":"sync"},
+    {"id":"ambiguous","subject":"Cannot get in","body":"It does not work. Please fix it.","accountId":null,"workspaceId":null,"symptom":"unknown"},
+    {"id":"membership","subject":"Workspace access","body":"I paid for the workspace but the workspace page says access denied. I think billing is broken.","accountId":"alex","workspaceId":"team-blue","symptom":"workspace-access"},
+    {"id":"still-blocked","subject":"Workspace access","body":"My workspace subscription is active, but I cannot open the workspace page.","accountId":"river","workspaceId":"team-blue","symptom":"workspace-access"},
+    {"id":"no-entitlement","subject":"Workspace access","body":"Please add me to team-blue.","accountId":"lee","workspaceId":"team-blue","symptom":"workspace-access"}
+  ],
+  "accounts": [
+    {"id":"alex","entitlements":["team-blue"],"memberships":[],"ssoBlocked":false},
+    {"id":"river","entitlements":["team-blue"],"memberships":[],"ssoBlocked":true},
+    {"id":"lee","entitlements":[],"memberships":[],"ssoBlocked":false},
+    {"id":"sam","entitlements":["team-gold"],"memberships":["team-gold"],"ssoBlocked":false}
+  ],
+  "documents": [
+    {"id":"DOC-EXPORT","kind":"documentation","title":"Export project rows","terms":["export","csv","project list"],"url":"https://support.example/docs/export","text":"Open Projects, choose Export, then select CSV. The export contains the current filtered rows."},
+    {"id":"DOC-ACCESS","kind":"documentation","title":"Workspace access requirements","terms":["access","workspace","membership"],"url":"https://support.example/docs/access","text":"Workspace access requires an active workspace entitlement, workspace membership, and a successful SSO check. A membership repair does not repair SSO."},
+    {"id":"BUG-42","kind":"known-issue","title":"E_SYNC_42 on project sync","terms":["e_sync_42","sync"],"url":"https://support.example/issues/BUG-42","text":"E_SYNC_42 is a known project-sync defect. Engineering is investigating; no resolution time or confirmed workaround is available."}
+  ],
+  "priorTickets": [
+    {"id":"CASE-204","subject":"E_SYNC_42 during sync","terms":["e_sync_42","sync"],"knownIssue":"BUG-42","url":"https://support.example/tickets/CASE-204","text":"Same error code reported during project sync; linked to BUG-42. This is a possible duplicate, not proof of the same root cause."}
+  ]
+}

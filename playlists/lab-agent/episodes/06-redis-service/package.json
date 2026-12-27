@@ -1,0 +1,13 @@
+{
+  "name": "rtfm-lab-redis",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node demo.ts",
+    "capture": "node capture.ts",
+    "test": "node --test health.test.ts service.test.ts"
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "provenance":"Authored correction scenario. Version 1 is intentionally false teaching data; it is not a claim from a real published video or account.",
+ "initialSource":{"id":"history-reset","version":1,"claim":"Resetting history removes the reusable instructions too.","reference":"fictional erroneous production note"},
+ "correctedSource":{"id":"history-reset","version":2,"claim":"Reset clears saved history but does not remove the reusable instructions.","reference":"episodes/03-reusable-instructions/README.md","evidence":"It clears conversation history, not the reusable instruction in the code."},
+ "queue":[
+  {"id":"reset-followup","sourceId":"history-reset","sourceVersion":1,"text":"Resetting history removes the reusable instructions too.","scheduledAt":"2027-01-10T14:00:00Z"},
+  {"id":"exceptions-tip","sourceId":"explicit-exceptions","sourceVersion":1,"text":"A one-sentence default can explicitly allow longer answers when requested.","scheduledAt":"2027-01-11T14:00:00Z"}
+ ],
+ "account":{"id":"fixture-account-1","username":"rtfm_ai"},
+ "authorization":{"initial":"initial-reset-post","correction":"correction-history-reset-v2","provenance":"Authored fixture authorization; not live account permission"}
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Retry the Right Failures",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/reliable-ai-automation",
+  "commands": [
+    {
+      "id": "transient",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "05",
+        "transient"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "permanent",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "05",
+        "permanent"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

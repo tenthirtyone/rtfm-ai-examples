@@ -1,0 +1,26 @@
+{
+  "title": "Give the Coding Agent a Concrete Job",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/coding-with-codex",
+  "commands": [
+    {
+      "id": "brief",
+      "argv": [
+        "node",
+        "demo.ts",
+        "01",
+        "brief"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "baseline",
+      "argv": [
+        "node",
+        "demo.ts",
+        "01",
+        "baseline"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"project":{"dev_port":"5178","active_environment":"staging"},"environments":{"staging":"npm run deploy:staging","production":"npm run deploy:production"}}

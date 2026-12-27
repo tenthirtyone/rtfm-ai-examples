@@ -1,0 +1,132 @@
+{
+  "capturedAt": "2026-12-24T19:04:02.989Z",
+  "source": "Real owned temporary PostgreSQL cluster; caller response interruption is simulated, SQL and authentication are real",
+  "postgresVersion": "16.9 (Ubuntu 16.9-0ubuntu0.24.04.1)",
+  "created": {
+    "status": "complete",
+    "request": {
+      "spec": {
+        "id": "postgres-request-one",
+        "kind": "postgres-database",
+        "target": "owned-local-postgres",
+        "name": "demo_notes",
+        "role": "demo_notes_app"
+      },
+      "allocation": {},
+      "state": "complete",
+      "receipt": {
+        "state": "owned-ready",
+        "details": {
+          "source": "live PostgreSQL catalog and authenticated application connection",
+          "target": "owned-local-postgres",
+          "database": "demo_notes",
+          "role": "demo_notes_app",
+          "databaseOid": "16388",
+          "roleOid": "16385",
+          "ownership": "rtfm-request:postgres-request-one",
+          "receiptId": "271fd8f8-a726-4457-a267-007dac304f98",
+          "applicationSelectOne": "verified",
+          "credential": "not included"
+        }
+      },
+      "approved": true
+    }
+  },
+  "replayed": {
+    "status": "reused",
+    "request": {
+      "spec": {
+        "id": "postgres-request-one",
+        "kind": "postgres-database",
+        "target": "owned-local-postgres",
+        "name": "demo_notes",
+        "role": "demo_notes_app"
+      },
+      "allocation": {},
+      "state": "complete",
+      "receipt": {
+        "state": "owned-ready",
+        "details": {
+          "source": "live PostgreSQL catalog and authenticated application connection",
+          "target": "owned-local-postgres",
+          "database": "demo_notes",
+          "role": "demo_notes_app",
+          "databaseOid": "16388",
+          "roleOid": "16385",
+          "ownership": "rtfm-request:postgres-request-one",
+          "receiptId": "271fd8f8-a726-4457-a267-007dac304f98",
+          "applicationSelectOne": "verified",
+          "credential": "not included"
+        }
+      },
+      "approved": true
+    }
+  },
+  "distinct": {
+    "status": "complete",
+    "request": {
+      "spec": {
+        "id": "postgres-request-two",
+        "kind": "postgres-database",
+        "target": "owned-local-postgres",
+        "name": "demo_reports",
+        "role": "demo_reports_app"
+      },
+      "allocation": {},
+      "state": "complete",
+      "receipt": {
+        "state": "owned-ready",
+        "details": {
+          "source": "live PostgreSQL catalog and authenticated application connection",
+          "target": "owned-local-postgres",
+          "database": "demo_reports",
+          "role": "demo_reports_app",
+          "databaseOid": "16392",
+          "roleOid": "16389",
+          "ownership": "rtfm-request:postgres-request-two",
+          "receiptId": "2610ccc8-2de1-4809-8c39-c6bae7565e76",
+          "applicationSelectOne": "verified",
+          "credential": "not included"
+        }
+      },
+      "approved": true
+    }
+  },
+  "duplicateRequest": "Target already claimed by another request; inspect or replan",
+  "unmanaged": {
+    "status": "needs_attention",
+    "request": {
+      "spec": {
+        "id": "unmanaged-request",
+        "kind": "postgres-database",
+        "target": "owned-local-postgres",
+        "name": "unmanaged_notes",
+        "role": "unmanaged_app"
+      },
+      "allocation": {},
+      "state": "needs_attention",
+      "receipt": {
+        "reason": "Resource exists before this request submitted intent; do not adopt or destroy",
+        "observed": {
+          "state": "conflict",
+          "details": {
+            "source": "live PostgreSQL catalog and authenticated application connection",
+            "target": "owned-local-postgres",
+            "database": "unmanaged_notes",
+            "role": "unmanaged_app",
+            "databaseOid": "16393",
+            "roleOid": null,
+            "reason": "Ownership marker or database owner mismatch; no adoption"
+          }
+        }
+      },
+      "approved": true
+    }
+  },
+  "submissions": 2,
+  "counts": {
+    "managedDatabases": 2,
+    "managedApplicationRoles": 2,
+    "unmanagedRoleCreated": 0
+  }
+}

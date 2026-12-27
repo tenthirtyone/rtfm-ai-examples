@@ -1,0 +1,28 @@
+{
+  "title": "Resources Are Different from Tools",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/mcp-by-building",
+  "commands": [
+    {
+      "id": "list",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "05",
+        "list"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "read",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "05",
+        "read"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

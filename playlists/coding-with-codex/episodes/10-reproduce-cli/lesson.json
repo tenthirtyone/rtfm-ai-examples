@@ -1,0 +1,16 @@
+{
+  "title": "Ship a Reproducible CLI",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/coding-with-codex",
+  "commands": [
+    {
+      "id": "clean",
+      "argv": [
+        "node",
+        "demo.ts",
+        "10",
+        "clean"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

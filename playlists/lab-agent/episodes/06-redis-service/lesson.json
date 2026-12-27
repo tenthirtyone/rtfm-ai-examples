@@ -1,0 +1,23 @@
+{
+  "title": "Ask Your Agent for a Redis VM",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/9",
+  "status": "companion with real local Redis checks and orchestration tests verified; live VM/recipe/SSH/reboot verification and video production pending",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0,
+      "requires": "redis-server and redis-cli binaries (or REDIS_SERVER/REDIS_CLI paths)"
+    }
+  ]
+}

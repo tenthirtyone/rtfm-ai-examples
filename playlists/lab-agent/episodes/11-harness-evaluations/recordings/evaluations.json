@@ -1,0 +1,135 @@
+{
+  "source": "Actual local test execution; see per-suite evidence boundaries",
+  "scope": "Local companion evaluations only; no live lab or model evaluation",
+  "startedAt": "2026-12-24T19:28:16.058Z",
+  "finishedAt": "2026-12-24T19:28:40.713Z",
+  "status": "passed",
+  "results": [
+    {
+      "id": "planning",
+      "evidence": "Synthetic inventory; real SQLite and competing local processes",
+      "assertions": [
+        "Missing target details require clarification",
+        "Insufficient capacity rolls back",
+        "Exact plan approval and resource reservations"
+      ],
+      "status": "passed",
+      "counts": {
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    {
+      "id": "durability",
+      "evidence": "Synthetic Proxmox/SSH/service state; real HTTPS, SQLite and worker processes",
+      "assertions": [
+        "Crash/restart does not duplicate submissions",
+        "Lost response remains uncertain until reconciled",
+        "Task success alone cannot establish disk or service readiness"
+      ],
+      "status": "passed",
+      "counts": {
+        "tests": 17,
+        "pass": 17,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    {
+      "id": "repeated-requests",
+      "evidence": "Synthetic resources; real HTTPS, SQLite, CLI processes and forced worker exit",
+      "assertions": [
+        "Repeated exact request reuses its allocation",
+        "Concurrent requests do not provision twice",
+        "Unrelated resources are not adopted or removed"
+      ],
+      "status": "passed",
+      "counts": {
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    {
+      "id": "lifecycle",
+      "evidence": "Synthetic VM state; real HTTPS, SQLite and CLI processes",
+      "assertions": [
+        "Runner and shared database server are protected",
+        "Changed impact invalidates approval",
+        "Lost response is not retried"
+      ],
+      "status": "passed",
+      "counts": {
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    {
+      "id": "redis-health",
+      "evidence": "Real temporary loopback Redis; guest install and boot identity simulated",
+      "assertions": [
+        "Authenticated PING and write/read/delete",
+        "Restricted ACL rejects unrelated keys and administration",
+        "Process restart and service failure detected"
+      ],
+      "status": "passed",
+      "counts": {
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    {
+      "id": "postgres-requests",
+      "evidence": "Real temporary PostgreSQL cluster; no VM or remote lab",
+      "assertions": [
+        "Named database ownership and login verified",
+        "Replay/lost response does not create again",
+        "Partial ownership cannot claim success"
+      ],
+      "status": "passed",
+      "counts": {
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    {
+      "id": "postgres-cleanup",
+      "evidence": "Real temporary PostgreSQL cluster; no VM or remote lab",
+      "assertions": [
+        "Only the approved database is removed",
+        "Shared server, other database, rows and roles remain",
+        "Lost drop acknowledgement is reported as uncertain"
+      ],
+      "status": "passed",
+      "counts": {
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    }
+  ]
+}

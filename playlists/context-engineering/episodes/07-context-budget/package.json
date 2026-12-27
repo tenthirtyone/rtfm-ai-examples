@@ -1,0 +1,12 @@
+{
+  "name": "rtfm-context-engineering",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test pipeline.test.ts",
+    "demo": "node --env-file-if-exists=.env demo.ts"
+  }
+}

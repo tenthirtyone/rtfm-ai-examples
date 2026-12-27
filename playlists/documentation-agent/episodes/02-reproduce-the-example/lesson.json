@@ -1,0 +1,25 @@
+{
+  "title": "Turn a Documentation Example into a Reproduction",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/108",
+  "status": "local companion implemented; live model, real PR and video production not verified",
+  "defaultScenario": "reproduce",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "reproduce"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

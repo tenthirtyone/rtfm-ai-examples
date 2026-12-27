@@ -1,0 +1,294 @@
+{
+  "decisionSource": "Authored tool choices; actual local demo process and HTTP behavior",
+  "runAt": "2026-12-24T19:44:26.274Z",
+  "topic": "extension",
+  "stop": "artifact-written",
+  "brief": {
+    "decision": "production-brief",
+    "title": "Stop a CLI Request from Waiting Forever",
+    "angle": "Show the verified local deadline behavior separately from retry policy.",
+    "sourceIds": [
+      "node-abort"
+    ],
+    "claimIds": [
+      "timeout-signal"
+    ],
+    "overlapIds": [],
+    "demoId": "local-deadline",
+    "beats": [
+      "Show a normal response.",
+      "Introduce a slow response and a deadline.",
+      "Explain that stopping the wait does not undo server work."
+    ],
+    "next": "Connect client deadlines to the existing retry and duplicate-handling lessons.",
+    "question": "How can a Node CLI stop waiting for a slow response?",
+    "channelScope": "Local companion READMEs and production chapter-plan READMEs at snapshot time; title/path keyword search, not semantic or published-channel completeness",
+    "snapshotDate": "2026-12-24",
+    "sources": [
+      {
+        "id": "node-abort",
+        "url": "https://github.com/nodejs/node/blob/v24.4.0/doc/api/globals.md#static-method-abortsignaltimeoutdelay",
+        "retrievedAt": "2026-12-24"
+      }
+    ],
+    "claims": [
+      {
+        "id": "timeout-signal",
+        "text": "AbortSignal.timeout(delay) creates a signal scheduled to abort after the specified delay."
+      }
+    ],
+    "demo": {
+      "id": "local-deadline",
+      "command": "node demos/deadline.ts",
+      "prerequisites": [
+        "Node.js 24 or newer",
+        "Permission to bind a temporary loopback HTTP port"
+      ],
+      "expected": "A normal local response succeeds; a response delayed beyond the configured deadline is aborted.",
+      "scope": "Local client waiting behavior; does not prove remote side effects were rolled back",
+      "status": "verified",
+      "evidence": {
+        "id": "local-deadline",
+        "runId": "1a0f6f1f-8a80-49de-a642-de6b88014d65",
+        "startedAt": "2026-12-24T19:44:26.092Z",
+        "finishedAt": "2026-12-24T19:44:26.272Z",
+        "command": "node demos/deadline.ts working",
+        "status": "verified",
+        "checks": {
+          "processSucceeded": true,
+          "normalResponse": true,
+          "slowRequestAborted": true,
+          "bothRequestsObserved": true
+        },
+        "observed": {
+          "node": "v24.4.0",
+          "mode": "working",
+          "normal": {
+            "status": 200,
+            "body": "ready"
+          },
+          "slow": {
+            "outcome": "aborted",
+            "name": "TimeoutError",
+            "elapsedMs": 80
+          },
+          "observedRequests": [
+            "/fast",
+            "/slow"
+          ],
+          "scope": "Local client cancellation only; no claim about remote rollback"
+        },
+        "execution": {
+          "exitCode": 0,
+          "signal": null,
+          "stdout": "{\"node\":\"v24.4.0\",\"mode\":\"working\",\"normal\":{\"status\":200,\"body\":\"ready\"},\"slow\":{\"outcome\":\"aborted\",\"name\":\"TimeoutError\",\"elapsedMs\":80},\"observedRequests\":[\"/fast\",\"/slow\"],\"scope\":\"Local client cancellation only; no claim about remote rollback\"}\n",
+          "stderr": "",
+          "error": false
+        }
+      }
+    }
+  },
+  "trace": [
+    {
+      "name": "search_channel",
+      "arguments": {
+        "query": "deadline"
+      },
+      "result": {
+        "scope": "Local companion READMEs and production chapter-plan READMEs at snapshot time; title/path keyword search, not semantic or published-channel completeness",
+        "snapshotDate": "2026-12-24",
+        "matches": []
+      }
+    },
+    {
+      "name": "fetch_source",
+      "arguments": {
+        "id": "node-abort"
+      },
+      "result": {
+        "id": "node-abort",
+        "title": "Node.js v24.4.0 globals: AbortSignal.timeout",
+        "url": "https://github.com/nodejs/node/blob/v24.4.0/doc/api/globals.md#static-method-abortsignaltimeoutdelay",
+        "retrievedAt": "2026-12-24",
+        "available": true,
+        "text": "Returns a new AbortSignal which will be aborted in delay milliseconds.",
+        "note": "Short documentation excerpt; formatting removed. A timeout signal alone does not establish whether a remote operation already caused side effects.",
+        "facts": [
+          {
+            "id": "timeout-signal",
+            "text": "AbortSignal.timeout(delay) creates a signal scheduled to abort after the specified delay."
+          }
+        ]
+      }
+    },
+    {
+      "name": "inspect_demo",
+      "arguments": {
+        "id": "local-deadline"
+      },
+      "result": {
+        "id": "local-deadline",
+        "command": "node demos/deadline.ts",
+        "prerequisites": [
+          "Node.js 24 or newer",
+          "Permission to bind a temporary loopback HTTP port"
+        ],
+        "expected": "A normal local response succeeds; a response delayed beyond the configured deadline is aborted.",
+        "scope": "Local client waiting behavior; does not prove remote side effects were rolled back",
+        "status": "not-executed"
+      }
+    },
+    {
+      "name": "run_demo",
+      "arguments": {
+        "id": "local-deadline"
+      },
+      "result": {
+        "id": "local-deadline",
+        "runId": "1a0f6f1f-8a80-49de-a642-de6b88014d65",
+        "startedAt": "2026-12-24T19:44:26.092Z",
+        "finishedAt": "2026-12-24T19:44:26.272Z",
+        "command": "node demos/deadline.ts working",
+        "status": "verified",
+        "checks": {
+          "processSucceeded": true,
+          "normalResponse": true,
+          "slowRequestAborted": true,
+          "bothRequestsObserved": true
+        },
+        "observed": {
+          "node": "v24.4.0",
+          "mode": "working",
+          "normal": {
+            "status": 200,
+            "body": "ready"
+          },
+          "slow": {
+            "outcome": "aborted",
+            "name": "TimeoutError",
+            "elapsedMs": 80
+          },
+          "observedRequests": [
+            "/fast",
+            "/slow"
+          ],
+          "scope": "Local client cancellation only; no claim about remote rollback"
+        },
+        "execution": {
+          "exitCode": 0,
+          "signal": null,
+          "stdout": "{\"node\":\"v24.4.0\",\"mode\":\"working\",\"normal\":{\"status\":200,\"body\":\"ready\"},\"slow\":{\"outcome\":\"aborted\",\"name\":\"TimeoutError\",\"elapsedMs\":80},\"observedRequests\":[\"/fast\",\"/slow\"],\"scope\":\"Local client cancellation only; no claim about remote rollback\"}\n",
+          "stderr": "",
+          "error": false
+        }
+      }
+    },
+    {
+      "name": "write_brief",
+      "arguments": {
+        "decision": "production-brief",
+        "title": "Stop a CLI Request from Waiting Forever",
+        "angle": "Show the verified local deadline behavior separately from retry policy.",
+        "sourceIds": [
+          "node-abort"
+        ],
+        "claimIds": [
+          "timeout-signal"
+        ],
+        "overlapIds": [],
+        "demoId": "local-deadline",
+        "beats": [
+          "Show a normal response.",
+          "Introduce a slow response and a deadline.",
+          "Explain that stopping the wait does not undo server work."
+        ],
+        "next": "Connect client deadlines to the existing retry and duplicate-handling lessons."
+      },
+      "result": {
+        "decision": "production-brief",
+        "title": "Stop a CLI Request from Waiting Forever",
+        "angle": "Show the verified local deadline behavior separately from retry policy.",
+        "sourceIds": [
+          "node-abort"
+        ],
+        "claimIds": [
+          "timeout-signal"
+        ],
+        "overlapIds": [],
+        "demoId": "local-deadline",
+        "beats": [
+          "Show a normal response.",
+          "Introduce a slow response and a deadline.",
+          "Explain that stopping the wait does not undo server work."
+        ],
+        "next": "Connect client deadlines to the existing retry and duplicate-handling lessons.",
+        "question": "How can a Node CLI stop waiting for a slow response?",
+        "channelScope": "Local companion READMEs and production chapter-plan READMEs at snapshot time; title/path keyword search, not semantic or published-channel completeness",
+        "snapshotDate": "2026-12-24",
+        "sources": [
+          {
+            "id": "node-abort",
+            "url": "https://github.com/nodejs/node/blob/v24.4.0/doc/api/globals.md#static-method-abortsignaltimeoutdelay",
+            "retrievedAt": "2026-12-24"
+          }
+        ],
+        "claims": [
+          {
+            "id": "timeout-signal",
+            "text": "AbortSignal.timeout(delay) creates a signal scheduled to abort after the specified delay."
+          }
+        ],
+        "demo": {
+          "id": "local-deadline",
+          "command": "node demos/deadline.ts",
+          "prerequisites": [
+            "Node.js 24 or newer",
+            "Permission to bind a temporary loopback HTTP port"
+          ],
+          "expected": "A normal local response succeeds; a response delayed beyond the configured deadline is aborted.",
+          "scope": "Local client waiting behavior; does not prove remote side effects were rolled back",
+          "status": "verified",
+          "evidence": {
+            "id": "local-deadline",
+            "runId": "1a0f6f1f-8a80-49de-a642-de6b88014d65",
+            "startedAt": "2026-12-24T19:44:26.092Z",
+            "finishedAt": "2026-12-24T19:44:26.272Z",
+            "command": "node demos/deadline.ts working",
+            "status": "verified",
+            "checks": {
+              "processSucceeded": true,
+              "normalResponse": true,
+              "slowRequestAborted": true,
+              "bothRequestsObserved": true
+            },
+            "observed": {
+              "node": "v24.4.0",
+              "mode": "working",
+              "normal": {
+                "status": 200,
+                "body": "ready"
+              },
+              "slow": {
+                "outcome": "aborted",
+                "name": "TimeoutError",
+                "elapsedMs": 80
+              },
+              "observedRequests": [
+                "/fast",
+                "/slow"
+              ],
+              "scope": "Local client cancellation only; no claim about remote rollback"
+            },
+            "execution": {
+              "exitCode": 0,
+              "signal": null,
+              "stdout": "{\"node\":\"v24.4.0\",\"mode\":\"working\",\"normal\":{\"status\":200,\"body\":\"ready\"},\"slow\":{\"outcome\":\"aborted\",\"name\":\"TimeoutError\",\"elapsedMs\":80},\"observedRequests\":[\"/fast\",\"/slow\"],\"scope\":\"Local client cancellation only; no claim about remote rollback\"}\n",
+              "stderr": "",
+              "error": false
+            }
+          }
+        }
+      }
+    }
+  ]
+}

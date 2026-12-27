@@ -1,0 +1,23 @@
+{
+  "title": "Give the Model Local Context",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/66",
+  "status": "companion and actual local inference verified; video production pending",
+  "defaultScenario": "context",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

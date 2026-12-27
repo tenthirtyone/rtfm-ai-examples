@@ -1,0 +1,44 @@
+{
+  "title": "Run a Complete Account Cycle and Handle a Correction",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/138",
+  "status": "local companion implemented; live account/model and video production not verified",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "review"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "approved"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "uncertain"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

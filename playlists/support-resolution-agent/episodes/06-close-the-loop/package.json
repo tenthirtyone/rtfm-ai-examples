@@ -1,0 +1,12 @@
+{
+  "name": "rtfm-support-resolution-06-close-the-loop",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node --env-file-if-exists=.env demo.ts",
+    "test": "node --test agent.test.ts"
+  }
+}

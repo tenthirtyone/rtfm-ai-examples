@@ -1,0 +1,12 @@
+{
+  "name": "rtfm-vm-provisioning",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node demo.ts",
+    "test": "node --test workflow.test.ts adapter.test.ts"
+  }
+}

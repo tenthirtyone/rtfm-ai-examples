@@ -1,0 +1,22 @@
+{
+  "title": "Run Your Lab Agent as a Service",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/18",
+  "status": "companion implemented: actual local service processes, both request paths, restart, private backup/restore and real Redis/PostgreSQL verification; Proxmox/SSH simulated, live lab and video unverified",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

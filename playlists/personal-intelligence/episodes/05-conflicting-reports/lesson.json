@@ -1,0 +1,35 @@
+{
+  "title": "Investigate Conflicting Reports Before Writing the Brief",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/91",
+  "status": "example implemented; video production pending",
+  "defaultScenario": "resolved",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "resolved"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "unresolved"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

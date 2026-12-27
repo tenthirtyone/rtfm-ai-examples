@@ -1,0 +1,7 @@
+{
+  "job": "replace-with-existing-job-id",
+  "stage": "clone",
+  "task": "replace-with-independently-verified-UPID",
+  "reviewedBy": "replace-with-operator-name",
+  "basis": "Record how the original submission, task log destination, timestamp and owned guest were matched. Do not include credentials."
+}

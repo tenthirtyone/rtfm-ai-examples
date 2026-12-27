@@ -1,0 +1,25 @@
+{
+  "title": "Submit a Documentation PR with Executable Evidence",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/112",
+  "status": "local companion implemented; live model, real PR and video production not verified",
+  "defaultScenario": "handoff",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "handoff"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

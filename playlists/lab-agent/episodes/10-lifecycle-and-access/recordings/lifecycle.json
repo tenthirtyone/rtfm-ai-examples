@@ -1,0 +1,281 @@
+{
+  "capturedAt": "2026-12-24T19:17:02.091Z",
+  "source": "Real approval/journal code; all VM resources and task completion are deterministic fixtures",
+  "rejected": [
+    {
+      "vmid": 9400,
+      "reason": "Current resource ownership does not match the managed record"
+    },
+    {
+      "vmid": 9100,
+      "reason": "Protected runner or shared service; lifecycle operation denied"
+    },
+    {
+      "vmid": 9300,
+      "reason": "Protected runner or shared service; lifecycle operation denied"
+    }
+  ],
+  "stopPlan": {
+    "id": "7fd37dd6-9382-4fd1-ad89-b15a472c5f02",
+    "action": {
+      "kind": "stop",
+      "node": "pve",
+      "vmid": 9200
+    },
+    "before": {
+      "node": "pve",
+      "vmid": 9200,
+      "name": "demo-9200",
+      "owner": "plan-demo",
+      "status": "running",
+      "diskGiB": 16,
+      "volumes": [
+        "local-lvm:vm-9200-disk-0"
+      ],
+      "snapshots": [
+        "before-demo"
+      ]
+    },
+    "impact": [
+      "Request graceful shutdown of VM pve/9200 (demo-9200); its services become unavailable; no forced stop"
+    ]
+  },
+  "stopped": {
+    "plan": {
+      "id": "7fd37dd6-9382-4fd1-ad89-b15a472c5f02",
+      "action": {
+        "kind": "stop",
+        "node": "pve",
+        "vmid": 9200
+      },
+      "before": {
+        "node": "pve",
+        "vmid": 9200,
+        "name": "demo-9200",
+        "owner": "plan-demo",
+        "status": "running",
+        "diskGiB": 16,
+        "volumes": [
+          "local-lvm:vm-9200-disk-0"
+        ],
+        "snapshots": [
+          "before-demo"
+        ]
+      },
+      "impact": [
+        "Request graceful shutdown of VM pve/9200 (demo-9200); its services become unavailable; no forced stop"
+      ]
+    },
+    "approved": true,
+    "state": "complete",
+    "task": "fixture-task:7fd37dd6-9382-4fd1-ad89-b15a472c5f02",
+    "result": {
+      "source": "synthetic fixture",
+      "task": "fixture-task:7fd37dd6-9382-4fd1-ad89-b15a472c5f02",
+      "taskComplete": true,
+      "resourcePresent": true
+    }
+  },
+  "resizeProposal": {
+    "id": "4b622cc9-8373-46c6-b7a0-1dd01685c32a",
+    "action": {
+      "kind": "grow-disk",
+      "node": "pve",
+      "vmid": 9200,
+      "diskGiB": 32
+    },
+    "before": {
+      "node": "pve",
+      "vmid": 9200,
+      "name": "demo-9200",
+      "owner": "plan-demo",
+      "status": "stopped",
+      "diskGiB": 16,
+      "volumes": [
+        "local-lvm:vm-9200-disk-0"
+      ],
+      "snapshots": [
+        "before-demo"
+      ]
+    },
+    "impact": [
+      "Grow scsi0 for pve/9200 from 16 GiB to 32 GiB; guest filesystem growth is separate"
+    ]
+  },
+  "resizeState": "proposed",
+  "cleanupPlan": {
+    "id": "e35fc4ba-2465-471e-ae39-5b78871d7aee",
+    "action": {
+      "kind": "delete-vm",
+      "node": "pve",
+      "vmid": 9200
+    },
+    "before": {
+      "node": "pve",
+      "vmid": 9200,
+      "name": "demo-9200",
+      "owner": "plan-demo",
+      "status": "stopped",
+      "diskGiB": 16,
+      "volumes": [
+        "local-lvm:vm-9200-disk-0"
+      ],
+      "snapshots": [
+        "before-demo"
+      ]
+    },
+    "impact": [
+      "Remove VM pve/9200 (demo-9200)",
+      "Remove guest configuration, VM-specific permissions and firewall rules",
+      "Permanently remove listed guest volumes: local-lvm:vm-9200-disk-0",
+      "Remove listed VM snapshots: before-demo",
+      "Guest data is lost; snapshots are not a tested database backup"
+    ]
+  },
+  "deleted": {
+    "plan": {
+      "id": "e35fc4ba-2465-471e-ae39-5b78871d7aee",
+      "action": {
+        "kind": "delete-vm",
+        "node": "pve",
+        "vmid": 9200
+      },
+      "before": {
+        "node": "pve",
+        "vmid": 9200,
+        "name": "demo-9200",
+        "owner": "plan-demo",
+        "status": "stopped",
+        "diskGiB": 16,
+        "volumes": [
+          "local-lvm:vm-9200-disk-0"
+        ],
+        "snapshots": [
+          "before-demo"
+        ]
+      },
+      "impact": [
+        "Remove VM pve/9200 (demo-9200)",
+        "Remove guest configuration, VM-specific permissions and firewall rules",
+        "Permanently remove listed guest volumes: local-lvm:vm-9200-disk-0",
+        "Remove listed VM snapshots: before-demo",
+        "Guest data is lost; snapshots are not a tested database backup"
+      ]
+    },
+    "approved": true,
+    "state": "complete",
+    "task": "fixture-task:e35fc4ba-2465-471e-ae39-5b78871d7aee",
+    "result": {
+      "source": "synthetic fixture",
+      "task": "fixture-task:e35fc4ba-2465-471e-ae39-5b78871d7aee",
+      "taskComplete": true,
+      "resourcePresent": false
+    }
+  },
+  "remainingResources": [
+    {
+      "node": "pve",
+      "vmid": 9100,
+      "name": "demo-9100",
+      "owner": "runner",
+      "status": "running",
+      "diskGiB": 16,
+      "volumes": [
+        "local-lvm:vm-9100-disk-0"
+      ],
+      "snapshots": [
+        "before-demo"
+      ]
+    },
+    {
+      "node": "pve",
+      "vmid": 9300,
+      "name": "demo-9300",
+      "owner": "shared-postgres",
+      "status": "running",
+      "diskGiB": 16,
+      "volumes": [
+        "local-lvm:vm-9300-disk-0"
+      ],
+      "snapshots": [
+        "before-demo"
+      ]
+    },
+    {
+      "node": "pve",
+      "vmid": 9400,
+      "name": "demo-9400",
+      "owner": "unmanaged",
+      "status": "running",
+      "diskGiB": 16,
+      "volumes": [
+        "local-lvm:vm-9400-disk-0"
+      ],
+      "snapshots": [
+        "before-demo"
+      ]
+    }
+  ],
+  "submittedActions": [
+    {
+      "kind": "stop",
+      "node": "pve",
+      "vmid": 9200
+    },
+    {
+      "kind": "delete-vm",
+      "node": "pve",
+      "vmid": 9200
+    }
+  ],
+  "events": [
+    {
+      "seq": 1,
+      "id": "7fd37dd6-9382-4fd1-ad89-b15a472c5f02",
+      "state": "intent",
+      "evidence": "{\"target\":{\"kind\":\"stop\",\"node\":\"pve\",\"vmid\":9200},\"impact\":[\"Request graceful shutdown of VM pve/9200 (demo-9200); its services become unavailable; no forced stop\"]}"
+    },
+    {
+      "seq": 2,
+      "id": "7fd37dd6-9382-4fd1-ad89-b15a472c5f02",
+      "state": "running",
+      "evidence": "{\"accepted\":true}"
+    },
+    {
+      "seq": 3,
+      "id": "7fd37dd6-9382-4fd1-ad89-b15a472c5f02",
+      "state": "running",
+      "evidence": "{\"source\":\"synthetic fixture\",\"task\":\"fixture-task:7fd37dd6-9382-4fd1-ad89-b15a472c5f02\",\"taskComplete\":false,\"resourcePresent\":true}"
+    },
+    {
+      "seq": 4,
+      "id": "7fd37dd6-9382-4fd1-ad89-b15a472c5f02",
+      "state": "complete",
+      "evidence": "{\"source\":\"synthetic fixture\",\"task\":\"fixture-task:7fd37dd6-9382-4fd1-ad89-b15a472c5f02\",\"taskComplete\":true,\"resourcePresent\":true}"
+    },
+    {
+      "seq": 5,
+      "id": "e35fc4ba-2465-471e-ae39-5b78871d7aee",
+      "state": "intent",
+      "evidence": "{\"target\":{\"kind\":\"delete-vm\",\"node\":\"pve\",\"vmid\":9200},\"impact\":[\"Remove VM pve/9200 (demo-9200)\",\"Remove guest configuration, VM-specific permissions and firewall rules\",\"Permanently remove listed guest volumes: local-lvm:vm-9200-disk-0\",\"Remove listed VM snapshots: before-demo\",\"Guest data is lost; snapshots are not a tested database backup\"]}"
+    },
+    {
+      "seq": 6,
+      "id": "e35fc4ba-2465-471e-ae39-5b78871d7aee",
+      "state": "running",
+      "evidence": "{\"accepted\":true}"
+    },
+    {
+      "seq": 7,
+      "id": "e35fc4ba-2465-471e-ae39-5b78871d7aee",
+      "state": "running",
+      "evidence": "{\"source\":\"synthetic fixture\",\"task\":\"fixture-task:e35fc4ba-2465-471e-ae39-5b78871d7aee\",\"taskComplete\":false,\"resourcePresent\":true}"
+    },
+    {
+      "seq": 8,
+      "id": "e35fc4ba-2465-471e-ae39-5b78871d7aee",
+      "state": "complete",
+      "evidence": "{\"source\":\"synthetic fixture\",\"task\":\"fixture-task:e35fc4ba-2465-471e-ae39-5b78871d7aee\",\"taskComplete\":true,\"resourcePresent\":false}"
+    }
+  ]
+}

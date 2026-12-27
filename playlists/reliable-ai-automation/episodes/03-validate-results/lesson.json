@@ -1,0 +1,28 @@
+{
+  "title": "Validate Before Moving Forward",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/reliable-ai-automation",
+  "commands": [
+    {
+      "id": "valid",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "03",
+        "valid"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "invalid",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "03",
+        "invalid"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

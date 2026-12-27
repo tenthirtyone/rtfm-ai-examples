@@ -1,0 +1,30 @@
+{
+  "id": "instructions-thread-1",
+  "accountId": "fixture-account-1",
+  "username": "rtfm_ai",
+  "source": {
+    "id": "instructions",
+    "version": 1,
+    "reference": "episodes/03-reusable-instructions/README.md"
+  },
+  "media": {
+    "file": "channel.png",
+    "sha256": "7c86e74db6034f472f4b7329b1b7651c8b151ca8808b52f12506ae1b19d15509",
+    "original": "rtfm_ai/media/x/post-1200x675.png",
+    "meaning": "Existing RTFM AI channel branding; not a screenshot of the lesson"
+  },
+  "segments": [
+    {
+      "text": "1/3 The helper sends reusable instructions with every request.",
+      "evidence": "chat.ts includes the reusable string as instructions in every Responses API call."
+    },
+    {
+      "text": "2/3 A one-sentence default can explicitly allow longer answers when requested.",
+      "evidence": "Respond in one sentence unless the user explicitly requests a different length or format."
+    },
+    {
+      "text": "3/3 Instructions guide behavior; they do not guarantee perfect compliance.",
+      "evidence": "The guide says the runs demonstrate behavior rather than guaranteeing perfect compliance."
+    }
+  ]
+}

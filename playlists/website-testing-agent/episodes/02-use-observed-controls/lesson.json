@@ -1,0 +1,40 @@
+{
+  "title": "Navigate by What the Page Actually Shows",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/126",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "adapt",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "ci"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "browser"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "adapt"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Preview and Apply a Traceable Transformation",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/123",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "apply",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "apply"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "apply",
+        "--decisions",
+        "fixtures/decisions.json"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

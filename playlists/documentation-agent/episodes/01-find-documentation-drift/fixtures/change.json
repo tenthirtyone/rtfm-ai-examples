@@ -1,0 +1,8 @@
+{
+  "provenance": "Authored code-change fixture, not a repository commit",
+  "changes": [
+    {"before":"--state", "after":"--status", "implementation":"tools/list.ts", "behavior":"open selects only open issues"},
+    {"before":"src/state.ts#parseState", "after":"src/filter.ts#filterIssues", "implementation":"src/filter.ts", "behavior":"filterIssues performs the selected status filter"}
+  ],
+  "externalChecks": [{"url":"https://status.example/", "status":"unavailable", "reason":"Simulated timeout; not evidence that the repository link is incorrect"}]
+}

@@ -1,0 +1,1 @@
+{"name":"rtfm-terminal-issues","version":"0.1.0","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"test":"node --test tracker.test.ts","issues":"node main.ts"}}

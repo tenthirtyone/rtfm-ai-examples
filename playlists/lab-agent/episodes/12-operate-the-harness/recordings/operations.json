@@ -1,0 +1,140 @@
+{
+  "source": "Actual local service processes, Unix-socket CLI, HTTPS, SQLite, Redis and PostgreSQL; VM inventory, guest installation and SSH are simulated",
+  "versions": {
+    "redis": "Redis server v=7.0.15 sha=00000000:0 malloc=jemalloc-5.3.0 bits=64 build=9d5b9ad0902a17d6",
+    "postgres": "16.9 (Ubuntu 16.9-0ubuntu0.24.04.1)"
+  },
+  "snapshots": {
+    "beforeRestart": {
+      "paused": true,
+      "work": [
+        {
+          "id": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+          "kind": "redis-vm",
+          "state": "running",
+          "result": "See original request journal for resource and health evidence"
+        }
+      ],
+      "executing": false
+    },
+    "afterRestart": {
+      "paused": true,
+      "work": [
+        {
+          "id": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+          "kind": "redis-vm",
+          "state": "running",
+          "result": "See original request journal for resource and health evidence"
+        }
+      ],
+      "executing": false
+    },
+    "beforeBackup": {
+      "paused": true,
+      "work": [
+        {
+          "id": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+          "kind": "redis-vm",
+          "state": "complete",
+          "result": "See original request journal for resource and health evidence"
+        },
+        {
+          "id": "operations-postgres",
+          "kind": "postgres-database",
+          "state": "complete",
+          "result": "See original request journal for resource and health evidence"
+        }
+      ],
+      "executing": false
+    },
+    "afterRestore": {
+      "paused": true,
+      "work": [
+        {
+          "id": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+          "kind": "redis-vm",
+          "state": "complete",
+          "result": "See original request journal for resource and health evidence"
+        },
+        {
+          "id": "operations-postgres",
+          "kind": "postgres-database",
+          "state": "complete",
+          "result": "See original request journal for resource and health evidence"
+        }
+      ],
+      "executing": false
+    }
+  },
+  "proxmoxWrites": [
+    "POST /nodes/pve/qemu/9000/clone",
+    "PUT /nodes/pve/qemu/9200/config",
+    "PUT /nodes/pve/qemu/9200/resize",
+    "POST /nodes/pve/qemu/9200/status/start"
+  ],
+  "recipeSubmissions": 1,
+  "intents": [
+    {
+      "job": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+      "count": 1
+    },
+    {
+      "job": "operations-postgres",
+      "count": 1
+    }
+  ],
+  "receipts": [
+    {
+      "id": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+      "state": "complete",
+      "evidence": {
+        "state": "owned-ready",
+        "details": {
+          "source": "Proxmox inventory plus saved durable job",
+          "planId": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+          "node": "pve",
+          "vmid": 9200,
+          "name": "operations-demo",
+          "ownership": "rtfm-plan:aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+          "durableStatus": "complete",
+          "service": {
+            "recipe": "redis-v1",
+            "hostIdentityVerified": true,
+            "health": {
+              "endpoint": "redis://127.0.0.1:36857",
+              "username": "rtfm",
+              "ping": "PONG",
+              "writeReadDelete": "verified",
+              "keyPrefix": "rtfm:health:",
+              "credential": "not included"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "operations-postgres",
+      "state": "complete",
+      "evidence": {
+        "state": "owned-ready",
+        "details": {
+          "source": "live PostgreSQL catalog and authenticated application connection",
+          "target": "owned-local-postgres",
+          "database": "operations_notes",
+          "role": "operations_app",
+          "databaseOid": "16388",
+          "roleOid": "16385",
+          "ownership": "rtfm-request:operations-postgres",
+          "receiptId": "29804369-e5e8-4cf3-b7d5-190d8c075232",
+          "applicationSelectOne": "verified",
+          "credential": "not included"
+        }
+      }
+    }
+  ],
+  "replay": {
+    "redis": "reused",
+    "postgres": "reused"
+  },
+  "restore": "Same absolute paths, original process stopped, restored queue paused; local resources rechecked without new submissions"
+}

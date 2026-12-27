@@ -1,0 +1,1 @@
+{"node": "demo-pve", "storage": "local-lvm", "bridge": "vmbr0", "templateId": 9000, "runnerId": 9100, "name": "demo-postgres", "cores": 2, "memoryMiB": 4096, "diskGiB": 40, "network": "dhcp", "vmidStart": 9200, "vmidEnd": 9210, "reserveMemoryMiB": 12288, "reserveDiskGiB": 16}

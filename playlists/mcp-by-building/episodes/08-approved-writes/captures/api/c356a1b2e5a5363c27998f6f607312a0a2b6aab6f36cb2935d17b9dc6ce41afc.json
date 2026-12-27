@@ -1,0 +1,231 @@
+{
+  "captured_at": "2026-12-24T07:39:55.448Z",
+  "request": {
+    "model": "gpt-6.3-astra",
+    "instructions": "Use the provided tools to answer the project question. For the active environment, first read active_environment, then look up that returned environment. Never execute deployment commands. Keep the final answer below 40 words.",
+    "input": [
+      {
+        "role": "user",
+        "content": "What is the local development port?"
+      },
+      {
+        "arguments": "{\"key\":\"dev_port\"}",
+        "call_id": "call_6d59e073c48b47678c5dd5c10f354491",
+        "id": "fc_0fc39414078b5f63016b2ccc49439c87d18df867d0a03e5353",
+        "name": "get_setting",
+        "status": "completed",
+        "type": "function_call"
+      },
+      {
+        "type": "function_call_output",
+        "call_id": "call_6d59e073c48b47678c5dd5c10f354491",
+        "output": "{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"found\\\":true,\\\"value\\\":\\\"5178\\\"}\"}],\"structuredContent\":{\"found\":true,\"value\":\"5178\"}}"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "name": "get_setting",
+        "description": "Read a named Lantern project setting. Missing settings return found=false.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string",
+              "enum": [
+                "dev_port",
+                "active_environment",
+                "rollback_command"
+              ]
+            }
+          },
+          "required": [
+            "key"
+          ],
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "strict": false
+      },
+      {
+        "type": "function",
+        "name": "get_environment",
+        "description": "Return the command for a named environment; does not execute it.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "staging",
+                "production"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "strict": false
+      }
+    ],
+    "parallel_tool_calls": false,
+    "store": false,
+    "include": [
+      "reasoning.encrypted_content"
+    ]
+  },
+  "response": {
+    "access_programs": {
+      "cyber": "standard"
+    },
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1798097995,
+    "created_at": 1798097993,
+    "error": null,
+    "frequency_penalty": 0,
+    "id": "resp_0fc39414078b5f63016b2ccc49c56487d1b568597a09f7e228",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": "Use the provided tools to answer the project question. For the active environment, first read active_environment, then look up that returned environment. Never execute deployment commands. Keep the final answer below 40 words.",
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-6.3-astra",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "The local development port is **5178**.",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0fc39414078b5f63016b2ccc4b058487d18eac4d44590ab26c",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": false,
+    "presence_penalty": 0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [
+      {
+        "description": "Read a named Lantern project setting. Missing settings return found=false.",
+        "name": "get_setting",
+        "output_schema": null,
+        "parameters": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "key": {
+              "enum": [
+                "dev_port",
+                "active_environment",
+                "rollback_command"
+              ],
+              "type": "string"
+            }
+          },
+          "required": [
+            "key"
+          ],
+          "type": "object"
+        },
+        "strict": false,
+        "type": "function"
+      },
+      {
+        "description": "Return the command for a named environment; does not execute it.",
+        "name": "get_environment",
+        "output_schema": null,
+        "parameters": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "name": {
+              "enum": [
+                "staging",
+                "production"
+              ],
+              "type": "string"
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "type": "object"
+        },
+        "strict": false,
+        "type": "function"
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 1,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 291,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 14,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 305
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

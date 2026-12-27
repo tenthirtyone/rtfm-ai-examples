@@ -1,0 +1,30 @@
+{
+  "title": "Ask Your Agent to Create a PostgreSQL Database",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/10",
+  "status": "SQL and orchestration tests with real temporary PostgreSQL verified; live guest recipe/Proxmox/SSH and video production pending",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "ci"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0,
+      "requires": "PostgreSQL 16 binaries; PG_BIN may override the default directory"
+    }
+  ]
+}

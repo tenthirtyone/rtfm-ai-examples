@@ -1,0 +1,35 @@
+{
+  "title": "Publish a Post and Verify What Went Live",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/134",
+  "status": "local companion implemented; live publication, live model and video production not verified",
+  "defaultScenario": "publish",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "publish"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "uncertain"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

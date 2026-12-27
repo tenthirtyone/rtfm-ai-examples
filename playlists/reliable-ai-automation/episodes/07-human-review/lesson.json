@@ -1,0 +1,28 @@
+{
+  "title": "Pause for Human Review",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/reliable-ai-automation",
+  "commands": [
+    {
+      "id": "pause",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "07",
+        "pause"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "approve",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "07",
+        "approve"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

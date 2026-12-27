@@ -1,0 +1,40 @@
+{
+  "title": "Produce a Bug Report Someone Else Can Reproduce",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/128",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "reproduce",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "ci"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "browser"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "reproduce"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

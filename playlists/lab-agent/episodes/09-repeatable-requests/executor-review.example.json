@@ -1,0 +1,7 @@
+{
+  "requestId": "replace-with-request-id",
+  "expectedToken": "copy-the-exact-claim-token-from-inspect",
+  "previousWorkerStopped": false,
+  "reviewedBy": "replace-with-reviewer",
+  "basis": "Describe verified worker termination and the resource/task evidence reviewed. Set previousWorkerStopped to true only after that verification."
+}

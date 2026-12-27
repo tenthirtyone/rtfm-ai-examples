@@ -1,0 +1,1 @@
+{"name":"rtfm-lab-bootstrap","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"demo":"node demo.ts","test":"node --test lab.test.ts","runner":"node cli.ts runner"}}

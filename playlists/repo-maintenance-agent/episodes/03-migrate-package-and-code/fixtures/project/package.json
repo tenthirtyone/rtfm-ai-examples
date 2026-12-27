@@ -1,0 +1,1 @@
+{"name":"report-app-fixture","version":"1.0.0","private":true,"type":"module","engines":{"node":">=24 <25"},"scripts":{"build":"tsc --noEmit","smoke":"node --test smoke.test.mjs","compatibility":"node --test compatibility.test.mjs"},"dependencies":{"@rtfm-fixture/formatter":"file:vendor/formatter-1.0.0.tgz"},"devDependencies":{"typescript":"7.1.2"}}

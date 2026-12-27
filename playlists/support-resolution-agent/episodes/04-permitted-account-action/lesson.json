@@ -1,0 +1,25 @@
+{
+  "title": "Resolve a Request with a Permitted Account Action",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/104",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "repair",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "repair"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "observedAt": "2026-12-24T17:56:31.489Z",
+  "runtimeVersion": "0.40.17",
+  "selectedModel": {
+    "name": "qwen3:8b",
+    "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "size": 5225388164,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "8.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 40960,
+      "embedding_length": 4096,
+      "runner": "ggml"
+    }
+  },
+  "loadedModel": {
+    "name": "qwen3:8b",
+    "model": "qwen3:8b",
+    "size": 5586592726,
+    "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "8.2B",
+      "quantization_level": "Q4_K_M"
+    },
+    "expires_at": "2026-12-24T13:01:31.34618778-05:00",
+    "size_vram": 5586592726,
+    "context_length": 4096,
+    "runner": "llamacpp"
+  },
+  "hardware": {
+    "platform": "linux",
+    "release": "6.8.0-79-generic",
+    "cpu": "12th Gen Intel(R) Core(TM) i9-12900K",
+    "logicalCpus": 24,
+    "totalMemoryBytes": 134808506368,
+    "freeMemoryBytes": 56627539968,
+    "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 12002 MiB"
+  },
+  "processes": "PID COMMAND         %CPU   RSS\n   2609 ollama           0.0 26440",
+  "measurementNote": "Host snapshot and loaded-model allocation, not isolated per-request peak memory or a utilization benchmark."
+}

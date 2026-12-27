@@ -1,0 +1,27 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFile,mkdtemp,rm} from 'node:fs/promises';import {tmpdir} from 'node:os';import {join} from 'node:path';import {Ledger} from './planner.ts';import {execute,Journal} from './workflow.ts';import {Proxmox} from './api.ts';import {ProxmoxLab,type Settings} from './proxmox.ts';import {sshArgs} from './ssh.ts';import {fixture} from './tls-fixture.ts';
+const load=async(n:string)=>JSON.parse(await readFile(new URL(`fixtures/${n}.json`,import.meta.url),'utf8'));const [p,d,i]=await Promise.all(['proposal','defaults','inventory'].map(load));
+const settings:Settings={guest:{user:'lab',identityFile:'/tmp/test-key',knownHostsFile:'/tmp/test-hosts'},publicKey:'ssh-ed25519 AAAAtest fixture',runnerId:9100,reserveMemoryMiB:12288,reserveDiskGiB:16,reservedMemoryMiB:2048,reservedDiskGiB:16};
+function setup(){const ledger=new Ledger(':memory:'),plan=ledger.reserve(p,d,i,Date.parse(i.capturedAt));ledger.approve(plan);return {ledger,plan};}
+test('real HTTPS adapter performs full workflow with injected SSH proof',async()=>{
+ const {ledger,plan}=setup(),dir=await mkdtemp(join(tmpdir(),'rtfm-adapter-'));const calls:{method:string;path:string;body:URLSearchParams}[]=[];let guest:any=null;const polls=new Map<string,number>();
+ const server=await fixture({handler:async(req,res)=>{let body='';for await(const c of req)body+=c;const params=new URLSearchParams(body),path=req.url!.replace('/api2/json','');calls.push({method:req.method!,path,body:params});let data:any=null;
+ if(path==='/cluster/resources?type=vm')data=[{vmid:9000,node:'demo-pve',type:'qemu'},{vmid:9100,node:'demo-pve',type:'qemu'}];
+ else if(path.endsWith('/9000/config'))data={template:1,scsi0:'local-lvm:base,size=8G',ide2:'local-lvm:cloudinit'};
+ else if(path==='/nodes/demo-pve/status')data={memory:{free:32*1024**3}};
+ else if(path.includes('/storage/'))data={active:1,avail:100*1024**3};
+ else if(path.endsWith('/network'))data=[{iface:'vmbr0',active:1}];
+ else if(path.endsWith('/clone')){guest={name:params.get('name'),description:params.get('description'),scsi0:'local-lvm:disk,size=8G'};data='UPID:demo-pve:clone';}
+ else if(path.includes('/tasks/')){const n=(polls.get(path)??0)+1;polls.set(path,n);data=n===1?{status:'running'}:{status:'stopped',exitstatus:'OK'};}
+ else if(path.endsWith('/config')){if(req.method==='PUT')Object.assign(guest,Object.fromEntries(params));else data=guest;}
+ else if(path.endsWith('/resize')){guest.scsi0='local-lvm:disk,size='+params.get('size');data='UPID:demo-pve:resize';}
+ else if(path.endsWith('/status/start'))data='UPID:demo-pve:start';
+ else if(path.endsWith('/status/current'))data={status:'running'};
+ else if(path.endsWith('/agent/network-get-interfaces'))data={result:[{name:'eth0','ip-addresses':[{'ip-address':'192.0.2.25'}]}]};
+ else{res.writeHead(404);res.end();return;}
+ res.setHeader('content-type','application/json');res.end(JSON.stringify({data}));}});
+ try{let probed=0;const lab=new ProxmoxLab(new Proxmox({...server,tokenId:'demo@pve!inventory',tokenSecret:'fixture-secret'}),'demo-pve',settings,async(address,alias)=>{probed++;assert.equal(address,'192.0.2.25');assert.equal(alias,'rtfm-'+plan.id);return {hostIdentityVerified:true,sshConnected:true,cloudInitComplete:true};});await execute(plan,ledger,lab,new Journal(join(dir,'job.jsonl')),{polls:3,delay:async()=>{}});assert.equal(probed,1);const clone=calls.find(c=>c.path.endsWith('/clone'))!;assert.equal(clone.method,'POST');assert.equal(clone.body.get('full'),'1');const configure=calls.find(c=>c.method==='PUT'&&c.path.endsWith('/config'))!;assert.equal(decodeURIComponent(configure.body.get('sshkeys')!),settings.publicKey);assert.equal(calls.find(c=>c.path.endsWith('/resize'))!.body.get('size'),'16G');assert.ok(!calls.some(c=>c.method==='DELETE'));}finally{await server.close();ledger.close();await rm(dir,{recursive:true,force:true});}
+});
+test('SSH invocation pins host identity, avoids user config and only runs cloud-init check',()=>{const args=sshArgs('192.0.2.25','rtfm-test',settings.guest);assert.ok(args.includes('StrictHostKeyChecking=yes'));assert.ok(args.includes('HostKeyAlias=rtfm-test'));assert.ok(args.includes('GlobalKnownHostsFile=/dev/null'));assert.deepEqual(args.slice(0,2),['-F','/dev/null']);assert.equal(args.at(-1),'cloud-init status --wait');assert.throws(()=>sshArgs('-oProxyCommand=bad','rtfm-test',settings.guest));});
+test('wrong ownership blocks configure before mutation',async()=>{const {ledger,plan}=setup();try{let writes=0;const lab=new ProxmoxLab({call:async(method)=>{if(method!=='GET')writes++;return {name:plan.name,description:'someone else'};}},'demo-pve',settings);await assert.rejects(lab.configure(plan),/ownership/);assert.equal(writes,0);}finally{ledger.close();}});
+test('different node task handle rejected without request',async()=>{let calls=0;const lab=new ProxmoxLab({call:async()=>{calls++;return {}; }},'demo-pve',settings);await assert.rejects(lab.task('UPID:other:task'),/another node/);assert.equal(calls,0);});
+test('untrusted HTTPS request fails without exposing secret',async()=>{const server=await fixture();try{const api=new Proxmox({origin:server.origin,tokenId:'demo@pve!inventory',tokenSecret:'fixture-secret'});await assert.rejects(api.call('GET','/nodes'),e=>String(e).includes('trust failed')&&!String(e).includes('fixture-secret'));assert.equal(server.requests(),0);}finally{await server.close();}});

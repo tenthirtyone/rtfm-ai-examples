@@ -1,0 +1,35 @@
+{
+  "title": "Turn the Day\u2019s Findings into a Daily Brief",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/74",
+  "status": "example implemented; video production pending",
+  "defaultScenario": "brief",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "feed"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "brief"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

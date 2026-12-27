@@ -1,0 +1,16 @@
+{
+  "name": "rtfm-local-ai-01-run-a-local-model",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "prompt": "node --env-file-if-exists=.env prompt.ts",
+    "stream": "node --env-file-if-exists=.env prompt.ts --stream",
+    "inspect": "node --env-file-if-exists=.env inspect.ts",
+    "capture": "node --env-file-if-exists=.env capture.ts",
+    "test": "node --test client.test.ts",
+    "demo": "node demo.ts"
+  }
+}

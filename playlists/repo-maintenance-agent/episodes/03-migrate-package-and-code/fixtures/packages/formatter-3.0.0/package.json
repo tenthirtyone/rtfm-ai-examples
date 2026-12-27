@@ -1,0 +1,20 @@
+{
+  "name": "@rtfm-fixture/formatter",
+  "version": "3.0.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "engines": {
+    "node": ">=26"
+  },
+  "dependencies": {
+    "@rtfm-fixture/labels": "1.0.0"
+  },
+  "bundledDependencies": [
+    "@rtfm-fixture/labels"
+  ]
+}

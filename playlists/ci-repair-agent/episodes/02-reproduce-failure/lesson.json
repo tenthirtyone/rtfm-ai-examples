@@ -1,0 +1,35 @@
+{
+  "title": "Make It Reproduce the Failure",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/79",
+  "status": "local companion implemented; live model, remote PR/CI and video production not verified",
+  "defaultScenario": "reproduce",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "reproduce"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "unreproduced"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

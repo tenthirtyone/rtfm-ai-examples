@@ -1,0 +1,6 @@
+{
+  "previousRunnerStopped": false,
+  "reconciled": false,
+  "reviewedBy": "replace-with-operator",
+  "basis": "Record stopped-runner verification, target inventory, original jobs and unresolved executor claims"
+}

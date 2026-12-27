@@ -1,0 +1,1 @@
+{"capturedAt":"2026-12-24T12:00:00.000Z","source":"fictional teaching fixture, not live lab discovery","node":"demo-pve","storage":"local-lvm","bridge":"vmbr0","templateId":9000,"templateDiskGiB":8,"guestIds":[9000,9100],"guestNames":["demo-base","demo-runner"],"availableMemoryMiB":16384,"availableDiskGiB":64,"availableVcpuBudget":4}

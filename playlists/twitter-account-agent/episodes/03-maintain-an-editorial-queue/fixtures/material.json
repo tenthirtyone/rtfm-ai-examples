@@ -1,0 +1,24 @@
+{
+ "provenance":"Teaching content derived from the existing episode 3 viewer guide; publication dates and candidate wording are authored scenarios.",
+ "sources":[{
+  "id":"instructions","version":1,"title":"Reusable instructions","status":"completed-example",
+  "reference":"episodes/03-reusable-instructions/README.md",
+  "url":"https://github.com/tenthirtyone/rtfm-ai-examples/tree/main/episodes/03-reusable-instructions",
+  "releaseAt":"2027-01-05T12:00:00.000Z",
+  "claims":[
+   {"id":"default","text":"The helper sends reusable instructions with every request.","evidence":"chat.ts adds the reusable string and includes it as instructions in every Responses API call."},
+   {"id":"exception","text":"A one-sentence default can explicitly allow longer answers when requested.","evidence":"Respond in one sentence unless the user explicitly requests a different length or format."},
+   {"id":"limit","text":"Instructions guide behavior; they do not guarantee perfect compliance.","evidence":"These runs demonstrate behavior rather than guaranteeing perfect compliance."}
+  ]
+ }],
+ "candidates":[
+  {"id":"generic","sourceId":"instructions","version":1,"purpose":"announcement","hook":"announcement","claimIds":[]},
+  {"id":"unsupported","sourceId":"instructions","version":1,"purpose":"announcement","hook":"announcement","claimIds":["always-perfect"]},
+  {"id":"announce","sourceId":"instructions","version":1,"purpose":"announcement","hook":"announcement","claimIds":["default"]},
+  {"id":"overlap","sourceId":"instructions","version":1,"purpose":"announcement","hook":"lesson","claimIds":["default"]},
+  {"id":"tip","sourceId":"instructions","version":1,"purpose":"teaching","hook":"question","claimIds":["exception"]},
+  {"id":"already-used","sourceId":"instructions","version":1,"purpose":"limitation","hook":"lesson","claimIds":["limit"]}
+ ],
+ "published":[{"id":"fixture-prior-post","sourceId":"instructions","version":1,"purpose":"limitation","claimIds":["limit"],"text":"Instructions guide behavior; they do not guarantee perfect compliance.","publishedAt":"2027-01-04T14:00:00.000Z"}],
+ "releaseChange":{"sourceId":"instructions","releaseAt":"2027-01-07T18:00:00.000Z"}
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Deliver a Focused Dependency Maintenance PR",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/102",
+  "status": "local companion implemented; live model, real PR and video production not verified",
+  "defaultScenario": "handoff",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "handoff"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

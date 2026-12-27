@@ -1,0 +1,25 @@
+{
+  "title": "Test Whether the Recent Deployment Caused the Failure",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/115",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "correlation",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "correlation"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

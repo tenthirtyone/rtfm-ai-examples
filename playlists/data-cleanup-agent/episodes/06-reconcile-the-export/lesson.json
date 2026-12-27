@@ -1,0 +1,37 @@
+{
+  "title": "Reconcile the Export Against the Original Data",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/124",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "reconcile",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "reconcile"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "reconcile",
+        "--decisions",
+        "fixtures/decisions.json"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

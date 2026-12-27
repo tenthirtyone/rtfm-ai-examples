@@ -1,0 +1,34 @@
+{
+  "title": "Build an Agent That Watches Your Topics",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/72",
+  "status": "companion implemented: offline fictional-source tools and persistence; live model and video unverified",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "feed"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "offline"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

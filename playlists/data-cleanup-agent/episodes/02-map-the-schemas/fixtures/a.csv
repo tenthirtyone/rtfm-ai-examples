@@ -1,0 +1,7 @@
+customer_id,name,email,joined,amount,region
+c001,Ada Stone,ADA@example.test ,2026-01-02,1250,US
+c002,Sam Lee,sam.east@example.test,2026-02-03,2000,US
+c003,Sam Lee,sam.west@example.test,2026-02-04,3000,US
+c004,"Morgan, Quinn",morgan@example.test,2026-03-01,0,US
+c001,Ada Stone,ADA@example.test ,2026-01-02,1250,US
+c005,Lee Park,lee@example.test,,500,US

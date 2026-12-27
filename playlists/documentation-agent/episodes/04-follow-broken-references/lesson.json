@@ -1,0 +1,25 @@
+{
+  "title": "Find Broken References Across the Documentation",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/110",
+  "status": "local companion implemented; live model, real PR and video production not verified",
+  "defaultScenario": "references",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "references"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

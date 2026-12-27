@@ -1,0 +1,1 @@
+{"name":"rtfm-local-model-comparison","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"demo":"node demo.ts","capture":"node --env-file-if-exists=.env capture.ts","test":"node --test evaluate.test.ts"}}

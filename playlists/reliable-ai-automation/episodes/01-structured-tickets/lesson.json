@@ -1,0 +1,28 @@
+{
+  "title": "Turn a Ticket into Structured Data",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/reliable-ai-automation",
+  "commands": [
+    {
+      "id": "bug",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "01",
+        "bug"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "billing",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "01",
+        "billing"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

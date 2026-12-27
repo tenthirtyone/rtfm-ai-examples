@@ -1,0 +1,287 @@
+{
+  "capturedAt": "2026-12-24T18:59:13.170Z",
+  "source": "Real SQLite request registry; deterministic external VM/database fixture, not a live lab",
+  "created": {
+    "status": "complete",
+    "request": {
+      "spec": {
+        "id": "redis-request-one",
+        "kind": "redis-vm",
+        "target": "demo-pve",
+        "name": "demo-redis-one"
+      },
+      "allocation": {
+        "vmid": 9201
+      },
+      "state": "complete",
+      "receipt": {
+        "state": "owned-ready",
+        "details": {
+          "source": "persistent deterministic fixture, not a live lab",
+          "resources": [
+            {
+              "key": "vm:demo-pve:9201",
+              "owner": "redis-request-one",
+              "ready": 1
+            }
+          ]
+        }
+      },
+      "approved": true
+    }
+  },
+  "replayed": {
+    "status": "reused",
+    "request": {
+      "spec": {
+        "id": "redis-request-one",
+        "kind": "redis-vm",
+        "target": "demo-pve",
+        "name": "demo-redis-one"
+      },
+      "allocation": {
+        "vmid": 9201
+      },
+      "state": "complete",
+      "receipt": {
+        "state": "owned-ready",
+        "details": {
+          "source": "persistent deterministic fixture, not a live lab",
+          "resources": [
+            {
+              "key": "vm:demo-pve:9201",
+              "owner": "redis-request-one",
+              "ready": 1
+            }
+          ]
+        }
+      },
+      "approved": true
+    }
+  },
+  "distinct": {
+    "status": "complete",
+    "request": {
+      "spec": {
+        "id": "redis-request-two",
+        "kind": "redis-vm",
+        "target": "demo-pve",
+        "name": "demo-redis-two"
+      },
+      "allocation": {
+        "vmid": 9202
+      },
+      "state": "complete",
+      "receipt": {
+        "state": "owned-ready",
+        "details": {
+          "source": "persistent deterministic fixture, not a live lab",
+          "resources": [
+            {
+              "key": "vm:demo-pve:9202",
+              "owner": "redis-request-two",
+              "ready": 1
+            }
+          ]
+        }
+      },
+      "approved": true
+    }
+  },
+  "databaseCreated": {
+    "status": "complete",
+    "request": {
+      "spec": {
+        "id": "notes-request",
+        "kind": "postgres-database",
+        "target": "demo-postgres",
+        "name": "notes",
+        "role": "notes_app"
+      },
+      "allocation": {},
+      "state": "complete",
+      "receipt": {
+        "state": "owned-ready",
+        "details": {
+          "source": "persistent deterministic fixture, not a live lab",
+          "resources": [
+            {
+              "key": "database:demo-postgres:notes",
+              "owner": "notes-request",
+              "ready": 1
+            },
+            {
+              "key": "role:demo-postgres:notes_app",
+              "owner": "notes-request",
+              "ready": 1
+            }
+          ]
+        }
+      },
+      "approved": true
+    }
+  },
+  "databaseReplayed": {
+    "status": "reused",
+    "request": {
+      "spec": {
+        "id": "notes-request",
+        "kind": "postgres-database",
+        "target": "demo-postgres",
+        "name": "notes",
+        "role": "notes_app"
+      },
+      "allocation": {},
+      "state": "complete",
+      "receipt": {
+        "state": "owned-ready",
+        "details": {
+          "source": "persistent deterministic fixture, not a live lab",
+          "resources": [
+            {
+              "key": "database:demo-postgres:notes",
+              "owner": "notes-request",
+              "ready": 1
+            },
+            {
+              "key": "role:demo-postgres:notes_app",
+              "owner": "notes-request",
+              "ready": 1
+            }
+          ]
+        }
+      },
+      "approved": true
+    }
+  },
+  "conflictingRequest": "Target already claimed by another request; inspect or replan",
+  "conflict": {
+    "status": "needs_attention",
+    "request": {
+      "spec": {
+        "id": "unmanaged-conflict",
+        "kind": "redis-vm",
+        "target": "demo-pve",
+        "name": "unmanaged"
+      },
+      "allocation": {
+        "vmid": 9203
+      },
+      "state": "needs_attention",
+      "receipt": {
+        "reason": "Resource exists before this request submitted intent; do not adopt or destroy",
+        "observed": {
+          "state": "conflict",
+          "details": {
+            "source": "persistent deterministic fixture, not a live lab",
+            "resources": [
+              {
+                "key": "vm:demo-pve:9203",
+                "owner": "unmanaged-operator",
+                "ready": 1
+              }
+            ]
+          }
+        }
+      },
+      "approved": true
+    }
+  },
+  "submissions": [
+    {
+      "job": "notes-request",
+      "count": 1
+    },
+    {
+      "job": "redis-request-one",
+      "count": 1
+    },
+    {
+      "job": "redis-request-two",
+      "count": 1
+    }
+  ],
+  "resources": [
+    {
+      "key": "database:demo-postgres:notes",
+      "owner": "notes-request",
+      "ready": 1
+    },
+    {
+      "key": "role:demo-postgres:notes_app",
+      "owner": "notes-request",
+      "ready": 1
+    },
+    {
+      "key": "vm:demo-pve:9201",
+      "owner": "redis-request-one",
+      "ready": 1
+    },
+    {
+      "key": "vm:demo-pve:9202",
+      "owner": "redis-request-two",
+      "ready": 1
+    },
+    {
+      "key": "vm:demo-pve:9203",
+      "owner": "unmanaged-operator",
+      "ready": 1
+    }
+  ],
+  "events": [
+    {
+      "seq": 1,
+      "job": "redis-request-one",
+      "state": "intent",
+      "evidence": "{\"target\":\"demo-pve\",\"allocation\":{\"vmid\":9201},\"reason\":\"Persisted before external submission\"}"
+    },
+    {
+      "seq": 2,
+      "job": "redis-request-one",
+      "state": "complete",
+      "evidence": "{\"state\":\"owned-ready\",\"details\":{\"source\":\"persistent deterministic fixture, not a live lab\",\"resources\":[{\"key\":\"vm:demo-pve:9201\",\"owner\":\"redis-request-one\",\"ready\":1}]}}"
+    },
+    {
+      "seq": 3,
+      "job": "redis-request-one",
+      "state": "complete",
+      "evidence": "{\"state\":\"owned-ready\",\"details\":{\"source\":\"persistent deterministic fixture, not a live lab\",\"resources\":[{\"key\":\"vm:demo-pve:9201\",\"owner\":\"redis-request-one\",\"ready\":1}]}}"
+    },
+    {
+      "seq": 4,
+      "job": "redis-request-two",
+      "state": "intent",
+      "evidence": "{\"target\":\"demo-pve\",\"allocation\":{\"vmid\":9202},\"reason\":\"Persisted before external submission\"}"
+    },
+    {
+      "seq": 5,
+      "job": "redis-request-two",
+      "state": "complete",
+      "evidence": "{\"state\":\"owned-ready\",\"details\":{\"source\":\"persistent deterministic fixture, not a live lab\",\"resources\":[{\"key\":\"vm:demo-pve:9202\",\"owner\":\"redis-request-two\",\"ready\":1}]}}"
+    },
+    {
+      "seq": 6,
+      "job": "notes-request",
+      "state": "intent",
+      "evidence": "{\"target\":\"demo-postgres\",\"allocation\":{},\"reason\":\"Persisted before external submission\"}"
+    },
+    {
+      "seq": 7,
+      "job": "notes-request",
+      "state": "complete",
+      "evidence": "{\"state\":\"owned-ready\",\"details\":{\"source\":\"persistent deterministic fixture, not a live lab\",\"resources\":[{\"key\":\"database:demo-postgres:notes\",\"owner\":\"notes-request\",\"ready\":1},{\"key\":\"role:demo-postgres:notes_app\",\"owner\":\"notes-request\",\"ready\":1}]}}"
+    },
+    {
+      "seq": 8,
+      "job": "notes-request",
+      "state": "complete",
+      "evidence": "{\"state\":\"owned-ready\",\"details\":{\"source\":\"persistent deterministic fixture, not a live lab\",\"resources\":[{\"key\":\"database:demo-postgres:notes\",\"owner\":\"notes-request\",\"ready\":1},{\"key\":\"role:demo-postgres:notes_app\",\"owner\":\"notes-request\",\"ready\":1}]}}"
+    },
+    {
+      "seq": 9,
+      "job": "unmanaged-conflict",
+      "state": "needs_attention",
+      "evidence": "{\"reason\":\"Resource exists before this request submitted intent; do not adopt or destroy\",\"observed\":{\"state\":\"conflict\",\"details\":{\"source\":\"persistent deterministic fixture, not a live lab\",\"resources\":[{\"key\":\"vm:demo-pve:9203\",\"owner\":\"unmanaged-operator\",\"ready\":1}]}}}"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"rtfm-lab-evaluations","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"test":"node --test evaluate.test.ts","demo":"node demo.ts","evaluate":"node evaluate.ts","evaluate:services":"node evaluate.ts services","evaluate:all":"node evaluate.ts all","capture":"node capture.ts"}}

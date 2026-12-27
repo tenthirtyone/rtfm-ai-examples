@@ -1,0 +1,230 @@
+{
+  "capturedAt": "2026-12-24T18:53:10.095Z",
+  "kind": "actual worker SIGKILL/restart; external operations are a persistent deterministic fixture, not Proxmox",
+  "interrupted": {
+    "code": null,
+    "signal": "SIGKILL"
+  },
+  "afterCrash": {
+    "plan": {
+      "id": "demo-job",
+      "node": "demo-pve",
+      "vmid": 9200,
+      "name": "demo-redis"
+    },
+    "steps": [
+      {
+        "stage": "clone",
+        "state": "intent",
+        "task": null,
+        "evidence": "{\"node\":\"demo-pve\",\"vmid\":9200,\"ownerJob\":\"demo-job\"}",
+        "action": null
+      },
+      {
+        "stage": "configure",
+        "state": "queued",
+        "task": null,
+        "evidence": null,
+        "action": null
+      },
+      {
+        "stage": "resize",
+        "state": "queued",
+        "task": null,
+        "evidence": null,
+        "action": null
+      },
+      {
+        "stage": "start",
+        "state": "queued",
+        "task": null,
+        "evidence": null,
+        "action": null
+      },
+      {
+        "stage": "guest-install",
+        "state": "queued",
+        "task": null,
+        "evidence": null,
+        "action": null
+      }
+    ],
+    "status": "in_progress"
+  },
+  "running": {
+    "plan": {
+      "id": "demo-job",
+      "node": "demo-pve",
+      "vmid": 9200,
+      "name": "demo-redis"
+    },
+    "steps": [
+      {
+        "stage": "clone",
+        "state": "running",
+        "task": "UPID:fixture:demo-job:clone",
+        "evidence": "{\"source\":\"persistent deterministic lab fixture\",\"vmid\":9200,\"ownerJob\":\"demo-job\",\"taskStatus\":\"running\",\"observedStep\":\"clone\"}",
+        "action": "Observe the same saved task again"
+      },
+      {
+        "stage": "configure",
+        "state": "queued",
+        "task": null,
+        "evidence": null,
+        "action": null
+      },
+      {
+        "stage": "resize",
+        "state": "queued",
+        "task": null,
+        "evidence": null,
+        "action": null
+      },
+      {
+        "stage": "start",
+        "state": "queued",
+        "task": null,
+        "evidence": null,
+        "action": null
+      },
+      {
+        "stage": "guest-install",
+        "state": "queued",
+        "task": null,
+        "evidence": null,
+        "action": null
+      }
+    ],
+    "status": "running"
+  },
+  "partial": {
+    "plan": {
+      "id": "demo-job",
+      "node": "demo-pve",
+      "vmid": 9200,
+      "name": "demo-redis"
+    },
+    "steps": [
+      {
+        "stage": "clone",
+        "state": "complete",
+        "task": "UPID:fixture:demo-job:clone",
+        "evidence": "{\"source\":\"persistent deterministic lab fixture\",\"vmid\":9200,\"ownerJob\":\"demo-job\",\"taskStatus\":\"complete\",\"observedStep\":\"clone\"}",
+        "action": null
+      },
+      {
+        "stage": "configure",
+        "state": "complete",
+        "task": "UPID:fixture:demo-job:configure",
+        "evidence": "{\"source\":\"persistent deterministic lab fixture\",\"vmid\":9200,\"ownerJob\":\"demo-job\",\"taskStatus\":\"complete\",\"observedStep\":\"configure\"}",
+        "action": null
+      },
+      {
+        "stage": "resize",
+        "state": "complete",
+        "task": "UPID:fixture:demo-job:resize",
+        "evidence": "{\"source\":\"persistent deterministic lab fixture\",\"vmid\":9200,\"ownerJob\":\"demo-job\",\"taskStatus\":\"complete\",\"observedStep\":\"resize\"}",
+        "action": null
+      },
+      {
+        "stage": "start",
+        "state": "complete",
+        "task": "UPID:fixture:demo-job:start",
+        "evidence": "{\"source\":\"persistent deterministic lab fixture\",\"vmid\":9200,\"ownerJob\":\"demo-job\",\"taskStatus\":\"complete\",\"observedStep\":\"start\"}",
+        "action": null
+      },
+      {
+        "stage": "guest-install",
+        "state": "needs_attention",
+        "task": "UPID:fixture:demo-job:guest-install",
+        "evidence": "{\"source\":\"persistent deterministic lab fixture\",\"vmid\":9200,\"ownerJob\":\"demo-job\",\"taskStatus\":\"failed\",\"observedStep\":\"guest-install\"}",
+        "action": "Guest remains present; inspect recipe failure and repair explicitly before verifying again"
+      }
+    ],
+    "status": "needs_attention"
+  },
+  "complete": {
+    "plan": {
+      "id": "demo-job",
+      "node": "demo-pve",
+      "vmid": 9200,
+      "name": "demo-redis"
+    },
+    "steps": [
+      {
+        "stage": "clone",
+        "state": "complete",
+        "task": "UPID:fixture:demo-job:clone",
+        "evidence": "{\"source\":\"persistent deterministic lab fixture\",\"vmid\":9200,\"ownerJob\":\"demo-job\",\"taskStatus\":\"complete\",\"observedStep\":\"clone\"}",
+        "action": null
+      },
+      {
+        "stage": "configure",
+        "state": "complete",
+        "task": "UPID:fixture:demo-job:configure",
+        "evidence": "{\"source\":\"persistent deterministic lab fixture\",\"vmid\":9200,\"ownerJob\":\"demo-job\",\"taskStatus\":\"complete\",\"observedStep\":\"configure\"}",
+        "action": null
+      },
+      {
+        "stage": "resize",
+        "state": "complete",
+        "task": "UPID:fixture:demo-job:resize",
+        "evidence": "{\"source\":\"persistent deterministic lab fixture\",\"vmid\":9200,\"ownerJob\":\"demo-job\",\"taskStatus\":\"complete\",\"observedStep\":\"resize\"}",
+        "action": null
+      },
+      {
+        "stage": "start",
+        "state": "complete",
+        "task": "UPID:fixture:demo-job:start",
+        "evidence": "{\"source\":\"persistent deterministic lab fixture\",\"vmid\":9200,\"ownerJob\":\"demo-job\",\"taskStatus\":\"complete\",\"observedStep\":\"start\"}",
+        "action": null
+      },
+      {
+        "stage": "guest-install",
+        "state": "complete",
+        "task": "UPID:fixture:demo-job:guest-install",
+        "evidence": "{\"source\":\"persistent deterministic lab fixture\",\"vmid\":9200,\"ownerJob\":\"demo-job\",\"taskStatus\":\"complete\",\"observedStep\":\"guest-install\"}",
+        "action": null
+      }
+    ],
+    "status": "complete"
+  },
+  "operations": [
+    {
+      "job": "demo-job",
+      "stage": "clone",
+      "vmid": 9200,
+      "status": "complete",
+      "submissions": 1
+    },
+    {
+      "job": "demo-job",
+      "stage": "configure",
+      "vmid": 9200,
+      "status": "complete",
+      "submissions": 1
+    },
+    {
+      "job": "demo-job",
+      "stage": "resize",
+      "vmid": 9200,
+      "status": "complete",
+      "submissions": 1
+    },
+    {
+      "job": "demo-job",
+      "stage": "start",
+      "vmid": 9200,
+      "status": "complete",
+      "submissions": 1
+    },
+    {
+      "job": "demo-job",
+      "stage": "guest-install",
+      "vmid": 9200,
+      "status": "complete",
+      "submissions": 1
+    }
+  ],
+  "repair": "Fixture operator explicitly marked failed install complete; recovery did not rerun it"
+}

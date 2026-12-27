@@ -1,0 +1,27 @@
+{
+  "title": "Test the Failure Paths",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/reliable-ai-automation",
+  "commands": [
+    {
+      "id": "tests",
+      "argv": [
+        "node",
+        "--test",
+        "--test-reporter=spec",
+        "workflow.test.ts"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "repeat",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "06",
+        "repeat"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

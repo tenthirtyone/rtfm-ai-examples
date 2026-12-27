@@ -1,0 +1,12 @@
+{
+  "name": "rtfm-reliable-ai-automation",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test workflow.test.ts",
+    "demo": "node --env-file-if-exists=.env demo.ts"
+  }
+}

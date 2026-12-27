@@ -1,0 +1,28 @@
+{
+  "title": "Keep Track of Where Answers Come From",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/context-engineering",
+  "commands": [
+    {
+      "id": "source",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "03",
+        "source"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "tampered",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "03",
+        "tampered"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

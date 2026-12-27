@@ -1,0 +1,28 @@
+{
+  "title": "What Happens When the Server Fails?",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/mcp-by-building",
+  "commands": [
+    {
+      "id": "tool-error",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "09",
+        "tool-error"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "disconnect",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "09",
+        "disconnect"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

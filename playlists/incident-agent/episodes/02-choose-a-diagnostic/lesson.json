@@ -1,0 +1,25 @@
+{
+  "title": "Choose the Next Diagnostic from Logs and Metrics",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/114",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "diagnostics",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "diagnostics"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

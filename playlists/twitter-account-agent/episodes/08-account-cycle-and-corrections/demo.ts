@@ -1,0 +1,11 @@
+import {mkdir,writeFile} from 'node:fs/promises';
+import {resolve,join} from 'node:path';
+import {fixture} from './publication/fixture.ts';
+import {xClient} from './publication/client.ts';
+import {readState} from './publication/publication.ts';
+import {run,load,authoredCalls} from './cycle.ts';
+import {scriptedModel,liveModel} from './model.ts';
+const args=process.argv.slice(2),scenario=args.includes('uncertain')?'uncertain':args.includes('approved')?'approved':'review',dir=resolve('data',scenario);await mkdir(dir,{recursive:true});const material=await load(),remote=await fixture(join(dir,'fixture-api.json')),base=xClient('fixture-token',remote.transport);
+const api={...base,create:async(text:string)=>{if(scenario==='uncertain'&&text.startsWith('Correction to post ')&&!await readState(join(dir,'correction.json'))){throw Error('Expected intent before POST');}if(scenario==='uncertain'&&text.startsWith('Correction to post ')){const db=await remote.state();db.loseNextResponse=true;await writeFile(join(dir,'fixture-api.json'),JSON.stringify(db));}return base.create(text);}};
+const report=await run(args.includes('--live-model')?liveModel:scriptedModel(authoredCalls),dir,api,{initial:material.authorization.initial,...(scenario!=='review'?{correction:material.authorization.correction}:{})});
+await writeFile(join(dir,'report.json'),JSON.stringify({mode:args.includes('--live-model')?'live model with fixture API':'authored offline decisions with fixture API',...report,fixtureCreates:(await remote.state()).createCalls},null,2)+'\n');console.log(JSON.stringify({finished:report.finished,correction:report.correctionDisposition,summary:report.summary,output:dir},null,2));if(!report.finished)process.exitCode=1;

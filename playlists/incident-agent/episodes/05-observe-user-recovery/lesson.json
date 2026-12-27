@@ -1,0 +1,25 @@
+{
+  "title": "Verify Recovery from the User\u2019s Point of View",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/117",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "verify",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "verify"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

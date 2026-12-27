@@ -1,0 +1,11 @@
+{
+  "runnerId": 9100,
+  "reserveMemoryMiB": 12288,
+  "reserveDiskGiB": 16,
+  "publicKeyFile": "/absolute/path/to/guest-management.pub",
+  "guest": {
+    "user": "lab",
+    "identityFile": "/absolute/path/to/guest-management-private-key",
+    "knownHostsFile": "/absolute/path/to/verified-guest-known-hosts"
+  }
+}

@@ -1,0 +1,3341 @@
+{
+  "snapshotDate": "2026-12-24",
+  "channelScope": "Local companion READMEs and production chapter-plan READMEs at snapshot time; title/path keyword search, not semantic or published-channel completeness",
+  "channel": [
+    {
+      "id": "companion:episodes/01-prompt-engineering/README.md",
+      "title": "Episode 01 — Prompt engineering with the OpenAI API",
+      "tags": [
+        "episodes",
+        "01",
+        "prompt",
+        "engineering"
+      ],
+      "path": "episodes/01-prompt-engineering/README.md",
+      "status": "existing original companion; publication not checked",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:episodes/02-conversation-history-context/README.md",
+      "title": "Episode 02 — Conversation history & context",
+      "tags": [
+        "episodes",
+        "02",
+        "conversation",
+        "history",
+        "context"
+      ],
+      "path": "episodes/02-conversation-history-context/README.md",
+      "status": "existing original companion; publication not checked",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:episodes/03-reusable-instructions/README.md",
+      "title": "Episode 03 — Reusable instructions",
+      "tags": [
+        "episodes",
+        "03",
+        "reusable",
+        "instructions"
+      ],
+      "path": "episodes/03-reusable-instructions/README.md",
+      "status": "existing original companion; publication not checked",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:episodes/04-structured-outputs/README.md",
+      "title": "Episode 04 — Structured outputs",
+      "tags": [
+        "episodes",
+        "04",
+        "structured",
+        "outputs"
+      ],
+      "path": "episodes/04-structured-outputs/README.md",
+      "status": "existing original companion; publication not checked",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:episodes/05-grounding-in-files/README.md",
+      "title": "Episode 05 — Grounding in files",
+      "tags": [
+        "episodes",
+        "05",
+        "grounding",
+        "in",
+        "files"
+      ],
+      "path": "episodes/05-grounding-in-files/README.md",
+      "status": "existing original companion; publication not checked",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:episodes/06-retrieval/README.md",
+      "title": "Episode 06 — Retrieval",
+      "tags": [
+        "episodes",
+        "06",
+        "retrieval"
+      ],
+      "path": "episodes/06-retrieval/README.md",
+      "status": "existing original companion; publication not checked",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:episodes/07-tool-use/README.md",
+      "title": "Episode 07 — Tool use",
+      "tags": [
+        "episodes",
+        "07",
+        "tool",
+        "use"
+      ],
+      "path": "episodes/07-tool-use/README.md",
+      "status": "existing original companion; publication not checked",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:episodes/08-agent-loop/README.md",
+      "title": "Episode 08 — Build a small agent loop",
+      "tags": [
+        "episodes",
+        "08",
+        "agent",
+        "loop"
+      ],
+      "path": "episodes/08-agent-loop/README.md",
+      "status": "existing original companion; publication not checked",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:episodes/09-evaluations/README.md",
+      "title": "Episode 09 — Test your AI changes",
+      "tags": [
+        "episodes",
+        "09",
+        "evaluations"
+      ],
+      "path": "episodes/09-evaluations/README.md",
+      "status": "existing original companion; publication not checked",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:episodes/10-cli-usability/README.md",
+      "title": "Episode 10 — Streaming, errors and usage",
+      "tags": [
+        "episodes",
+        "10",
+        "cli",
+        "usability"
+      ],
+      "path": "episodes/10-cli-usability/README.md",
+      "status": "existing original companion; publication not checked",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/agents-at-work/episodes/09-research-next-video/README.md",
+      "title": "09 — Build an Agent That Researches Your Next Video",
+      "tags": [
+        "playlists",
+        "agents",
+        "at",
+        "work",
+        "episodes",
+        "09",
+        "research",
+        "next",
+        "video"
+      ],
+      "path": "playlists/agents-at-work/episodes/09-research-next-video/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/ci-repair-agent/episodes/01-investigate-failure/README.md",
+      "title": "Give an Agent a Failed Build to Investigate",
+      "tags": [
+        "playlists",
+        "ci",
+        "repair",
+        "agent",
+        "episodes",
+        "01",
+        "investigate",
+        "failure"
+      ],
+      "path": "playlists/ci-repair-agent/episodes/01-investigate-failure/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/ci-repair-agent/episodes/02-reproduce-failure/README.md",
+      "title": "Make It Reproduce the Failure",
+      "tags": [
+        "playlists",
+        "ci",
+        "repair",
+        "agent",
+        "episodes",
+        "02",
+        "reproduce",
+        "failure"
+      ],
+      "path": "playlists/ci-repair-agent/episodes/02-reproduce-failure/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/ci-repair-agent/episodes/03-choose-repair/README.md",
+      "title": "Make the Agent Choose a Repair from the Evidence",
+      "tags": [
+        "playlists",
+        "ci",
+        "repair",
+        "agent",
+        "episodes",
+        "03",
+        "choose",
+        "repair"
+      ],
+      "path": "playlists/ci-repair-agent/episodes/03-choose-repair/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/ci-repair-agent/episodes/04-preserve-assertions/README.md",
+      "title": "Verify the Fix Without Weakening the Test",
+      "tags": [
+        "playlists",
+        "ci",
+        "repair",
+        "agent",
+        "episodes",
+        "04",
+        "preserve",
+        "assertions"
+      ],
+      "path": "playlists/ci-repair-agent/episodes/04-preserve-assertions/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/ci-repair-agent/episodes/05-recover-repair/README.md",
+      "title": "Recover When the First Repair Does Not Work",
+      "tags": [
+        "playlists",
+        "ci",
+        "repair",
+        "agent",
+        "episodes",
+        "05",
+        "recover",
+        "repair"
+      ],
+      "path": "playlists/ci-repair-agent/episodes/05-recover-repair/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/ci-repair-agent/episodes/06-reviewable-pr/README.md",
+      "title": "Turn the Verified Repair into a Reviewable PR",
+      "tags": [
+        "playlists",
+        "ci",
+        "repair",
+        "agent",
+        "episodes",
+        "06",
+        "reviewable",
+        "pr"
+      ],
+      "path": "playlists/ci-repair-agent/episodes/06-reviewable-pr/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/coding-with-codex/episodes/01-concrete-task/README.md",
+      "title": "Give the Coding Agent a Concrete Job",
+      "tags": [
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "episodes",
+        "01",
+        "concrete",
+        "task"
+      ],
+      "path": "playlists/coding-with-codex/episodes/01-concrete-task/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/coding-with-codex/episodes/02-read-first/README.md",
+      "title": "Make It Read Before It Writes",
+      "tags": [
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "episodes",
+        "02",
+        "read",
+        "first"
+      ],
+      "path": "playlists/coding-with-codex/episodes/02-read-first/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/coding-with-codex/episodes/03-project-instructions/README.md",
+      "title": "Add Project Instructions",
+      "tags": [
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "episodes",
+        "03",
+        "project",
+        "instructions"
+      ],
+      "path": "playlists/coding-with-codex/episodes/03-project-instructions/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/coding-with-codex/episodes/04-complete-feature/README.md",
+      "title": "Build One Complete Feature",
+      "tags": [
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "episodes",
+        "04",
+        "complete",
+        "feature"
+      ],
+      "path": "playlists/coding-with-codex/episodes/04-complete-feature/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/coding-with-codex/episodes/05-scope-the-diff/README.md",
+      "title": "Read the Diff Before You Run It",
+      "tags": [
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "episodes",
+        "05",
+        "scope",
+        "the",
+        "diff"
+      ],
+      "path": "playlists/coding-with-codex/episodes/05-scope-the-diff/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/coding-with-codex/episodes/06-regression-test/README.md",
+      "title": "Turn a Bug into a Failing Test",
+      "tags": [
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "episodes",
+        "06",
+        "regression",
+        "test"
+      ],
+      "path": "playlists/coding-with-codex/episodes/06-regression-test/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/coding-with-codex/episodes/07-filter-feature/README.md",
+      "title": "Add a Feature Without Breaking the Old One",
+      "tags": [
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "episodes",
+        "07",
+        "filter",
+        "feature"
+      ],
+      "path": "playlists/coding-with-codex/episodes/07-filter-feature/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/coding-with-codex/episodes/08-isolated-worktrees/README.md",
+      "title": "Work on Two Changes in Isolation",
+      "tags": [
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "episodes",
+        "08",
+        "isolated",
+        "worktrees"
+      ],
+      "path": "playlists/coding-with-codex/episodes/08-isolated-worktrees/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/coding-with-codex/episodes/09-verify-review/README.md",
+      "title": "Ask for Review, Then Verify It",
+      "tags": [
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "episodes",
+        "09",
+        "verify",
+        "review"
+      ],
+      "path": "playlists/coding-with-codex/episodes/09-verify-review/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/coding-with-codex/episodes/10-reproduce-cli/README.md",
+      "title": "Ship a Reproducible CLI",
+      "tags": [
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "episodes",
+        "10",
+        "reproduce",
+        "cli"
+      ],
+      "path": "playlists/coding-with-codex/episodes/10-reproduce-cli/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/context-engineering/episodes/01-context-volume/README.md",
+      "title": "Why More Context Isn’t Always Better",
+      "tags": [
+        "playlists",
+        "context",
+        "engineering",
+        "episodes",
+        "01",
+        "context",
+        "volume"
+      ],
+      "path": "playlists/context-engineering/episodes/01-context-volume/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/context-engineering/episodes/02-section-chunks/README.md",
+      "title": "Turn Documents into Useful Pieces",
+      "tags": [
+        "playlists",
+        "context",
+        "engineering",
+        "episodes",
+        "02",
+        "section",
+        "chunks"
+      ],
+      "path": "playlists/context-engineering/episodes/02-section-chunks/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/context-engineering/episodes/03-source-provenance/README.md",
+      "title": "Keep Track of Where Answers Come From",
+      "tags": [
+        "playlists",
+        "context",
+        "engineering",
+        "episodes",
+        "03",
+        "source",
+        "provenance"
+      ],
+      "path": "playlists/context-engineering/episodes/03-source-provenance/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/context-engineering/episodes/04-keyword-limits/README.md",
+      "title": "When Keyword Search Misses the Point",
+      "tags": [
+        "playlists",
+        "context",
+        "engineering",
+        "episodes",
+        "04",
+        "keyword",
+        "limits"
+      ],
+      "path": "playlists/context-engineering/episodes/04-keyword-limits/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/context-engineering/episodes/05-semantic-search/README.md",
+      "title": "Search by Meaning with Embeddings",
+      "tags": [
+        "playlists",
+        "context",
+        "engineering",
+        "episodes",
+        "05",
+        "semantic",
+        "search"
+      ],
+      "path": "playlists/context-engineering/episodes/05-semantic-search/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/context-engineering/episodes/06-hybrid-retrieval/README.md",
+      "title": "Combine Exact Matches and Meaning",
+      "tags": [
+        "playlists",
+        "context",
+        "engineering",
+        "episodes",
+        "06",
+        "hybrid",
+        "retrieval"
+      ],
+      "path": "playlists/context-engineering/episodes/06-hybrid-retrieval/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/context-engineering/episodes/07-context-budget/README.md",
+      "title": "Choose What Fits in the Request",
+      "tags": [
+        "playlists",
+        "context",
+        "engineering",
+        "episodes",
+        "07",
+        "context",
+        "budget"
+      ],
+      "path": "playlists/context-engineering/episodes/07-context-budget/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/context-engineering/episodes/08-refresh-sources/README.md",
+      "title": "What Happens When the Docs Change?",
+      "tags": [
+        "playlists",
+        "context",
+        "engineering",
+        "episodes",
+        "08",
+        "refresh",
+        "sources"
+      ],
+      "path": "playlists/context-engineering/episodes/08-refresh-sources/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/context-engineering/episodes/09-insufficient-evidence/README.md",
+      "title": "Know When There Isn’t Enough Evidence",
+      "tags": [
+        "playlists",
+        "context",
+        "engineering",
+        "episodes",
+        "09",
+        "insufficient",
+        "evidence"
+      ],
+      "path": "playlists/context-engineering/episodes/09-insufficient-evidence/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/context-engineering/episodes/10-evaluate-context/README.md",
+      "title": "Test Retrieval Separately from Answers",
+      "tags": [
+        "playlists",
+        "context",
+        "engineering",
+        "episodes",
+        "10",
+        "evaluate",
+        "context"
+      ],
+      "path": "playlists/context-engineering/episodes/10-evaluate-context/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/data-cleanup-agent/episodes/01-inspect-the-files/README.md",
+      "title": "Inspect the Files Before Cleaning Anything",
+      "tags": [
+        "playlists",
+        "data",
+        "cleanup",
+        "agent",
+        "episodes",
+        "01",
+        "inspect",
+        "the",
+        "files"
+      ],
+      "path": "playlists/data-cleanup-agent/episodes/01-inspect-the-files/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/data-cleanup-agent/episodes/02-map-the-schemas/README.md",
+      "title": "Map Different Schemas into One Dataset",
+      "tags": [
+        "playlists",
+        "data",
+        "cleanup",
+        "agent",
+        "episodes",
+        "02",
+        "map",
+        "the",
+        "schemas"
+      ],
+      "path": "playlists/data-cleanup-agent/episodes/02-map-the-schemas/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/data-cleanup-agent/episodes/03-match-duplicate-entities/README.md",
+      "title": "Match Duplicate Entities Without Merging Different People",
+      "tags": [
+        "playlists",
+        "data",
+        "cleanup",
+        "agent",
+        "episodes",
+        "03",
+        "match",
+        "duplicate",
+        "entities"
+      ],
+      "path": "playlists/data-cleanup-agent/episodes/03-match-duplicate-entities/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/data-cleanup-agent/episodes/04-resolve-dates-and-units/README.md",
+      "title": "Resolve Ambiguous Dates and Units Explicitly",
+      "tags": [
+        "playlists",
+        "data",
+        "cleanup",
+        "agent",
+        "episodes",
+        "04",
+        "resolve",
+        "dates",
+        "and",
+        "units"
+      ],
+      "path": "playlists/data-cleanup-agent/episodes/04-resolve-dates-and-units/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/data-cleanup-agent/episodes/05-preview-and-apply/README.md",
+      "title": "Preview and Apply a Traceable Transformation",
+      "tags": [
+        "playlists",
+        "data",
+        "cleanup",
+        "agent",
+        "episodes",
+        "05",
+        "preview",
+        "and",
+        "apply"
+      ],
+      "path": "playlists/data-cleanup-agent/episodes/05-preview-and-apply/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/data-cleanup-agent/episodes/06-reconcile-the-export/README.md",
+      "title": "Reconcile the Export Against the Original Data",
+      "tags": [
+        "playlists",
+        "data",
+        "cleanup",
+        "agent",
+        "episodes",
+        "06",
+        "reconcile",
+        "the",
+        "export"
+      ],
+      "path": "playlists/data-cleanup-agent/episodes/06-reconcile-the-export/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/documentation-agent/episodes/01-find-documentation-drift/README.md",
+      "title": "Find Documentation That Disagrees with the Code",
+      "tags": [
+        "playlists",
+        "documentation",
+        "agent",
+        "episodes",
+        "01",
+        "find",
+        "documentation",
+        "drift"
+      ],
+      "path": "playlists/documentation-agent/episodes/01-find-documentation-drift/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/documentation-agent/episodes/02-reproduce-the-example/README.md",
+      "title": "Turn a Documentation Example into a Reproduction",
+      "tags": [
+        "playlists",
+        "documentation",
+        "agent",
+        "episodes",
+        "02",
+        "reproduce",
+        "the",
+        "example"
+      ],
+      "path": "playlists/documentation-agent/episodes/02-reproduce-the-example/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/documentation-agent/episodes/03-repair-from-evidence/README.md",
+      "title": "Repair the Example Using Verified Behavior",
+      "tags": [
+        "playlists",
+        "documentation",
+        "agent",
+        "episodes",
+        "03",
+        "repair",
+        "from",
+        "evidence"
+      ],
+      "path": "playlists/documentation-agent/episodes/03-repair-from-evidence/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/documentation-agent/episodes/04-follow-broken-references/README.md",
+      "title": "Find Broken References Across the Documentation",
+      "tags": [
+        "playlists",
+        "documentation",
+        "agent",
+        "episodes",
+        "04",
+        "follow",
+        "broken",
+        "references"
+      ],
+      "path": "playlists/documentation-agent/episodes/04-follow-broken-references/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/documentation-agent/episodes/05-reproduce-clean-setup/README.md",
+      "title": "Check Setup Instructions in a Clean Environment",
+      "tags": [
+        "playlists",
+        "documentation",
+        "agent",
+        "episodes",
+        "05",
+        "reproduce",
+        "clean",
+        "setup"
+      ],
+      "path": "playlists/documentation-agent/episodes/05-reproduce-clean-setup/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/documentation-agent/episodes/06-documentation-pr/README.md",
+      "title": "Submit a Documentation PR with Executable Evidence",
+      "tags": [
+        "playlists",
+        "documentation",
+        "agent",
+        "episodes",
+        "06",
+        "documentation",
+        "pr"
+      ],
+      "path": "playlists/documentation-agent/episodes/06-documentation-pr/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/incident-agent/episodes/01-start-an-investigation/README.md",
+      "title": "Turn an Alert into an Incident Investigation",
+      "tags": [
+        "playlists",
+        "incident",
+        "agent",
+        "episodes",
+        "01",
+        "start",
+        "an",
+        "investigation"
+      ],
+      "path": "playlists/incident-agent/episodes/01-start-an-investigation/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/incident-agent/episodes/02-choose-a-diagnostic/README.md",
+      "title": "Choose the Next Diagnostic from Logs and Metrics",
+      "tags": [
+        "playlists",
+        "incident",
+        "agent",
+        "episodes",
+        "02",
+        "choose",
+        "a",
+        "diagnostic"
+      ],
+      "path": "playlists/incident-agent/episodes/02-choose-a-diagnostic/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/incident-agent/episodes/03-test-the-deployment-hypothesis/README.md",
+      "title": "Test Whether the Recent Deployment Caused the Failure",
+      "tags": [
+        "playlists",
+        "incident",
+        "agent",
+        "episodes",
+        "03",
+        "test",
+        "the",
+        "deployment",
+        "hypothesis"
+      ],
+      "path": "playlists/incident-agent/episodes/03-test-the-deployment-hypothesis/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/incident-agent/episodes/04-execute-supported-recovery/README.md",
+      "title": "Execute the Recovery That Matches the Diagnosis",
+      "tags": [
+        "playlists",
+        "incident",
+        "agent",
+        "episodes",
+        "04",
+        "execute",
+        "supported",
+        "recovery"
+      ],
+      "path": "playlists/incident-agent/episodes/04-execute-supported-recovery/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/incident-agent/episodes/05-observe-user-recovery/README.md",
+      "title": "Verify Recovery from the User’s Point of View",
+      "tags": [
+        "playlists",
+        "incident",
+        "agent",
+        "episodes",
+        "05",
+        "observe",
+        "user",
+        "recovery"
+      ],
+      "path": "playlists/incident-agent/episodes/05-observe-user-recovery/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/incident-agent/episodes/06-record-the-incident-timeline/README.md",
+      "title": "Produce an Incident Timeline and a Useful Follow-Up",
+      "tags": [
+        "playlists",
+        "incident",
+        "agent",
+        "episodes",
+        "06",
+        "record",
+        "the",
+        "incident",
+        "timeline"
+      ],
+      "path": "playlists/incident-agent/episodes/06-record-the-incident-timeline/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/lab-agent/episodes/01-lab-and-runner/README.md",
+      "title": "Build an AI lab manager: start with the lab",
+      "tags": [
+        "playlists",
+        "lab",
+        "agent",
+        "episodes",
+        "01",
+        "lab",
+        "and",
+        "runner"
+      ],
+      "path": "playlists/lab-agent/episodes/01-lab-and-runner/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/lab-agent/episodes/02-proxmox-api/README.md",
+      "title": "Talk to Proxmox from TypeScript",
+      "tags": [
+        "playlists",
+        "lab",
+        "agent",
+        "episodes",
+        "02",
+        "proxmox",
+        "api"
+      ],
+      "path": "playlists/lab-agent/episodes/02-proxmox-api/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/lab-agent/episodes/03-proxmox-skill/README.md",
+      "title": "Give your agent a Proxmox skill",
+      "tags": [
+        "playlists",
+        "lab",
+        "agent",
+        "episodes",
+        "03",
+        "proxmox",
+        "skill"
+      ],
+      "path": "playlists/lab-agent/episodes/03-proxmox-skill/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/lab-agent/episodes/04-request-to-plan/README.md",
+      "title": "Turn “Launch a VM” into an executable plan",
+      "tags": [
+        "playlists",
+        "lab",
+        "agent",
+        "episodes",
+        "04",
+        "request",
+        "to",
+        "plan"
+      ],
+      "path": "playlists/lab-agent/episodes/04-request-to-plan/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/lab-agent/episodes/05-vm-provisioning/README.md",
+      "title": "Create a VM and wait until it is ready",
+      "tags": [
+        "playlists",
+        "lab",
+        "agent",
+        "episodes",
+        "05",
+        "vm",
+        "provisioning"
+      ],
+      "path": "playlists/lab-agent/episodes/05-vm-provisioning/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/lab-agent/episodes/06-redis-service/README.md",
+      "title": "Ask your agent for a Redis VM",
+      "tags": [
+        "playlists",
+        "lab",
+        "agent",
+        "episodes",
+        "06",
+        "redis",
+        "service"
+      ],
+      "path": "playlists/lab-agent/episodes/06-redis-service/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/lab-agent/episodes/07-postgres-database/README.md",
+      "title": "Ask your agent to create a PostgreSQL database",
+      "tags": [
+        "playlists",
+        "lab",
+        "agent",
+        "episodes",
+        "07",
+        "postgres",
+        "database"
+      ],
+      "path": "playlists/lab-agent/episodes/07-postgres-database/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/lab-agent/episodes/08-durable-jobs/README.md",
+      "title": "Your agent crashed. Did the VM get created?",
+      "tags": [
+        "playlists",
+        "lab",
+        "agent",
+        "episodes",
+        "08",
+        "durable",
+        "jobs"
+      ],
+      "path": "playlists/lab-agent/episodes/08-durable-jobs/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/lab-agent/episodes/09-repeatable-requests/README.md",
+      "title": "Run the same request twice without duplicates",
+      "tags": [
+        "playlists",
+        "lab",
+        "agent",
+        "episodes",
+        "09",
+        "repeatable",
+        "requests"
+      ],
+      "path": "playlists/lab-agent/episodes/09-repeatable-requests/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/lab-agent/episodes/10-lifecycle-and-access/README.md",
+      "title": "Let the agent manage its resources",
+      "tags": [
+        "playlists",
+        "lab",
+        "agent",
+        "episodes",
+        "10",
+        "lifecycle",
+        "and",
+        "access"
+      ],
+      "path": "playlists/lab-agent/episodes/10-lifecycle-and-access/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/lab-agent/episodes/11-harness-evaluations/README.md",
+      "title": "11 — Test Your Lab Agent Before You Trust It",
+      "tags": [
+        "playlists",
+        "lab",
+        "agent",
+        "episodes",
+        "11",
+        "harness",
+        "evaluations"
+      ],
+      "path": "playlists/lab-agent/episodes/11-harness-evaluations/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/lab-agent/episodes/12-operate-the-harness/README.md",
+      "title": "12 — Run Your Lab Agent as a Service",
+      "tags": [
+        "playlists",
+        "lab",
+        "agent",
+        "episodes",
+        "12",
+        "operate",
+        "the",
+        "harness"
+      ],
+      "path": "playlists/lab-agent/episodes/12-operate-the-harness/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/local-ai/episodes/01-run-a-local-model/README.md",
+      "title": "Run Your First Local Model",
+      "tags": [
+        "playlists",
+        "local",
+        "ai",
+        "episodes",
+        "01",
+        "run",
+        "a",
+        "local",
+        "model"
+      ],
+      "path": "playlists/local-ai/episodes/01-run-a-local-model/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/local-ai/episodes/02-call-it-from-typescript/README.md",
+      "title": "Call It from TypeScript",
+      "tags": [
+        "playlists",
+        "local",
+        "ai",
+        "episodes",
+        "02",
+        "call",
+        "it",
+        "from",
+        "typescript"
+      ],
+      "path": "playlists/local-ai/episodes/02-call-it-from-typescript/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/local-ai/episodes/03-stream-the-answer/README.md",
+      "title": "Stream the Answer",
+      "tags": [
+        "playlists",
+        "local",
+        "ai",
+        "episodes",
+        "03",
+        "stream",
+        "the",
+        "answer"
+      ],
+      "path": "playlists/local-ai/episodes/03-stream-the-answer/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/local-ai/episodes/04-classify-notes/README.md",
+      "title": "Give It a Useful Job",
+      "tags": [
+        "playlists",
+        "local",
+        "ai",
+        "episodes",
+        "04",
+        "classify",
+        "notes"
+      ],
+      "path": "playlists/local-ai/episodes/04-classify-notes/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/local-ai/episodes/05-structured-classification/README.md",
+      "title": "Get Structured Results",
+      "tags": [
+        "playlists",
+        "local",
+        "ai",
+        "episodes",
+        "05",
+        "structured",
+        "classification"
+      ],
+      "path": "playlists/local-ai/episodes/05-structured-classification/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/local-ai/episodes/06-use-a-category-guide/README.md",
+      "title": "Give the Model Local Context",
+      "tags": [
+        "playlists",
+        "local",
+        "ai",
+        "episodes",
+        "06",
+        "use",
+        "a",
+        "category",
+        "guide"
+      ],
+      "path": "playlists/local-ai/episodes/06-use-a-category-guide/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/local-ai/episodes/07-compare-two-models/README.md",
+      "title": "Compare Two Models Fairly",
+      "tags": [
+        "playlists",
+        "local",
+        "ai",
+        "episodes",
+        "07",
+        "compare",
+        "two",
+        "models"
+      ],
+      "path": "playlists/local-ai/episodes/07-compare-two-models/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/local-ai/episodes/08-measure-context-costs/README.md",
+      "title": "See What Longer Context Costs",
+      "tags": [
+        "playlists",
+        "local",
+        "ai",
+        "episodes",
+        "08",
+        "measure",
+        "context",
+        "costs"
+      ],
+      "path": "playlists/local-ai/episodes/08-measure-context-costs/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/local-ai/episodes/09-handle-an-unavailable-service/README.md",
+      "title": "Handle an unavailable local service",
+      "tags": [
+        "playlists",
+        "local",
+        "ai",
+        "episodes",
+        "09",
+        "handle",
+        "an",
+        "unavailable",
+        "service"
+      ],
+      "path": "playlists/local-ai/episodes/09-handle-an-unavailable-service/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/local-ai/episodes/10-compare-local-and-hosted/README.md",
+      "title": "Local or hosted? Use the evidence",
+      "tags": [
+        "playlists",
+        "local",
+        "ai",
+        "episodes",
+        "10",
+        "compare",
+        "local",
+        "and",
+        "hosted"
+      ],
+      "path": "playlists/local-ai/episodes/10-compare-local-and-hosted/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/mcp-by-building/episodes/01-local-to-mcp/README.md",
+      "title": "From a Local Function to an MCP Tool",
+      "tags": [
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "episodes",
+        "01",
+        "local",
+        "to",
+        "mcp"
+      ],
+      "path": "playlists/mcp-by-building/episodes/01-local-to-mcp/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/mcp-by-building/episodes/02-tool-discovery/README.md",
+      "title": "How Does the Client Find Your Tools?",
+      "tags": [
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "episodes",
+        "02",
+        "tool",
+        "discovery"
+      ],
+      "path": "playlists/mcp-by-building/episodes/02-tool-discovery/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/mcp-by-building/episodes/03-input-contracts/README.md",
+      "title": "Give Tools Clear Inputs",
+      "tags": [
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "episodes",
+        "03",
+        "input",
+        "contracts"
+      ],
+      "path": "playlists/mcp-by-building/episodes/03-input-contracts/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/mcp-by-building/episodes/04-structured-results/README.md",
+      "title": "Return Results the Client Can Use",
+      "tags": [
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "episodes",
+        "04",
+        "structured",
+        "results"
+      ],
+      "path": "playlists/mcp-by-building/episodes/04-structured-results/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/mcp-by-building/episodes/05-resources/README.md",
+      "title": "Resources Are Different from Tools",
+      "tags": [
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "episodes",
+        "05",
+        "resources"
+      ],
+      "path": "playlists/mcp-by-building/episodes/05-resources/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/mcp-by-building/episodes/06-prompt-templates/README.md",
+      "title": "Package a Reusable Prompt",
+      "tags": [
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "episodes",
+        "06",
+        "prompt",
+        "templates"
+      ],
+      "path": "playlists/mcp-by-building/episodes/06-prompt-templates/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/mcp-by-building/episodes/07-model-tool-choice/README.md",
+      "title": "Let the Model Choose a Tool",
+      "tags": [
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "episodes",
+        "07",
+        "model",
+        "tool",
+        "choice"
+      ],
+      "path": "playlists/mcp-by-building/episodes/07-model-tool-choice/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/mcp-by-building/episodes/08-approved-writes/README.md",
+      "title": "Add a Tool That Changes Something",
+      "tags": [
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "episodes",
+        "08",
+        "approved",
+        "writes"
+      ],
+      "path": "playlists/mcp-by-building/episodes/08-approved-writes/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/mcp-by-building/episodes/09-failure-modes/README.md",
+      "title": "What Happens When the Server Fails?",
+      "tags": [
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "episodes",
+        "09",
+        "failure",
+        "modes"
+      ],
+      "path": "playlists/mcp-by-building/episodes/09-failure-modes/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/mcp-by-building/episodes/10-contract-tests/README.md",
+      "title": "Test the Server Without the Model",
+      "tags": [
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "episodes",
+        "10",
+        "contract",
+        "tests"
+      ],
+      "path": "playlists/mcp-by-building/episodes/10-contract-tests/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/personal-intelligence/episodes/01-watch-your-topics/README.md",
+      "title": "Build an Agent That Watches Your Topics",
+      "tags": [
+        "playlists",
+        "personal",
+        "intelligence",
+        "episodes",
+        "01",
+        "watch",
+        "your",
+        "topics"
+      ],
+      "path": "playlists/personal-intelligence/episodes/01-watch-your-topics/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/personal-intelligence/episodes/02-stop-repeating-stories/README.md",
+      "title": "Stop Reporting the Same Story Twice",
+      "tags": [
+        "playlists",
+        "personal",
+        "intelligence",
+        "episodes",
+        "02",
+        "stop",
+        "repeating",
+        "stories"
+      ],
+      "path": "playlists/personal-intelligence/episodes/02-stop-repeating-stories/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/personal-intelligence/episodes/03-daily-brief/README.md",
+      "title": "Turn the Day’s Findings into a Daily Brief",
+      "tags": [
+        "playlists",
+        "personal",
+        "intelligence",
+        "episodes",
+        "03",
+        "daily",
+        "brief"
+      ],
+      "path": "playlists/personal-intelligence/episodes/03-daily-brief/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/personal-intelligence/episodes/04-freshness-and-failures/README.md",
+      "title": "Make the Brief Fresh, Even When Sources Fail",
+      "tags": [
+        "playlists",
+        "personal",
+        "intelligence",
+        "episodes",
+        "04",
+        "freshness",
+        "and",
+        "failures"
+      ],
+      "path": "playlists/personal-intelligence/episodes/04-freshness-and-failures/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/personal-intelligence/episodes/05-conflicting-reports/README.md",
+      "title": "Investigate Conflicting Reports Before Writing the Brief",
+      "tags": [
+        "playlists",
+        "personal",
+        "intelligence",
+        "episodes",
+        "05",
+        "conflicting",
+        "reports"
+      ],
+      "path": "playlists/personal-intelligence/episodes/05-conflicting-reports/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/personal-intelligence/episodes/06-story-timeline/README.md",
+      "title": "Follow a Developing Story Across Several Days",
+      "tags": [
+        "playlists",
+        "personal",
+        "intelligence",
+        "episodes",
+        "06",
+        "story",
+        "timeline"
+      ],
+      "path": "playlists/personal-intelligence/episodes/06-story-timeline/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/reliable-ai-automation/episodes/01-structured-tickets/README.md",
+      "title": "Turn a Ticket into Structured Data",
+      "tags": [
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "episodes",
+        "01",
+        "structured",
+        "tickets"
+      ],
+      "path": "playlists/reliable-ai-automation/episodes/01-structured-tickets/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/reliable-ai-automation/episodes/02-route-decisions/README.md",
+      "title": "Separate Decisions from Actions",
+      "tags": [
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "episodes",
+        "02",
+        "route",
+        "decisions"
+      ],
+      "path": "playlists/reliable-ai-automation/episodes/02-route-decisions/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/reliable-ai-automation/episodes/03-validate-results/README.md",
+      "title": "Validate Before Moving Forward",
+      "tags": [
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "episodes",
+        "03",
+        "validate",
+        "results"
+      ],
+      "path": "playlists/reliable-ai-automation/episodes/03-validate-results/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/reliable-ai-automation/episodes/04-run-journal/README.md",
+      "title": "Record What Happened",
+      "tags": [
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "episodes",
+        "04",
+        "run",
+        "journal"
+      ],
+      "path": "playlists/reliable-ai-automation/episodes/04-run-journal/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/reliable-ai-automation/episodes/05-retry-policy/README.md",
+      "title": "Retry the Right Failures",
+      "tags": [
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "episodes",
+        "05",
+        "retry",
+        "policy"
+      ],
+      "path": "playlists/reliable-ai-automation/episodes/05-retry-policy/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/reliable-ai-automation/episodes/06-deduplicate/README.md",
+      "title": "Don’t Process the Same Ticket Twice",
+      "tags": [
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "episodes",
+        "06",
+        "deduplicate"
+      ],
+      "path": "playlists/reliable-ai-automation/episodes/06-deduplicate/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/reliable-ai-automation/episodes/07-human-review/README.md",
+      "title": "Pause for Human Review",
+      "tags": [
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "episodes",
+        "07",
+        "human",
+        "review"
+      ],
+      "path": "playlists/reliable-ai-automation/episodes/07-human-review/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/reliable-ai-automation/episodes/08-resume-work/README.md",
+      "title": "Resume After a Crash",
+      "tags": [
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "episodes",
+        "08",
+        "resume",
+        "work"
+      ],
+      "path": "playlists/reliable-ai-automation/episodes/08-resume-work/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/reliable-ai-automation/episodes/09-bounded-batches/README.md",
+      "title": "Process a Batch Without Losing Control",
+      "tags": [
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "episodes",
+        "09",
+        "bounded",
+        "batches"
+      ],
+      "path": "playlists/reliable-ai-automation/episodes/09-bounded-batches/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/reliable-ai-automation/episodes/10-failure-tests/README.md",
+      "title": "Test the Failure Paths",
+      "tags": [
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "episodes",
+        "10",
+        "failure",
+        "tests"
+      ],
+      "path": "playlists/reliable-ai-automation/episodes/10-failure-tests/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/repo-maintenance-agent/episodes/01-select-an-upgrade/README.md",
+      "title": "Choose a Dependency Upgrade Worth Doing",
+      "tags": [
+        "playlists",
+        "repo",
+        "maintenance",
+        "agent",
+        "episodes",
+        "01",
+        "select",
+        "an",
+        "upgrade"
+      ],
+      "path": "playlists/repo-maintenance-agent/episodes/01-select-an-upgrade/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/repo-maintenance-agent/episodes/02-map-the-migration/README.md",
+      "title": "Read the Migration Guide Against Your Code",
+      "tags": [
+        "playlists",
+        "repo",
+        "maintenance",
+        "agent",
+        "episodes",
+        "02",
+        "map",
+        "the",
+        "migration"
+      ],
+      "path": "playlists/repo-maintenance-agent/episodes/02-map-the-migration/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/repo-maintenance-agent/episodes/03-migrate-package-and-code/README.md",
+      "title": "Apply the Upgrade and Its Code Migration",
+      "tags": [
+        "playlists",
+        "repo",
+        "maintenance",
+        "agent",
+        "episodes",
+        "03",
+        "migrate",
+        "package",
+        "and",
+        "code"
+      ],
+      "path": "playlists/repo-maintenance-agent/episodes/03-migrate-package-and-code/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/repo-maintenance-agent/episodes/04-check-runtime-compatibility/README.md",
+      "title": "Find Compatibility Gaps Beyond a Green Build",
+      "tags": [
+        "playlists",
+        "repo",
+        "maintenance",
+        "agent",
+        "episodes",
+        "04",
+        "check",
+        "runtime",
+        "compatibility"
+      ],
+      "path": "playlists/repo-maintenance-agent/episodes/04-check-runtime-compatibility/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/repo-maintenance-agent/episodes/05-defer-an-incompatible-upgrade/README.md",
+      "title": "Defer an Upgrade That the Project Cannot Use Yet",
+      "tags": [
+        "playlists",
+        "repo",
+        "maintenance",
+        "agent",
+        "episodes",
+        "05",
+        "defer",
+        "an",
+        "incompatible",
+        "upgrade"
+      ],
+      "path": "playlists/repo-maintenance-agent/episodes/05-defer-an-incompatible-upgrade/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/repo-maintenance-agent/episodes/06-focused-maintenance-pr/README.md",
+      "title": "Deliver a Focused Dependency Maintenance PR",
+      "tags": [
+        "playlists",
+        "repo",
+        "maintenance",
+        "agent",
+        "episodes",
+        "06",
+        "focused",
+        "maintenance",
+        "pr"
+      ],
+      "path": "playlists/repo-maintenance-agent/episodes/06-focused-maintenance-pr/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/support-resolution-agent/episodes/01-investigate-requests/README.md",
+      "title": "Build an Agent That Investigates Support Requests",
+      "tags": [
+        "playlists",
+        "support",
+        "resolution",
+        "agent",
+        "episodes",
+        "01",
+        "investigate",
+        "requests"
+      ],
+      "path": "playlists/support-resolution-agent/episodes/01-investigate-requests/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/support-resolution-agent/episodes/02-know-when-to-escalate/README.md",
+      "title": "Know When to Escalate",
+      "tags": [
+        "playlists",
+        "support",
+        "resolution",
+        "agent",
+        "episodes",
+        "02",
+        "know",
+        "when",
+        "to",
+        "escalate"
+      ],
+      "path": "playlists/support-resolution-agent/episodes/02-know-when-to-escalate/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/support-resolution-agent/episodes/03-inspect-account-state/README.md",
+      "title": "Inspect Account State Before Promising a Fix",
+      "tags": [
+        "playlists",
+        "support",
+        "resolution",
+        "agent",
+        "episodes",
+        "03",
+        "inspect",
+        "account",
+        "state"
+      ],
+      "path": "playlists/support-resolution-agent/episodes/03-inspect-account-state/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/support-resolution-agent/episodes/04-permitted-account-action/README.md",
+      "title": "Resolve a Request with a Permitted Account Action",
+      "tags": [
+        "playlists",
+        "support",
+        "resolution",
+        "agent",
+        "episodes",
+        "04",
+        "permitted",
+        "account",
+        "action"
+      ],
+      "path": "playlists/support-resolution-agent/episodes/04-permitted-account-action/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/support-resolution-agent/episodes/05-verify-the-original-problem/README.md",
+      "title": "Verify the Customer’s Problem Is Actually Fixed",
+      "tags": [
+        "playlists",
+        "support",
+        "resolution",
+        "agent",
+        "episodes",
+        "05",
+        "verify",
+        "the",
+        "original",
+        "problem"
+      ],
+      "path": "playlists/support-resolution-agent/episodes/05-verify-the-original-problem/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/support-resolution-agent/episodes/06-close-the-loop/README.md",
+      "title": "Close the Loop with a Verified Resolution",
+      "tags": [
+        "playlists",
+        "support",
+        "resolution",
+        "agent",
+        "episodes",
+        "06",
+        "close",
+        "the",
+        "loop"
+      ],
+      "path": "playlists/support-resolution-agent/episodes/06-close-the-loop/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/twitter-account-agent/episodes/01-connect-the-account/README.md",
+      "title": "Connect the Agent to the Right Twitter/X Account",
+      "tags": [
+        "playlists",
+        "twitter",
+        "account",
+        "agent",
+        "episodes",
+        "01",
+        "connect",
+        "the",
+        "account"
+      ],
+      "path": "playlists/twitter-account-agent/episodes/01-connect-the-account/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/twitter-account-agent/episodes/02-draft-from-channel-material/README.md",
+      "title": "Turn Your Channel Material into Posts in Your Voice",
+      "tags": [
+        "playlists",
+        "twitter",
+        "account",
+        "agent",
+        "episodes",
+        "02",
+        "draft",
+        "from",
+        "channel",
+        "material"
+      ],
+      "path": "playlists/twitter-account-agent/episodes/02-draft-from-channel-material/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/twitter-account-agent/episodes/03-maintain-an-editorial-queue/README.md",
+      "title": "Build an Editorial Queue the Agent Can Maintain",
+      "tags": [
+        "playlists",
+        "twitter",
+        "account",
+        "agent",
+        "episodes",
+        "03",
+        "maintain",
+        "an",
+        "editorial",
+        "queue"
+      ],
+      "path": "playlists/twitter-account-agent/episodes/03-maintain-an-editorial-queue/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/twitter-account-agent/episodes/04-publish-and-verify/README.md",
+      "title": "Publish a Post and Verify What Went Live",
+      "tags": [
+        "playlists",
+        "twitter",
+        "account",
+        "agent",
+        "episodes",
+        "04",
+        "publish",
+        "and",
+        "verify"
+      ],
+      "path": "playlists/twitter-account-agent/episodes/04-publish-and-verify/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/twitter-account-agent/episodes/05-thread-and-media/README.md",
+      "title": "Publish a Thread with the Right Media and Order",
+      "tags": [
+        "playlists",
+        "twitter",
+        "account",
+        "agent",
+        "episodes",
+        "05",
+        "thread",
+        "and",
+        "media"
+      ],
+      "path": "playlists/twitter-account-agent/episodes/05-thread-and-media/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/twitter-account-agent/episodes/06-handle-incoming-conversations/README.md",
+      "title": "Handle Incoming Mentions with Useful Replies",
+      "tags": [
+        "playlists",
+        "twitter",
+        "account",
+        "agent",
+        "episodes",
+        "06",
+        "handle",
+        "incoming",
+        "conversations"
+      ],
+      "path": "playlists/twitter-account-agent/episodes/06-handle-incoming-conversations/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/twitter-account-agent/episodes/07-learn-from-post-results/README.md",
+      "title": "Use Post Results to Improve the Next Content Plan",
+      "tags": [
+        "playlists",
+        "twitter",
+        "account",
+        "agent",
+        "episodes",
+        "07",
+        "learn",
+        "from",
+        "post",
+        "results"
+      ],
+      "path": "playlists/twitter-account-agent/episodes/07-learn-from-post-results/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/twitter-account-agent/episodes/08-account-cycle-and-corrections/README.md",
+      "title": "Run a Complete Account Cycle and Handle a Correction",
+      "tags": [
+        "playlists",
+        "twitter",
+        "account",
+        "agent",
+        "episodes",
+        "08",
+        "account",
+        "cycle",
+        "and",
+        "corrections"
+      ],
+      "path": "playlists/twitter-account-agent/episodes/08-account-cycle-and-corrections/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/website-testing-agent/episodes/01-plan-a-user-journey/README.md",
+      "title": "Turn a User Journey into Browser Actions",
+      "tags": [
+        "playlists",
+        "website",
+        "testing",
+        "agent",
+        "episodes",
+        "01",
+        "plan",
+        "a",
+        "user",
+        "journey"
+      ],
+      "path": "playlists/website-testing-agent/episodes/01-plan-a-user-journey/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/website-testing-agent/episodes/02-use-observed-controls/README.md",
+      "title": "Navigate by What the Page Actually Shows",
+      "tags": [
+        "playlists",
+        "website",
+        "testing",
+        "agent",
+        "episodes",
+        "02",
+        "use",
+        "observed",
+        "controls"
+      ],
+      "path": "playlists/website-testing-agent/episodes/02-use-observed-controls/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/website-testing-agent/episodes/03-investigate-browser-state/README.md",
+      "title": "Investigate an Unexpected Browser State",
+      "tags": [
+        "playlists",
+        "website",
+        "testing",
+        "agent",
+        "episodes",
+        "03",
+        "investigate",
+        "browser",
+        "state"
+      ],
+      "path": "playlists/website-testing-agent/episodes/03-investigate-browser-state/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/website-testing-agent/episodes/04-save-a-reproduction/README.md",
+      "title": "Produce a Bug Report Someone Else Can Reproduce",
+      "tags": [
+        "playlists",
+        "website",
+        "testing",
+        "agent",
+        "episodes",
+        "04",
+        "save",
+        "a",
+        "reproduction"
+      ],
+      "path": "playlists/website-testing-agent/episodes/04-save-a-reproduction/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/website-testing-agent/episodes/05-cover-session-and-edge-cases/README.md",
+      "title": "Test the Journey Across Sessions and Edge Cases",
+      "tags": [
+        "playlists",
+        "website",
+        "testing",
+        "agent",
+        "episodes",
+        "05",
+        "cover",
+        "session",
+        "and",
+        "edge",
+        "cases"
+      ],
+      "path": "playlists/website-testing-agent/episodes/05-cover-session-and-edge-cases/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "companion:playlists/website-testing-agent/episodes/06-verify-the-fix/README.md",
+      "title": "Verify the Fix by Replaying the Original Journey",
+      "tags": [
+        "playlists",
+        "website",
+        "testing",
+        "agent",
+        "episodes",
+        "06",
+        "verify",
+        "the",
+        "fix"
+      ],
+      "path": "playlists/website-testing-agent/episodes/06-verify-the-fix/README.md",
+      "status": "companion present; production/publication status must be checked in its guide",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/building-with-ai/chapters/01-prompt-engineering/README.md",
+      "title": "01 — Prompt Engineering: Make the Call, Read the Response",
+      "tags": [
+        "planning",
+        "playlists",
+        "building",
+        "with",
+        "ai",
+        "chapters",
+        "01",
+        "prompt",
+        "engineering"
+      ],
+      "path": "planning/playlists/building-with-ai/chapters/01-prompt-engineering/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/building-with-ai/chapters/02-conversation-history-context/README.md",
+      "title": "02 — Your AI Doesn’t Remember: Conversation History & Context",
+      "tags": [
+        "planning",
+        "playlists",
+        "building",
+        "with",
+        "ai",
+        "chapters",
+        "02",
+        "conversation",
+        "history",
+        "context"
+      ],
+      "path": "planning/playlists/building-with-ai/chapters/02-conversation-history-context/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/building-with-ai/chapters/03-reusable-instructions/README.md",
+      "title": "03 — Give It a Job: Instructions That Stay Consistent",
+      "tags": [
+        "planning",
+        "playlists",
+        "building",
+        "with",
+        "ai",
+        "chapters",
+        "03",
+        "reusable",
+        "instructions"
+      ],
+      "path": "planning/playlists/building-with-ai/chapters/03-reusable-instructions/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/building-with-ai/chapters/04-structured-outputs/README.md",
+      "title": "04 — Get Data Back: Structured Outputs",
+      "tags": [
+        "planning",
+        "playlists",
+        "building",
+        "with",
+        "ai",
+        "chapters",
+        "04",
+        "structured",
+        "outputs"
+      ],
+      "path": "planning/playlists/building-with-ai/chapters/04-structured-outputs/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/building-with-ai/chapters/05-grounding-in-files/README.md",
+      "title": "05 — Give It Your Files: Grounding Answers in Sources",
+      "tags": [
+        "planning",
+        "playlists",
+        "building",
+        "with",
+        "ai",
+        "chapters",
+        "05",
+        "grounding",
+        "in",
+        "files"
+      ],
+      "path": "planning/playlists/building-with-ai/chapters/05-grounding-in-files/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/building-with-ai/chapters/06-retrieval/README.md",
+      "title": "06 — Find the Right Context: Retrieval",
+      "tags": [
+        "planning",
+        "playlists",
+        "building",
+        "with",
+        "ai",
+        "chapters",
+        "06",
+        "retrieval"
+      ],
+      "path": "planning/playlists/building-with-ai/chapters/06-retrieval/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/building-with-ai/chapters/07-tool-use/README.md",
+      "title": "07 — Let It Use a Tool",
+      "tags": [
+        "planning",
+        "playlists",
+        "building",
+        "with",
+        "ai",
+        "chapters",
+        "07",
+        "tool",
+        "use"
+      ],
+      "path": "planning/playlists/building-with-ai/chapters/07-tool-use/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/building-with-ai/chapters/08-agent-loop/README.md",
+      "title": "08 — Build a Small Agent Loop",
+      "tags": [
+        "planning",
+        "playlists",
+        "building",
+        "with",
+        "ai",
+        "chapters",
+        "08",
+        "agent",
+        "loop"
+      ],
+      "path": "planning/playlists/building-with-ai/chapters/08-agent-loop/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/building-with-ai/chapters/09-evaluations/README.md",
+      "title": "09 — Does It Actually Work? Test Your AI Changes",
+      "tags": [
+        "planning",
+        "playlists",
+        "building",
+        "with",
+        "ai",
+        "chapters",
+        "09",
+        "evaluations"
+      ],
+      "path": "planning/playlists/building-with-ai/chapters/09-evaluations/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/building-with-ai/chapters/10-cli-usability/README.md",
+      "title": "10 — Make It Usable: Streaming, Errors & Cost",
+      "tags": [
+        "planning",
+        "playlists",
+        "building",
+        "with",
+        "ai",
+        "chapters",
+        "10",
+        "cli",
+        "usability"
+      ],
+      "path": "planning/playlists/building-with-ai/chapters/10-cli-usability/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/coding-with-codex/chapters/01-concrete-task/README.md",
+      "title": "Give the Coding Agent a Concrete Job",
+      "tags": [
+        "planning",
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "chapters",
+        "01",
+        "concrete",
+        "task"
+      ],
+      "path": "planning/playlists/coding-with-codex/chapters/01-concrete-task/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/coding-with-codex/chapters/02-read-first/README.md",
+      "title": "Make It Read Before It Writes",
+      "tags": [
+        "planning",
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "chapters",
+        "02",
+        "read",
+        "first"
+      ],
+      "path": "planning/playlists/coding-with-codex/chapters/02-read-first/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/coding-with-codex/chapters/03-project-instructions/README.md",
+      "title": "Add Project Instructions",
+      "tags": [
+        "planning",
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "chapters",
+        "03",
+        "project",
+        "instructions"
+      ],
+      "path": "planning/playlists/coding-with-codex/chapters/03-project-instructions/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/coding-with-codex/chapters/04-complete-feature/README.md",
+      "title": "Build One Complete Feature",
+      "tags": [
+        "planning",
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "chapters",
+        "04",
+        "complete",
+        "feature"
+      ],
+      "path": "planning/playlists/coding-with-codex/chapters/04-complete-feature/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/coding-with-codex/chapters/05-scope-the-diff/README.md",
+      "title": "Read the Diff Before You Run It",
+      "tags": [
+        "planning",
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "chapters",
+        "05",
+        "scope",
+        "the",
+        "diff"
+      ],
+      "path": "planning/playlists/coding-with-codex/chapters/05-scope-the-diff/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/coding-with-codex/chapters/06-regression-test/README.md",
+      "title": "Turn a Bug into a Failing Test",
+      "tags": [
+        "planning",
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "chapters",
+        "06",
+        "regression",
+        "test"
+      ],
+      "path": "planning/playlists/coding-with-codex/chapters/06-regression-test/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/coding-with-codex/chapters/07-filter-feature/README.md",
+      "title": "Add a Feature Without Breaking the Old One",
+      "tags": [
+        "planning",
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "chapters",
+        "07",
+        "filter",
+        "feature"
+      ],
+      "path": "planning/playlists/coding-with-codex/chapters/07-filter-feature/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/coding-with-codex/chapters/08-isolated-worktrees/README.md",
+      "title": "Work on Two Changes in Isolation",
+      "tags": [
+        "planning",
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "chapters",
+        "08",
+        "isolated",
+        "worktrees"
+      ],
+      "path": "planning/playlists/coding-with-codex/chapters/08-isolated-worktrees/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/coding-with-codex/chapters/09-verify-review/README.md",
+      "title": "Ask for Review, Then Verify It",
+      "tags": [
+        "planning",
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "chapters",
+        "09",
+        "verify",
+        "review"
+      ],
+      "path": "planning/playlists/coding-with-codex/chapters/09-verify-review/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/coding-with-codex/chapters/10-reproduce-cli/README.md",
+      "title": "Ship a Reproducible CLI",
+      "tags": [
+        "planning",
+        "playlists",
+        "coding",
+        "with",
+        "codex",
+        "chapters",
+        "10",
+        "reproduce",
+        "cli"
+      ],
+      "path": "planning/playlists/coding-with-codex/chapters/10-reproduce-cli/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/context-engineering/chapters/01-context-volume/README.md",
+      "title": "Why More Context Isn’t Always Better",
+      "tags": [
+        "planning",
+        "playlists",
+        "context",
+        "engineering",
+        "chapters",
+        "01",
+        "context",
+        "volume"
+      ],
+      "path": "planning/playlists/context-engineering/chapters/01-context-volume/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/context-engineering/chapters/02-section-chunks/README.md",
+      "title": "Turn Documents into Useful Pieces",
+      "tags": [
+        "planning",
+        "playlists",
+        "context",
+        "engineering",
+        "chapters",
+        "02",
+        "section",
+        "chunks"
+      ],
+      "path": "planning/playlists/context-engineering/chapters/02-section-chunks/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/context-engineering/chapters/03-source-provenance/README.md",
+      "title": "Keep Track of Where Answers Come From",
+      "tags": [
+        "planning",
+        "playlists",
+        "context",
+        "engineering",
+        "chapters",
+        "03",
+        "source",
+        "provenance"
+      ],
+      "path": "planning/playlists/context-engineering/chapters/03-source-provenance/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/context-engineering/chapters/04-keyword-limits/README.md",
+      "title": "When Keyword Search Misses the Point",
+      "tags": [
+        "planning",
+        "playlists",
+        "context",
+        "engineering",
+        "chapters",
+        "04",
+        "keyword",
+        "limits"
+      ],
+      "path": "planning/playlists/context-engineering/chapters/04-keyword-limits/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/context-engineering/chapters/05-semantic-search/README.md",
+      "title": "Search by Meaning with Embeddings",
+      "tags": [
+        "planning",
+        "playlists",
+        "context",
+        "engineering",
+        "chapters",
+        "05",
+        "semantic",
+        "search"
+      ],
+      "path": "planning/playlists/context-engineering/chapters/05-semantic-search/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/context-engineering/chapters/06-hybrid-retrieval/README.md",
+      "title": "Combine Exact Matches and Meaning",
+      "tags": [
+        "planning",
+        "playlists",
+        "context",
+        "engineering",
+        "chapters",
+        "06",
+        "hybrid",
+        "retrieval"
+      ],
+      "path": "planning/playlists/context-engineering/chapters/06-hybrid-retrieval/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/context-engineering/chapters/07-context-budget/README.md",
+      "title": "Choose What Fits in the Request",
+      "tags": [
+        "planning",
+        "playlists",
+        "context",
+        "engineering",
+        "chapters",
+        "07",
+        "context",
+        "budget"
+      ],
+      "path": "planning/playlists/context-engineering/chapters/07-context-budget/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/context-engineering/chapters/08-refresh-sources/README.md",
+      "title": "What Happens When the Docs Change?",
+      "tags": [
+        "planning",
+        "playlists",
+        "context",
+        "engineering",
+        "chapters",
+        "08",
+        "refresh",
+        "sources"
+      ],
+      "path": "planning/playlists/context-engineering/chapters/08-refresh-sources/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/context-engineering/chapters/09-insufficient-evidence/README.md",
+      "title": "Know When There Isn’t Enough Evidence",
+      "tags": [
+        "planning",
+        "playlists",
+        "context",
+        "engineering",
+        "chapters",
+        "09",
+        "insufficient",
+        "evidence"
+      ],
+      "path": "planning/playlists/context-engineering/chapters/09-insufficient-evidence/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/context-engineering/chapters/10-evaluate-context/README.md",
+      "title": "Test Retrieval Separately from Answers",
+      "tags": [
+        "planning",
+        "playlists",
+        "context",
+        "engineering",
+        "chapters",
+        "10",
+        "evaluate",
+        "context"
+      ],
+      "path": "planning/playlists/context-engineering/chapters/10-evaluate-context/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/lab-agent/chapters/01-lab-and-runner/README.md",
+      "title": "01 — Build an AI Lab Manager: Start with the Lab",
+      "tags": [
+        "planning",
+        "playlists",
+        "lab",
+        "agent",
+        "chapters",
+        "01",
+        "lab",
+        "and",
+        "runner"
+      ],
+      "path": "planning/playlists/lab-agent/chapters/01-lab-and-runner/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/lab-agent/chapters/02-proxmox-api/README.md",
+      "title": "02 — Talk to Proxmox from TypeScript",
+      "tags": [
+        "planning",
+        "playlists",
+        "lab",
+        "agent",
+        "chapters",
+        "02",
+        "proxmox",
+        "api"
+      ],
+      "path": "planning/playlists/lab-agent/chapters/02-proxmox-api/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/lab-agent/chapters/03-proxmox-skill/README.md",
+      "title": "03 — Give Your Agent a Proxmox Skill",
+      "tags": [
+        "planning",
+        "playlists",
+        "lab",
+        "agent",
+        "chapters",
+        "03",
+        "proxmox",
+        "skill"
+      ],
+      "path": "planning/playlists/lab-agent/chapters/03-proxmox-skill/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/lab-agent/chapters/04-request-to-plan/README.md",
+      "title": "04 — Turn “Launch a VM” into an Executable Plan",
+      "tags": [
+        "planning",
+        "playlists",
+        "lab",
+        "agent",
+        "chapters",
+        "04",
+        "request",
+        "to",
+        "plan"
+      ],
+      "path": "planning/playlists/lab-agent/chapters/04-request-to-plan/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/lab-agent/chapters/05-vm-provisioning/README.md",
+      "title": "05 — Create a VM and Wait Until It Is Ready",
+      "tags": [
+        "planning",
+        "playlists",
+        "lab",
+        "agent",
+        "chapters",
+        "05",
+        "vm",
+        "provisioning"
+      ],
+      "path": "planning/playlists/lab-agent/chapters/05-vm-provisioning/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/lab-agent/chapters/06-redis-service/README.md",
+      "title": "06 — Ask Your Agent for a Redis VM",
+      "tags": [
+        "planning",
+        "playlists",
+        "lab",
+        "agent",
+        "chapters",
+        "06",
+        "redis",
+        "service"
+      ],
+      "path": "planning/playlists/lab-agent/chapters/06-redis-service/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/lab-agent/chapters/07-postgres-database/README.md",
+      "title": "07 — Ask Your Agent to Create a PostgreSQL Database",
+      "tags": [
+        "planning",
+        "playlists",
+        "lab",
+        "agent",
+        "chapters",
+        "07",
+        "postgres",
+        "database"
+      ],
+      "path": "planning/playlists/lab-agent/chapters/07-postgres-database/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/lab-agent/chapters/08-durable-jobs/README.md",
+      "title": "08 — Your Agent Crashed. Did the VM Get Created?",
+      "tags": [
+        "planning",
+        "playlists",
+        "lab",
+        "agent",
+        "chapters",
+        "08",
+        "durable",
+        "jobs"
+      ],
+      "path": "planning/playlists/lab-agent/chapters/08-durable-jobs/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/lab-agent/chapters/09-repeatable-requests/README.md",
+      "title": "09 — Run the Same Request Twice Without Duplicates",
+      "tags": [
+        "planning",
+        "playlists",
+        "lab",
+        "agent",
+        "chapters",
+        "09",
+        "repeatable",
+        "requests"
+      ],
+      "path": "planning/playlists/lab-agent/chapters/09-repeatable-requests/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/lab-agent/chapters/10-lifecycle-and-access/README.md",
+      "title": "10 — Let the Agent Manage Its Resources",
+      "tags": [
+        "planning",
+        "playlists",
+        "lab",
+        "agent",
+        "chapters",
+        "10",
+        "lifecycle",
+        "and",
+        "access"
+      ],
+      "path": "planning/playlists/lab-agent/chapters/10-lifecycle-and-access/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/lab-agent/chapters/11-harness-evaluations/README.md",
+      "title": "11 — Test Your Lab Agent Before You Trust It",
+      "tags": [
+        "planning",
+        "playlists",
+        "lab",
+        "agent",
+        "chapters",
+        "11",
+        "harness",
+        "evaluations"
+      ],
+      "path": "planning/playlists/lab-agent/chapters/11-harness-evaluations/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/lab-agent/chapters/12-operate-the-harness/README.md",
+      "title": "12 — Run Your Lab Agent as a Service",
+      "tags": [
+        "planning",
+        "playlists",
+        "lab",
+        "agent",
+        "chapters",
+        "12",
+        "operate",
+        "the",
+        "harness"
+      ],
+      "path": "planning/playlists/lab-agent/chapters/12-operate-the-harness/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/mcp-by-building/chapters/01-local-to-mcp/README.md",
+      "title": "From a Local Function to an MCP Tool",
+      "tags": [
+        "planning",
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "chapters",
+        "01",
+        "local",
+        "to",
+        "mcp"
+      ],
+      "path": "planning/playlists/mcp-by-building/chapters/01-local-to-mcp/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/mcp-by-building/chapters/02-tool-discovery/README.md",
+      "title": "How Does the Client Find Your Tools?",
+      "tags": [
+        "planning",
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "chapters",
+        "02",
+        "tool",
+        "discovery"
+      ],
+      "path": "planning/playlists/mcp-by-building/chapters/02-tool-discovery/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/mcp-by-building/chapters/03-input-contracts/README.md",
+      "title": "Give Tools Clear Inputs",
+      "tags": [
+        "planning",
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "chapters",
+        "03",
+        "input",
+        "contracts"
+      ],
+      "path": "planning/playlists/mcp-by-building/chapters/03-input-contracts/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/mcp-by-building/chapters/04-structured-results/README.md",
+      "title": "Return Results the Client Can Use",
+      "tags": [
+        "planning",
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "chapters",
+        "04",
+        "structured",
+        "results"
+      ],
+      "path": "planning/playlists/mcp-by-building/chapters/04-structured-results/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/mcp-by-building/chapters/05-resources/README.md",
+      "title": "Resources Are Different from Tools",
+      "tags": [
+        "planning",
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "chapters",
+        "05",
+        "resources"
+      ],
+      "path": "planning/playlists/mcp-by-building/chapters/05-resources/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/mcp-by-building/chapters/06-prompt-templates/README.md",
+      "title": "Package a Reusable Prompt",
+      "tags": [
+        "planning",
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "chapters",
+        "06",
+        "prompt",
+        "templates"
+      ],
+      "path": "planning/playlists/mcp-by-building/chapters/06-prompt-templates/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/mcp-by-building/chapters/07-model-tool-choice/README.md",
+      "title": "Let the Model Choose a Tool",
+      "tags": [
+        "planning",
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "chapters",
+        "07",
+        "model",
+        "tool",
+        "choice"
+      ],
+      "path": "planning/playlists/mcp-by-building/chapters/07-model-tool-choice/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/mcp-by-building/chapters/08-approved-writes/README.md",
+      "title": "Add a Tool That Changes Something",
+      "tags": [
+        "planning",
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "chapters",
+        "08",
+        "approved",
+        "writes"
+      ],
+      "path": "planning/playlists/mcp-by-building/chapters/08-approved-writes/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/mcp-by-building/chapters/09-failure-modes/README.md",
+      "title": "What Happens When the Server Fails?",
+      "tags": [
+        "planning",
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "chapters",
+        "09",
+        "failure",
+        "modes"
+      ],
+      "path": "planning/playlists/mcp-by-building/chapters/09-failure-modes/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/mcp-by-building/chapters/10-contract-tests/README.md",
+      "title": "Test the Server Without the Model",
+      "tags": [
+        "planning",
+        "playlists",
+        "mcp",
+        "by",
+        "building",
+        "chapters",
+        "10",
+        "contract",
+        "tests"
+      ],
+      "path": "planning/playlists/mcp-by-building/chapters/10-contract-tests/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/reliable-ai-automation/chapters/01-structured-tickets/README.md",
+      "title": "Turn a Ticket into Structured Data",
+      "tags": [
+        "planning",
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "chapters",
+        "01",
+        "structured",
+        "tickets"
+      ],
+      "path": "planning/playlists/reliable-ai-automation/chapters/01-structured-tickets/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/reliable-ai-automation/chapters/02-route-decisions/README.md",
+      "title": "Separate Decisions from Actions",
+      "tags": [
+        "planning",
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "chapters",
+        "02",
+        "route",
+        "decisions"
+      ],
+      "path": "planning/playlists/reliable-ai-automation/chapters/02-route-decisions/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/reliable-ai-automation/chapters/03-validate-results/README.md",
+      "title": "Validate Before Moving Forward",
+      "tags": [
+        "planning",
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "chapters",
+        "03",
+        "validate",
+        "results"
+      ],
+      "path": "planning/playlists/reliable-ai-automation/chapters/03-validate-results/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/reliable-ai-automation/chapters/04-run-journal/README.md",
+      "title": "Record What Happened",
+      "tags": [
+        "planning",
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "chapters",
+        "04",
+        "run",
+        "journal"
+      ],
+      "path": "planning/playlists/reliable-ai-automation/chapters/04-run-journal/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/reliable-ai-automation/chapters/05-retry-policy/README.md",
+      "title": "Retry the Right Failures",
+      "tags": [
+        "planning",
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "chapters",
+        "05",
+        "retry",
+        "policy"
+      ],
+      "path": "planning/playlists/reliable-ai-automation/chapters/05-retry-policy/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/reliable-ai-automation/chapters/06-deduplicate/README.md",
+      "title": "Don’t Process the Same Ticket Twice",
+      "tags": [
+        "planning",
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "chapters",
+        "06",
+        "deduplicate"
+      ],
+      "path": "planning/playlists/reliable-ai-automation/chapters/06-deduplicate/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/reliable-ai-automation/chapters/07-human-review/README.md",
+      "title": "Pause for Human Review",
+      "tags": [
+        "planning",
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "chapters",
+        "07",
+        "human",
+        "review"
+      ],
+      "path": "planning/playlists/reliable-ai-automation/chapters/07-human-review/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/reliable-ai-automation/chapters/08-resume-work/README.md",
+      "title": "Resume After a Crash",
+      "tags": [
+        "planning",
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "chapters",
+        "08",
+        "resume",
+        "work"
+      ],
+      "path": "planning/playlists/reliable-ai-automation/chapters/08-resume-work/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/reliable-ai-automation/chapters/09-bounded-batches/README.md",
+      "title": "Process a Batch Without Losing Control",
+      "tags": [
+        "planning",
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "chapters",
+        "09",
+        "bounded",
+        "batches"
+      ],
+      "path": "planning/playlists/reliable-ai-automation/chapters/09-bounded-batches/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    },
+    {
+      "id": "production:planning/playlists/reliable-ai-automation/chapters/10-failure-tests/README.md",
+      "title": "Test the Failure Paths",
+      "tags": [
+        "planning",
+        "playlists",
+        "reliable",
+        "ai",
+        "automation",
+        "chapters",
+        "10",
+        "failure",
+        "tests"
+      ],
+      "path": "planning/playlists/reliable-ai-automation/chapters/10-failure-tests/README.md",
+      "status": "production chapter plan; not a publication claim",
+      "coverage": "Title and path index only; inspect the linked lesson before asserting semantic overlap."
+    }
+  ],
+  "sources": [
+    {
+      "id": "node-abort",
+      "title": "Node.js v24.4.0 globals: AbortSignal.timeout",
+      "url": "https://github.com/nodejs/node/blob/v24.4.0/doc/api/globals.md#static-method-abortsignaltimeoutdelay",
+      "retrievedAt": "2026-12-24",
+      "available": true,
+      "text": "Returns a new AbortSignal which will be aborted in delay milliseconds.",
+      "note": "Short documentation excerpt; formatting removed. A timeout signal alone does not establish whether a remote operation already caused side effects.",
+      "facts": [
+        {
+          "id": "timeout-signal",
+          "text": "AbortSignal.timeout(delay) creates a signal scheduled to abort after the specified delay."
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "covered",
+      "question": "Should we explain retrying transient failures again?",
+      "query": "retry",
+      "claimId": "retry-policy",
+      "sourceId": null,
+      "demoId": null
+    },
+    {
+      "id": "unsupported",
+      "question": "Does cancelling a request guarantee that the server made no changes?",
+      "query": "side-effects",
+      "claimId": "zero-side-effects",
+      "sourceId": "node-abort",
+      "demoId": null
+    },
+    {
+      "id": "extension",
+      "question": "How can a Node CLI stop waiting for a slow response?",
+      "query": "deadline",
+      "claimId": "timeout-signal",
+      "sourceId": "node-abort",
+      "demoId": "local-deadline"
+    }
+  ],
+  "demos": [
+    {
+      "id": "local-deadline",
+      "command": "node demos/deadline.ts",
+      "prerequisites": [
+        "Node.js 24 or newer",
+        "Permission to bind a temporary loopback HTTP port"
+      ],
+      "expected": "A normal local response succeeds; a response delayed beyond the configured deadline is aborted.",
+      "scope": "Local client waiting behavior; does not prove remote side effects were rolled back"
+    }
+  ]
+}

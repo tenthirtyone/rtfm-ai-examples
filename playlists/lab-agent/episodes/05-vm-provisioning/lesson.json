@@ -1,0 +1,30 @@
+{
+  "title": "Create a VM and Wait Until It Is Ready",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/8",
+  "status": "workflow and local HTTPS adapter tests verified; real Proxmox and SSH deployment unverified; video production pending",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "node",
+        "demo.ts",
+        "timeout"
+      ],
+      "expected_exit": 1
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "provenance":"Authored teaching decisions, not a response from the current user",
+  "choices":{
+    "b.csv:b103:date":{"value":"DMY","reason":"Demo source-owner clarification: this legacy date was entered day-first."},
+    "b.csv:b104:unit":{"value":"USD","reason":"Demo source-owner clarification: the legacy amount is in dollars, not cents."}
+  }
+}

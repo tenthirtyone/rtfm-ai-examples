@@ -1,0 +1,30 @@
+{
+  "title": "Let the Agent Manage Its Resources",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/15",
+  "status": "companion implemented: scoped lifecycle approval, Proxmox HTTPS/CLI recovery and real shared-PostgreSQL cleanup verified locally; live lab and video unverified",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo:postgres"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

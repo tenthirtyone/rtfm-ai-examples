@@ -1,0 +1,469 @@
+[
+  {
+    "date": "2026-12-21",
+    "watchlist": [
+      "Lantern",
+      "Northstar"
+    ],
+    "sources": [
+      {
+        "id": "news-a",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://news-a.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": true,
+        "originalId": "announcement",
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 3",
+            "quote": "release-date: February 3."
+          }
+        ],
+        "text": "release-date: February 3."
+      },
+      {
+        "id": "news-b",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://news-b.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": true,
+        "originalId": "announcement",
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 3",
+            "quote": "release-date: February 3."
+          }
+        ],
+        "text": "release-date: February 3."
+      },
+      {
+        "id": "news-c",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://news-c.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": true,
+        "originalId": "announcement",
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 3",
+            "quote": "release-date: February 3."
+          }
+        ],
+        "text": "release-date: February 3."
+      },
+      {
+        "id": "repost",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://repost.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": true,
+        "originalId": "announcement",
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 3",
+            "quote": "release-date: February 3."
+          }
+        ],
+        "text": "release-date: February 3."
+      },
+      {
+        "id": "announcement",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://announcement.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": true,
+        "available": true,
+        "originalId": null,
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 3",
+            "quote": "release-date: February 3."
+          }
+        ],
+        "text": "release-date: February 3."
+      },
+      {
+        "id": "technical-note",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://technical-note.example/lantern-export",
+        "title": "Lantern: format",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": true,
+        "available": true,
+        "originalId": null,
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "format",
+            "value": "CSV",
+            "quote": "format: CSV."
+          }
+        ],
+        "text": "format: CSV."
+      },
+      {
+        "id": "social-rumor",
+        "storyId": "northstar-offline",
+        "topic": "Northstar",
+        "url": "https://social-rumor.example/northstar-offline",
+        "title": "Northstar: availability",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": true,
+        "originalId": null,
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "availability",
+            "value": "offline mode rumored",
+            "quote": "availability: offline mode rumored."
+          }
+        ],
+        "text": "availability: offline mode rumored."
+      }
+    ],
+    "project": {
+      "name": "Dashboard import",
+      "status": "Blocked on release timing; the importer requires CSV.",
+      "dependsOn": "lantern-export/release-date"
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "watchlist": [
+      "Lantern",
+      "Northstar"
+    ],
+    "sources": [
+      {
+        "id": "news-a",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://news-a.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": true,
+        "originalId": "announcement",
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 3",
+            "quote": "release-date: February 3."
+          }
+        ],
+        "text": "release-date: February 3."
+      },
+      {
+        "id": "news-b",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://news-b.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": true,
+        "originalId": "announcement",
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 3",
+            "quote": "release-date: February 3."
+          }
+        ],
+        "text": "release-date: February 3."
+      },
+      {
+        "id": "news-c",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://news-c.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": true,
+        "originalId": "announcement",
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 3",
+            "quote": "release-date: February 3."
+          }
+        ],
+        "text": "release-date: February 3."
+      },
+      {
+        "id": "repost",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://repost.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": true,
+        "originalId": "announcement",
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 3",
+            "quote": "release-date: February 3."
+          }
+        ],
+        "text": "release-date: February 3."
+      },
+      {
+        "id": "announcement",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://announcement.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-22T09:00:00Z",
+        "primary": true,
+        "available": true,
+        "originalId": null,
+        "kind": "correction",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 10",
+            "quote": "release-date: February 10."
+          }
+        ],
+        "text": "Correction: release-date: February 10. The previously announced February 3 date is withdrawn."
+      },
+      {
+        "id": "technical-note",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://technical-note.example/lantern-export",
+        "title": "Lantern: format",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": true,
+        "available": true,
+        "originalId": null,
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "format",
+            "value": "CSV",
+            "quote": "format: CSV."
+          }
+        ],
+        "text": "format: CSV."
+      },
+      {
+        "id": "social-rumor",
+        "storyId": "northstar-offline",
+        "topic": "Northstar",
+        "url": "https://social-rumor.example/northstar-offline",
+        "title": "Northstar: availability",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": false,
+        "originalId": null,
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "availability",
+            "value": "offline mode rumored",
+            "quote": "availability: offline mode rumored."
+          }
+        ],
+        "text": "availability: offline mode rumored."
+      }
+    ],
+    "project": {
+      "name": "Dashboard import",
+      "status": "Blocked on release timing; the importer requires CSV.",
+      "dependsOn": "lantern-export/release-date"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "watchlist": [
+      "Lantern",
+      "Northstar"
+    ],
+    "sources": [
+      {
+        "id": "news-a",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://news-a.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": true,
+        "originalId": "announcement",
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 3",
+            "quote": "release-date: February 3."
+          }
+        ],
+        "text": "release-date: February 3."
+      },
+      {
+        "id": "news-b",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://news-b.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": true,
+        "originalId": "announcement",
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 3",
+            "quote": "release-date: February 3."
+          }
+        ],
+        "text": "release-date: February 3."
+      },
+      {
+        "id": "news-c",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://news-c.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": true,
+        "originalId": "announcement",
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 3",
+            "quote": "release-date: February 3."
+          }
+        ],
+        "text": "release-date: February 3."
+      },
+      {
+        "id": "repost",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://repost.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": true,
+        "originalId": "announcement",
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 3",
+            "quote": "release-date: February 3."
+          }
+        ],
+        "text": "release-date: February 3."
+      },
+      {
+        "id": "announcement",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://announcement.example/lantern-export",
+        "title": "Lantern: release-date",
+        "publishedAt": "2026-12-23T09:00:00Z",
+        "primary": true,
+        "available": true,
+        "originalId": null,
+        "kind": "follow-up",
+        "claims": [
+          {
+            "field": "release-date",
+            "value": "February 10",
+            "quote": "release-date: February 10."
+          },
+          {
+            "field": "rollout",
+            "value": "beta available",
+            "quote": "rollout: beta available."
+          }
+        ],
+        "text": "Correction: release-date: February 10. The previously announced February 3 date is withdrawn. rollout: beta available."
+      },
+      {
+        "id": "technical-note",
+        "storyId": "lantern-export",
+        "topic": "Lantern",
+        "url": "https://technical-note.example/lantern-export",
+        "title": "Lantern: format",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": true,
+        "available": true,
+        "originalId": null,
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "format",
+            "value": "CSV",
+            "quote": "format: CSV."
+          }
+        ],
+        "text": "format: CSV."
+      },
+      {
+        "id": "social-rumor",
+        "storyId": "northstar-offline",
+        "topic": "Northstar",
+        "url": "https://social-rumor.example/northstar-offline",
+        "title": "Northstar: availability",
+        "publishedAt": "2026-12-21T09:00:00Z",
+        "primary": false,
+        "available": false,
+        "originalId": null,
+        "kind": "announcement",
+        "claims": [
+          {
+            "field": "availability",
+            "value": "offline mode rumored",
+            "quote": "availability: offline mode rumored."
+          }
+        ],
+        "text": "availability: offline mode rumored."
+      }
+    ],
+    "project": {
+      "name": "Dashboard import",
+      "status": "Blocked on release timing; the importer requires CSV.",
+      "dependsOn": "lantern-export/release-date"
+    }
+  }
+]

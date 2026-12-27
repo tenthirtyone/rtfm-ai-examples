@@ -1,0 +1,1 @@
+{"id":"notes-request-001","kind":"postgres-database","target":"chosen-managed-postgres","name":"demo_notes","role":"demo_notes_app"}

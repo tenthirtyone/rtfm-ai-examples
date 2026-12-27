@@ -1,0 +1,1 @@
+{"title":"Turn Launch a VM into an Executable Plan","issue":"https://github.com/tenthirtyone/rtfm_ai/issues/7","status":"local planning, SQLite concurrency and exact approval verified; paid interpretation, live lab and video production pending","commands":[{"argv":["npm","run","demo"],"expected_exit":0},{"argv":["npm","test"],"expected_exit":0}]}

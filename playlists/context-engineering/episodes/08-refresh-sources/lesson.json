@@ -1,0 +1,28 @@
+{
+  "title": "What Happens When the Docs Change?",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/context-engineering",
+  "commands": [
+    {
+      "id": "stale",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "08",
+        "stale"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "fresh",
+      "argv": [
+        "node",
+        "--env-file-if-exists=.env",
+        "demo.ts",
+        "08",
+        "fresh"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

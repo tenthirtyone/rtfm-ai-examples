@@ -1,0 +1,13 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {answer,endpoint} from './client.ts';
+const fake=(value:unknown,status=200)=>(async()=>new Response(JSON.stringify(value),{status})) as typeof fetch;
+const ok={response:'ready',done:true,done_reason:'stop'};
+test('accept complete answer',async()=>assert.equal((await answer('x',endpoint(),100,fake(ok))).response,'ready'));
+test('connection failure explains recovery',async()=>assert.rejects(answer('x',endpoint(),100,(async()=>{throw Error('connection refused');}) as typeof fetch),/unavailable.*start the service/));
+test('timeout distinguished from connection failure',async()=>assert.rejects(answer('x',endpoint(),5,(async(_url,options)=>{await new Promise((resolve,reject)=>{const timer=setTimeout(resolve,50);options?.signal?.addEventListener('abort',()=>{clearTimeout(timer);reject(Error('aborted'));});});throw Error();}) as typeof fetch),/timed out/));
+test('missing model distinguished',async()=>assert.rejects(answer('x',endpoint(),100,fake({},404)),/not found/));
+test('HTTP failure is not an answer',async()=>assert.rejects(answer('x',endpoint(),100,fake({},503)),/HTTP 503/));
+test('malformed body rejected',async()=>assert.rejects(answer('x',endpoint(),100,(async()=>new Response('{')) as typeof fetch),/invalid JSON/));
+test('partial, truncated, empty and error answers rejected',async()=>{for(const value of [{...ok,done:false},{...ok,done_reason:'length'},{...ok,response:''},{...ok,error:'failed'},null])await assert.rejects(answer('x',endpoint(),100,fake(value)),/incomplete or empty/);});
+test('loopback only and nonempty input',async()=>{assert.throws(()=>endpoint('https://example.com'));assert.throws(()=>endpoint('http://user:pass@localhost'));await assert.rejects(answer(' '),/nonempty/);});

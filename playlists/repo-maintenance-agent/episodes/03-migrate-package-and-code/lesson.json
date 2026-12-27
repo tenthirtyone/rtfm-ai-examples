@@ -1,0 +1,25 @@
+{
+  "title": "Apply the Upgrade and Its Code Migration",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/99",
+  "status": "local companion implemented; live model, real PR and video production not verified",
+  "defaultScenario": "upgrade",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "upgrade"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

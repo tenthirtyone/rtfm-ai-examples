@@ -1,0 +1,12 @@
+{
+  "watchlist": ["Lantern", "Northstar"],
+  "sources": [
+    {"id":"news-a","topic":"Lantern","url":"https://news-a.example/lantern","title":"Lantern announces export","text":"Lantern plans CSV export for February 3.","original":"announcement","primary":false},
+    {"id":"news-b","topic":"Lantern","url":"https://news-b.example/export","title":"CSV export coming to Lantern","text":"The Lantern announcement says February 3.","original":"announcement","primary":false},
+    {"id":"news-c","topic":"Lantern","url":"https://news-c.example/product","title":"Lantern export launch","text":"CSV export announced for February 3.","original":"announcement","primary":false},
+    {"id":"repost","topic":"Lantern","url":"https://social.example/post/42","title":"Repost: Lantern CSV export","text":"Sharing the announcement about February 3.","original":"announcement","primary":false},
+    {"id":"announcement","topic":"Lantern","url":"https://lantern.example/announcements/export","title":"CSV export announcement","text":"CSV export is planned for February 3. Correction: the date is February 10.","original":null,"primary":true},
+    {"id":"rumor","topic":"Northstar","url":"https://social.example/post/43","title":"Northstar may release offline mode","text":"An unconfirmed post claims Northstar will release offline mode.","original":null,"primary":false}
+  ],
+  "feed": ["news-a","news-b","news-c","repost","announcement","rumor"]
+}

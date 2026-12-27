@@ -1,0 +1,1 @@
+{"name":"rtfm-lab-proxmox-skill","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"demo":"node demo.ts","model":"node --env-file=.env demo.ts --model","test":"node --test skill.test.ts"}}

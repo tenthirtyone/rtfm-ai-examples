@@ -1,0 +1,26 @@
+{
+  "title": "Build One Complete Feature",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/coding-with-codex",
+  "commands": [
+    {
+      "id": "first",
+      "argv": [
+        "node",
+        "demo.ts",
+        "04",
+        "first"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "second",
+      "argv": [
+        "node",
+        "demo.ts",
+        "04",
+        "second"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

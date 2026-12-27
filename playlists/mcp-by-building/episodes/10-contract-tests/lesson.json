@@ -1,0 +1,26 @@
+{
+  "title": "Test the Server Without the Model",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/mcp-by-building",
+  "commands": [
+    {
+      "id": "tests",
+      "argv": [
+        "node",
+        "--test",
+        "--test-reporter=spec",
+        "server.test.ts"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "lookup",
+      "argv": [
+        "node",
+        "demo.ts",
+        "04",
+        "found"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

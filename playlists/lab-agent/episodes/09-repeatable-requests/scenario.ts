@@ -1,0 +1,10 @@
+import {mkdtemp,rm} from 'node:fs/promises';import {tmpdir} from 'node:os';import {join} from 'node:path';import {Requests,run,type Spec} from './requests.ts';import {Fixture} from './fixture.ts';
+export async function scenario(){const dir=await mkdtemp(join(tmpdir(),'rtfm-repeat-demo-')),store=new Requests(join(dir,'requests.sqlite')),adapter=new Fixture(join(dir,'lab.sqlite'));try{
+ const first:Spec={id:'redis-request-one',kind:'redis-vm',target:'demo-pve',name:'demo-redis-one'},pool={start:9200,end:9210,occupied:[9200]};
+ store.register(first,pool);store.approve(first);const created=await run(store,first.id,adapter),replayed=await run(store,first.id,adapter);
+ const second:Spec={...first,id:'redis-request-two',name:'demo-redis-two'};store.register(second,pool);store.approve(second);const distinct=await run(store,second.id,adapter);
+ const database:Spec={id:'notes-request',kind:'postgres-database',target:'demo-postgres',name:'notes',role:'notes_app'};store.register(database);store.approve(database);const databaseCreated=await run(store,database.id,adapter),databaseReplayed=await run(store,database.id,adapter);
+ let conflictingRequest='';try{store.register({...first,id:'another-request'},pool);}catch(error){conflictingRequest=(error as Error).message;}
+ const unmanaged:Spec={id:'unmanaged-conflict',kind:'redis-vm',target:'demo-pve',name:'unmanaged'};const registered=store.register(unmanaged,pool);store.approve(unmanaged);adapter.db.prepare('INSERT INTO resources VALUES(?,?,1)').run(adapter.keys(registered)[0],'unmanaged-operator');const conflict=await run(store,unmanaged.id,adapter);
+ return {source:'Real SQLite request registry; deterministic external VM/database fixture, not a live lab',created,replayed,distinct,databaseCreated,databaseReplayed,conflictingRequest,conflict,submissions:adapter.db.prepare('SELECT * FROM submissions ORDER BY job').all(),resources:adapter.db.prepare('SELECT * FROM resources ORDER BY key').all(),events:store.db.prepare('SELECT * FROM events ORDER BY seq').all()};
+ }finally{adapter.close();store.close();await rm(dir,{recursive:true,force:true});}}

@@ -1,0 +1,6 @@
+{
+  "stateDir": "/var/lib/rtfm-lab",
+  "postgresTarget": "/etc/rtfm-lab/postgres-target.json",
+  "plansDb": "/var/lib/rtfm-lab/plans.sqlite",
+  "bootstrap": "/etc/rtfm-lab/bootstrap.json"
+}

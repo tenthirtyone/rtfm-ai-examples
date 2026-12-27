@@ -1,0 +1,25 @@
+{
+  "title": "Follow a Developing Story Across Several Days",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/92",
+  "status": "example implemented; video production pending",
+  "defaultScenario": "timeline",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "timeline"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

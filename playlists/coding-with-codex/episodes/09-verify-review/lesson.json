@@ -1,0 +1,36 @@
+{
+  "title": "Ask for Review, Then Verify It",
+  "source": "tenthirtyone/rtfm_ai@68ac5afa1dcde2058051d055940bd66259c83449:projects/coding-with-codex",
+  "commands": [
+    {
+      "id": "reproduce",
+      "argv": [
+        "node",
+        "demo.ts",
+        "09",
+        "reproduce"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "diff",
+      "argv": [
+        "node",
+        "demo.ts",
+        "09",
+        "diff"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "fixed",
+      "argv": [
+        "node",
+        "demo.ts",
+        "09",
+        "fixed"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

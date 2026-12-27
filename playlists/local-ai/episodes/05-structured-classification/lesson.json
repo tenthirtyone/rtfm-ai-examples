@@ -1,0 +1,23 @@
+{
+  "title": "Get Structured Results",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/65",
+  "status": "companion and actual local inference verified; video production pending",
+  "defaultScenario": "structured",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

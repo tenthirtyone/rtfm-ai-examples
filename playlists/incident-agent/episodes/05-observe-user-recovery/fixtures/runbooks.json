@@ -1,0 +1,10 @@
+{
+  "service": "checkout-demo",
+  "previousConfig": {"inventoryPath":"/inventory"},
+  "currentConfig": {"inventoryPath":"/inventory-v2"},
+  "unrelatedService": {"name":"catalog-demo","configuration":"unchanged"},
+  "runbooks": [
+    {"id":"restart","condition":"An explicitly selected diagnostic comparison; does not repair persistent configuration","action":"Restart only the owned temporary checkout worker using the same configuration"},
+    {"id":"rollback-config","condition":"Controlled prior-config probe passes while the current config fails","action":"Restore the previous inventory path and restart only the owned temporary worker"}
+  ]
+}

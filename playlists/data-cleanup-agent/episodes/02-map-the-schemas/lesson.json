@@ -1,0 +1,25 @@
+{
+  "title": "Map Different Schemas into One Dataset",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/120",
+  "status": "local companion implemented; live model and video production not verified",
+  "defaultScenario": "mapping",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "mapping"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

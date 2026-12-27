@@ -1,0 +1,12 @@
+{
+  "name": "rtfm-incident-01-start-an-investigation",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node --env-file-if-exists=.env demo.ts",
+    "test": "node --test agent.test.ts"
+  }
+}

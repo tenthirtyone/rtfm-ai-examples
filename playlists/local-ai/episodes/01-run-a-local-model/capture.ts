@@ -1,0 +1,4 @@
+import {mkdir,writeFile} from 'node:fs/promises';
+import {request,generate} from './client.ts';import {inspect} from './inspect.ts';
+const dir=new URL('./recordings/',import.meta.url);await mkdir(dir,{recursive:true});const prompt='Explain what a local language model is in two sentences.';
+for(const stream of [false,true]){const before=await inspect();const input=request(prompt,stream),result=await generate(input);const after=await inspect();await writeFile(new URL(stream?'stream.json':'plain.json',dir),JSON.stringify({mode:'actual local inference capture',recordedAt:new Date().toISOString(),request:input,result,runtimeBefore:before,runtimeAfter:after},null,2)+'\n');console.log(JSON.stringify({stream,complete:result.complete,timing:result.timing,text:result.text}));if(!result.complete)throw Error('Capture did not finish normally');}

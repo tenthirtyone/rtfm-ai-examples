@@ -1,0 +1,25 @@
+{
+  "title": "Connect the Agent to the Right Twitter/X Account",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/131",
+  "status": "local companion implemented; live account, live model and video production not verified",
+  "defaultScenario": "connect",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "connect"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Turn the Verified Repair into a Reviewable PR",
+  "issue": "https://github.com/tenthirtyone/rtfm_ai/issues/96",
+  "status": "local companion implemented; live model, remote PR/CI and video production not verified",
+  "defaultScenario": "handoff",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "demo",
+        "--",
+        "handoff"
+      ],
+      "expected_exit": 0
+    },
+    {
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "expected_exit": 0
+    }
+  ]
+}
